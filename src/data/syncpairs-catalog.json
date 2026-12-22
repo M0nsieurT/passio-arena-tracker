@@ -1,0 +1,5434 @@
+[
+  {
+    "id": "18000000000",
+    "name": "Player & Pikachu",
+    "type": "Electric",
+    "role": "Strike (Special)",
+    "exRole": "Support",
+    "img": "icons/Bettie_0025_EX.png"
+  },
+  {
+    "id": "18000020000",
+    "name": "Player & Torchic",
+    "type": "Fire",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Scottie_0255_5.png"
+  },
+  {
+    "id": "18000120000",
+    "name": "Player & Solgaleo",
+    "type": "Steel",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Bettie_0791_EX.png"
+  },
+  {
+    "id": "18000020531",
+    "name": "Player & Cobalion",
+    "type": "Fighting",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Bettie_0638_5.png"
+  },
+  {
+    "id": "18000020521",
+    "name": "Player & Regirock",
+    "type": "Rock",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Bettie_0377_5.png"
+  },
+  {
+    "id": "18000020641",
+    "name": "Player & Mesprit",
+    "type": "Psychic",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Bettie_0481_5.png"
+  },
+  {
+    "id": "18000020711",
+    "name": "Player & Registeel",
+    "type": "Steel",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Bettie_0379_5.png"
+  },
+  {
+    "id": "18000020981",
+    "name": "Player & Alcremie",
+    "type": "Fairy",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Bettie_0869-7_5.png"
+  },
+  {
+    "id": "18000020981",
+    "name": "Player & Alcremie",
+    "type": "Fairy",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Bettie_0869-7_5.png"
+  },
+  {
+    "id": "18000020961",
+    "name": "Player & Raikou",
+    "type": "Electric",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Bettie_0243_5.png"
+  },
+  {
+    "id": "18000021011",
+    "name": "Player & Buzzwole",
+    "type": "Bug",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Bettie_0794_5.png"
+  },
+  {
+    "id": "18000021021",
+    "name": "Player & Poipole",
+    "type": "Poison",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Bettie_0803_5.png"
+  },
+  {
+    "id": "10015000000",
+    "name": "Brock & Onix",
+    "type": "Rock",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Brock_0095_EX.png"
+  },
+  {
+    "id": "10015010000",
+    "name": "Sygna Suit Brock & Tyranitar",
+    "type": "Rock",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Brock_0248_EX.png"
+  },
+  {
+    "id": "10015000001",
+    "name": "Brock & Kabutops",
+    "type": "Rock",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Brock_0141_EX.png"
+  },
+  {
+    "id": "10015900000",
+    "name": "Arc Suit Brock & Onix",
+    "type": "Rock",
+    "role": "Multi",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Brock_0095_2_EX.png"
+  },
+  {
+    "id": "10110000000",
+    "name": "Misty & Starmie",
+    "type": "Water",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Misty_0121_EX.png"
+  },
+  {
+    "id": "10110010000",
+    "name": "Swimsuit Misty & Psyduck",
+    "type": "Water",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Misty_0054_EX.png"
+  },
+  {
+    "id": "10110100000",
+    "name": "Sygna Suit Misty & Vaporeon",
+    "type": "Water",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Misty_0134_EX.png"
+  },
+  {
+    "id": "10110900000",
+    "name": "Arc Suit Misty & Starmie",
+    "type": "Water",
+    "role": "Multi",
+    "exRole": "Strike (Special)",
+    "img": "icons/Misty_0121_2_EX.png"
+  },
+  {
+    "id": "10110010001",
+    "name": "Misty & Golduck",
+    "type": "Water",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Misty_0055_EX.png"
+  },
+  {
+    "id": "10035000000",
+    "name": "Lt. Surge & Electrode",
+    "type": "Electric",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Lt. Surge_0101_EX.png"
+  },
+  {
+    "id": "10035000001",
+    "name": "Lt. Surge & Raichu",
+    "type": "Electric",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Lt. Surge_0026_EX.png"
+  },
+  {
+    "id": "10008000000",
+    "name": "Erika & Vileplume",
+    "type": "Grass",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Erika_0045_EX.png"
+  },
+  {
+    "id": "10008400000",
+    "name": "Holiday 2020 Erika & Comfey",
+    "type": "Fairy",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Erika_0764_EX.png"
+  },
+  {
+    "id": "10008000001",
+    "name": "Erika & Tangela",
+    "type": "Grass",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Erika_0114_EX.png"
+  },
+  {
+    "id": "10008100000",
+    "name": "Sygna Suit Erika & Leafeon",
+    "type": "Grass",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Erika_0470_EX.png"
+  },
+  {
+    "id": "10008410000",
+    "name": "Palentine's 2025 Erika & Lurantis",
+    "type": "Grass",
+    "role": "Tech",
+    "exRole": "Strike (Special)",
+    "img": "icons/Erika_0754_EX.png"
+  },
+  {
+    "id": "10059000000",
+    "name": "Blaine & Rapidash",
+    "type": "Fire",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Blaine_0078_EX.png"
+  },
+  {
+    "id": "10005000000",
+    "name": "Lorelei & Lapras",
+    "type": "Ice",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Lorelei_0131_EX.png"
+  },
+  {
+    "id": "10005000001",
+    "name": "Lorelei & Cloyster",
+    "type": "Ice",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Lorelei_0091_EX.png"
+  },
+  {
+    "id": "10057000000",
+    "name": "Bruno & Machamp",
+    "type": "Fighting",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Bruno_0068_EX.png"
+  },
+  {
+    "id": "10057000001",
+    "name": "Bruno & Onix",
+    "type": "Rock",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Bruno_0095_EX.png"
+  },
+  {
+    "id": "10061000000",
+    "name": "Agatha & Gengar",
+    "type": "Ghost",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Agatha_0094_EX.png"
+  },
+  {
+    "id": "10061000001",
+    "name": "Agatha & Arbok",
+    "type": "Poison",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Agatha_0024_EX.png"
+  },
+  {
+    "id": "10018000000",
+    "name": "Kris & Feraligatr",
+    "type": "Water",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Kris_0160_EX.png"
+  },
+  {
+    "id": "10018100000",
+    "name": "Sygna Suit Kris & Suicune",
+    "type": "Water",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Kris_0245_EX.png"
+  },
+  {
+    "id": "10018000001",
+    "name": "Kris & Jolteon",
+    "type": "Electric",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Kris_0135_EX.png"
+  },
+  {
+    "id": "10018400000",
+    "name": "Academy Kris & Igglybuff",
+    "type": "Fairy",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Kris_0174_EX.png"
+  },
+  {
+    "id": "10045000000",
+    "name": "Bugsy & Beedrill",
+    "type": "Bug",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Bugsy_0015_EX.png"
+  },
+  {
+    "id": "10045900000",
+    "name": "Bugsy & Scyther",
+    "type": "Bug",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Bugsy_0123_EX.png"
+  },
+  {
+    "id": "10045400000",
+    "name": "Holiday 2024 Bugsy & Kricketune",
+    "type": "Bug",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Bugsy_0402_EX.png"
+  },
+  {
+    "id": "10026000000",
+    "name": "Whitney & Miltank",
+    "type": "Normal",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Whitney_0241_EX.png"
+  },
+  {
+    "id": "10026400000",
+    "name": "Holiday 2022 Whitney & Sawsbuck",
+    "type": "Normal",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Whitney_0586_EX.png"
+  },
+  {
+    "id": "10026000001",
+    "name": "Whitney & Wigglytuff",
+    "type": "Normal",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Whitney_0040_EX.png"
+  },
+  {
+    "id": "10026000002",
+    "name": "Whitney & Girafarig",
+    "type": "Normal",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Whitney_0203_EX.png"
+  },
+  {
+    "id": "10032000000",
+    "name": "Pryce & Dewgong",
+    "type": "Ice",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Pryce_0087_EX.png"
+  },
+  {
+    "id": "10028000000",
+    "name": "Clair & Kingdra",
+    "type": "Dragon",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Clair_0230_EX.png"
+  },
+  {
+    "id": "10028400000",
+    "name": "New Year's 2024 Clair & Drampa",
+    "type": "Dragon",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Clair_0780_EX.png"
+  },
+  {
+    "id": "10060000000",
+    "name": "Janine & Ariados",
+    "type": "Poison",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Janine_0168_EX.png"
+  },
+  {
+    "id": "10060000001",
+    "name": "Janine & Crobat",
+    "type": "Poison",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Janine_0169_EX.png"
+  },
+  {
+    "id": "10047000000",
+    "name": "Will & Xatu",
+    "type": "Psychic",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Will_0178_EX.png"
+  },
+  {
+    "id": "10047000001",
+    "name": "Will & Slowbro",
+    "type": "Psychic",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Will_0080_EX.png"
+  },
+  {
+    "id": "10062000000",
+    "name": "Karen & Houndoom",
+    "type": "Dark",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Karen_0229_EX.png"
+  },
+  {
+    "id": "10062000001",
+    "name": "Karen & Umbreon",
+    "type": "Dark",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Karen_0197_EX.png"
+  },
+  {
+    "id": "10019000000",
+    "name": "Brendan & Sceptile",
+    "type": "Grass",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Brendan_0254_EX.png"
+  },
+  {
+    "id": "10019100000",
+    "name": "Sygna Suit Brendan & Latios",
+    "type": "Dragon",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Brendan_0381_EX.png"
+  },
+  {
+    "id": "10019000001",
+    "name": "Brendan & Swellow",
+    "type": "Flying",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Brendan_0277_EX.png"
+  },
+  {
+    "id": "10019900000",
+    "name": "Champion Brendan & Groudon",
+    "type": "Ground",
+    "role": "Field",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Brendan_0383_EX.png"
+  },
+  {
+    "id": "10019400000",
+    "name": "Academy Brendan & Marshtomp",
+    "type": "Water",
+    "role": "Tech",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Brendan_0259_EX.png"
+  },
+  {
+    "id": "10019000002",
+    "name": "Brendan & Salamence",
+    "type": "Flying",
+    "role": "Field",
+    "exRole": "Support",
+    "img": "icons/Brendan_0373_EX.png"
+  },
+  {
+    "id": "10044000000",
+    "name": "Roxanne & Probopass",
+    "type": "Rock",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Roxanne_0476_EX.png"
+  },
+  {
+    "id": "10044400000",
+    "name": "Fall 2023 Roxanne & Runerigus",
+    "type": "Ground",
+    "role": "Tech",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Roxanne_0867_EX.png"
+  },
+  {
+    "id": "10043000000",
+    "name": "Brawly & Hariyama",
+    "type": "Fighting",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Brawly_0297_EX.png"
+  },
+  {
+    "id": "10029000000",
+    "name": "Flannery & Torkoal",
+    "type": "Fire",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Flannery_0324_EX.png"
+  },
+  {
+    "id": "10029400000",
+    "name": "Special Costume Flannery & Magcargo",
+    "type": "Fire",
+    "role": "Sprint",
+    "exRole": "Strike (Special)",
+    "img": "icons/Flannery_0219_EX.png"
+  },
+  {
+    "id": "10009000000",
+    "name": "Norman & Slaking",
+    "type": "Normal",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Norman_0289_EX.png"
+  },
+  {
+    "id": "10042000000",
+    "name": "Winona & Pelipper",
+    "type": "Flying",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Winona_0279_EX.png"
+  },
+  {
+    "id": "10042000001",
+    "name": "Winona & Altaria",
+    "type": "Flying",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Winona_0334_EX.png"
+  },
+  {
+    "id": "10031000000",
+    "name": "Tate & Solrock",
+    "type": "Psychic",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Tate_0338_EX.png"
+  },
+  {
+    "id": "10031400000",
+    "name": "Summer 2023 Tate & Jirachi",
+    "type": "Steel",
+    "role": "Tech",
+    "exRole": "Strike (Special)",
+    "img": "icons/Tate_0385_EX.png"
+  },
+  {
+    "id": "10030000000",
+    "name": "Liza & Lunatone",
+    "type": "Psychic",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Liza_0337_EX.png"
+  },
+  {
+    "id": "10030400000",
+    "name": "Summer 2023 Liza & Celesteela",
+    "type": "Flying",
+    "role": "Strike (Physical)",
+    "exRole": "Support",
+    "img": "icons/Liza_0797_EX.png"
+  },
+  {
+    "id": "10049000000",
+    "name": "Phoebe & Dusknoir",
+    "type": "Ghost",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Phoebe_0477_EX.png"
+  },
+  {
+    "id": "10049400000",
+    "name": "Fall 2023 Phoebe & Cofagrigus",
+    "type": "Ghost",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Phoebe_0563_EX.png"
+  },
+  {
+    "id": "10049000001",
+    "name": "Phoebe & Sableye",
+    "type": "Ghost",
+    "role": "Sprint",
+    "exRole": "",
+    "img": "icons/Phoebe_0302_EX.png"
+  },
+  {
+    "id": "10094000000",
+    "name": "Drake & Salamence",
+    "type": "Dragon",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Drake_0373_EX.png"
+  },
+  {
+    "id": "10046000000",
+    "name": "Noland & Pinsir",
+    "type": "Bug",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Noland_0127_EX.png"
+  },
+  {
+    "id": "10046000001",
+    "name": "Noland & Ninjask",
+    "type": "Bug",
+    "role": "Sprint",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Noland_0291_EX.png"
+  },
+  {
+    "id": "10099000000",
+    "name": "Barry & Empoleon",
+    "type": "Water",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Barry_0395_EX.png"
+  },
+  {
+    "id": "10099000001",
+    "name": "Barry & Roserade",
+    "type": "Grass",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Barry_0407_EX.png"
+  },
+  {
+    "id": "10099400000",
+    "name": "Special Costume Barry & Heracross",
+    "type": "Bug",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Barry_0214_EX.png"
+  },
+  {
+    "id": "10099000002",
+    "name": "Barry & Floatzel",
+    "type": "Water",
+    "role": "Sprint",
+    "exRole": "",
+    "img": "icons/Barry_0419_EX.png"
+  },
+  {
+    "id": "10099000003",
+    "name": "Barry & Infernape",
+    "type": "Fighting",
+    "role": "Field",
+    "exRole": "Sprint",
+    "img": "icons/Barry_0392_EX.png"
+  },
+  {
+    "id": "10038000000",
+    "name": "Roark & Rampardos",
+    "type": "Rock",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Roark_0409_EX.png"
+  },
+  {
+    "id": "10027000000",
+    "name": "Gardenia & Roserade",
+    "type": "Grass",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Gardenia_0407_EX.png"
+  },
+  {
+    "id": "10027400000",
+    "name": "Summer 2024 Gardenia & Dhelmise",
+    "type": "Ghost",
+    "role": "Field",
+    "exRole": "Support",
+    "img": "icons/Gardenia_0781_EX.png"
+  },
+  {
+    "id": "10050000000",
+    "name": "Maylene & Medicham",
+    "type": "Fighting",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Maylene_0308_EX.png"
+  },
+  {
+    "id": "10010000000",
+    "name": "Crasher Wake & Floatzel",
+    "type": "Water",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Crasher Wake_0419_EX.png"
+  },
+  {
+    "id": "10025000000",
+    "name": "Candice & Abomasnow",
+    "type": "Ice",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Candice_0460_EX.png"
+  },
+  {
+    "id": "10025000001",
+    "name": "Candice & Froslass",
+    "type": "Ice",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Candice_0478_EX.png"
+  },
+  {
+    "id": "10025400000",
+    "name": "Palentine's 2024 Candice & Darmanitan",
+    "type": "Ice",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Candice_0555_EX.png"
+  },
+  {
+    "id": "10006000000",
+    "name": "Flint & Infernape",
+    "type": "Fire",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Flint_0392_EX.png"
+  },
+  {
+    "id": "10006000001",
+    "name": "Flint & Rapidash",
+    "type": "Fire",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Flint_0078_EX.png"
+  },
+  {
+    "id": "10041000000",
+    "name": "Thorton & Bronzong",
+    "type": "Steel",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Thorton_0437_EX.png"
+  },
+  {
+    "id": "10041000001",
+    "name": "Thorton & Magnezone",
+    "type": "Steel",
+    "role": "Field",
+    "exRole": "Support",
+    "img": "icons/Thorton_0462_EX.png"
+  },
+  {
+    "id": "10041000002",
+    "name": "Thorton & Regigigas",
+    "type": "Normal",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Thorton_0486_EX.png"
+  },
+  {
+    "id": "10023000000",
+    "name": "Cheryl & Blissey",
+    "type": "Normal",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Cheryl_0242_EX.png"
+  },
+  {
+    "id": "10023000001",
+    "name": "Cheryl & Wailord",
+    "type": "Water",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Cheryl_0321_EX.png"
+  },
+  {
+    "id": "10097000000",
+    "name": "Marley & Arcanine",
+    "type": "Fire",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Marley_0059_EX.png"
+  },
+  {
+    "id": "10097400000",
+    "name": "Palentine's 2025 Marley & Shaymin",
+    "type": "Grass",
+    "role": "Sprint",
+    "exRole": "Support",
+    "img": "icons/Marley_0492_EX.png"
+  },
+  {
+    "id": "10101000000",
+    "name": "Rosa & Serperior",
+    "type": "Grass",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Rosa_0497_EX.png"
+  },
+  {
+    "id": "10101100000",
+    "name": "Holiday 2019 Rosa & Delibird",
+    "type": "Flying",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Rosa_0225_EX.png"
+  },
+  {
+    "id": "10101000001",
+    "name": "Rosa & Dewott",
+    "type": "Water",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Rosa_0502_EX.png"
+  },
+  {
+    "id": "10101410000",
+    "name": "Special Costume Rosa & Shaymin",
+    "type": "Grass",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Rosa_0492_EX.png"
+  },
+  {
+    "id": "10101900000",
+    "name": "Champion Rosa & Meloetta",
+    "type": "Psychic",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Rosa_0648_EX.png"
+  },
+  {
+    "id": "10101420000",
+    "name": "Academy Rosa & Deerling",
+    "type": "Grass",
+    "role": "Field",
+    "exRole": "Sprint",
+    "img": "icons/Rosa_0585_EX.png"
+  },
+  {
+    "id": "10101420001",
+    "name": "Academy Rosa & Deerling",
+    "type": "Grass",
+    "role": "Field",
+    "exRole": "Sprint",
+    "img": "icons/Rosa_0585_2_EX.png"
+  },
+  {
+    "id": "10033000000",
+    "name": "Clay & Seismitoad",
+    "type": "Ground",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Clay_0537_EX.png"
+  },
+  {
+    "id": "10016000000",
+    "name": "Skyla & Swanna",
+    "type": "Flying",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Skyla_0581_EX.png"
+  },
+  {
+    "id": "10016400000",
+    "name": "Holiday 2020 Skyla & Togekiss",
+    "type": "Flying",
+    "role": "Tech",
+    "exRole": "Strike (Special)",
+    "img": "icons/Skyla_0468_EX.png"
+  },
+  {
+    "id": "10016500000",
+    "name": "Anniversary 2022 Skyla & Tornadus",
+    "type": "Flying",
+    "role": "Tech",
+    "exRole": "Strike (Special)",
+    "img": "icons/Skyla_0641_EX.png"
+  },
+  {
+    "id": "10016000001",
+    "name": "Skyla & Unfezant",
+    "type": "Flying",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Skyla_0521_EX.png"
+  },
+  {
+    "id": "10016420000",
+    "name": "Summer 2025 Skyla & Jumpluff",
+    "type": "Grass",
+    "role": "Sprint",
+    "exRole": "Strike (Special)",
+    "img": "icons/Skyla_0189_EX.png"
+  },
+  {
+    "id": "10040000000",
+    "name": "Brycen & Cryogonal",
+    "type": "Ice",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Brycen_0615_EX.png"
+  },
+  {
+    "id": "10040000001",
+    "name": "Brycen & Walrein",
+    "type": "Ice",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Brycen_0365_EX.png"
+  },
+  {
+    "id": "10092000000",
+    "name": "Iris & Haxorus",
+    "type": "Dragon",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Iris_0612_EX.png"
+  },
+  {
+    "id": "10092800000",
+    "name": "Alt. Iris & Hydreigon",
+    "type": "Dragon",
+    "role": "Tech",
+    "exRole": "Sprint",
+    "img": "icons/Iris_0635_EX.png"
+  },
+  {
+    "id": "10092400000",
+    "name": "Fall 2022 Iris & Naganadel",
+    "type": "Poison",
+    "role": "Tech",
+    "exRole": "Field",
+    "img": "icons/Iris_0804_EX.png"
+  },
+  {
+    "id": "10092000001",
+    "name": "Iris & Druddigon",
+    "type": "Dragon",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Iris_0621_EX.png"
+  },
+  {
+    "id": "10092410000",
+    "name": "Academy Iris & Lapras",
+    "type": "Ice",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Iris_0131_EX.png"
+  },
+  {
+    "id": "10011000000",
+    "name": "Roxie & Scolipede",
+    "type": "Poison",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Roxie_0545_EX.png"
+  },
+  {
+    "id": "10011100000",
+    "name": "Sygna Suit Roxie & Toxtricity",
+    "type": "Poison",
+    "role": "Tech",
+    "exRole": "Strike (Special)",
+    "img": "icons/Roxie_0849_EX.png"
+  },
+  {
+    "id": "10011000001",
+    "name": "Roxie & Garbodor",
+    "type": "Poison",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Roxie_0569_EX.png"
+  },
+  {
+    "id": "10052000000",
+    "name": "Marlon & Carracosta",
+    "type": "Water",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Marlon_0565_EX.png"
+  },
+  {
+    "id": "10024000000",
+    "name": "Shauntal & Chandelure",
+    "type": "Ghost",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Shauntal_0609_EX.png"
+  },
+  {
+    "id": "10024400000",
+    "name": "Fall 2024 Shauntal & Froslass",
+    "type": "Ice",
+    "role": "Tech",
+    "exRole": "Sprint",
+    "img": "icons/Shauntal_0478_EX.png"
+  },
+  {
+    "id": "10063000000",
+    "name": "Marshal & Conkeldurr",
+    "type": "Fighting",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Marshal_0534_EX.png"
+  },
+  {
+    "id": "10053000000",
+    "name": "Grant & Aurorus",
+    "type": "Rock",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Grant_0699_EX.png"
+  },
+  {
+    "id": "10012000000",
+    "name": "Korrina & Lucario",
+    "type": "Fighting",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Korrina_0448_EX.png"
+  },
+  {
+    "id": "10012100000",
+    "name": "Sygna Suit Korrina & Marshadow",
+    "type": "Ghost",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Korrina_0802_EX.png"
+  },
+  {
+    "id": "10012000001",
+    "name": "Korrina & Hawlucha",
+    "type": "Fighting",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Korrina_0701_EX.png"
+  },
+  {
+    "id": "10012900000",
+    "name": "Arc Suit Korrina & Lucario",
+    "type": "Fighting",
+    "role": "Multi",
+    "exRole": "Support",
+    "img": "icons/Korrina_0448_2_EX.png"
+  },
+  {
+    "id": "10012000002",
+    "name": "Korrina & Machoke",
+    "type": "Fighting",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Korrina_0067_EX.png"
+  },
+  {
+    "id": "10037000000",
+    "name": "Ramos & Victreebel",
+    "type": "Grass",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Ramos_0071_EX.png"
+  },
+  {
+    "id": "10022000000",
+    "name": "Wulfric & Avalugg",
+    "type": "Ice",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Wulfric_0713_EX.png"
+  },
+  {
+    "id": "10096000000",
+    "name": "Siebold & Clawitzer",
+    "type": "Water",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Siebold_0693_EX.png"
+  },
+  {
+    "id": "10096100000",
+    "name": "Holiday 2019 Siebold & Octillery",
+    "type": "Water",
+    "role": "Tech",
+    "exRole": "Strike (Special)",
+    "img": "icons/Siebold_0224_EX.png"
+  },
+  {
+    "id": "10055000000",
+    "name": "Wikstrom & Aegislash",
+    "type": "Steel",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Wikstrom_0681_EX.png"
+  },
+  {
+    "id": "10098000000",
+    "name": "Hau & Raichu",
+    "type": "Electric",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Hau_0026_EX.png"
+  },
+  {
+    "id": "10098100000",
+    "name": "Sygna Suit Hau & Tapu Koko",
+    "type": "Electric",
+    "role": "Tech",
+    "exRole": "Strike (Special)",
+    "img": "icons/Hau_0785_EX.png"
+  },
+  {
+    "id": "10098000001",
+    "name": "Hau & Crabominable",
+    "type": "Ice",
+    "role": "Sprint",
+    "exRole": "",
+    "img": "icons/Hau_0740_EX.png"
+  },
+  {
+    "id": "10098000002",
+    "name": "Hau & Incineroar",
+    "type": "Dark",
+    "role": "Field",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Hau_0727_EX.png"
+  },
+  {
+    "id": "10098000003",
+    "name": "Hau & Tauros",
+    "type": "Normal",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Hau_0128_EX.png"
+  },
+  {
+    "id": "10098900000",
+    "name": "Arc Suit Hau & Raichu",
+    "type": "Electric",
+    "role": "Multi",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Hau_0026_2_EX.png"
+  },
+  {
+    "id": "10036000000",
+    "name": "Sophocles & Togedemaru",
+    "type": "Electric",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Sophocles_0777_EX.png"
+  },
+  {
+    "id": "10036000001",
+    "name": "Sophocles & Golem",
+    "type": "Electric",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Sophocles_0076_EX.png"
+  },
+  {
+    "id": "10034000000",
+    "name": "Mina & Granbull",
+    "type": "Fairy",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Mina_0210_EX.png"
+  },
+  {
+    "id": "10034100000",
+    "name": "Sygna Suit Mina & Tapu Fini",
+    "type": "Fairy",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Mina_0788_EX.png"
+  },
+  {
+    "id": "10051000000",
+    "name": "Olivia & Lycanroc",
+    "type": "Rock",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Olivia_0745_EX.png"
+  },
+  {
+    "id": "10051000001",
+    "name": "Olivia & Carbink",
+    "type": "Rock",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Olivia_0703_EX.png"
+  },
+  {
+    "id": "10013000000",
+    "name": "Hapu & Mudsdale",
+    "type": "Ground",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Hapu_0750_EX.png"
+  },
+  {
+    "id": "10058000000",
+    "name": "Kahili & Toucannon",
+    "type": "Flying",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Kahili_0733_EX.png"
+  },
+  {
+    "id": "10058000001",
+    "name": "Kahili & Mandibuzz",
+    "type": "Flying",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Kahili_0630_EX.png"
+  },
+  {
+    "id": "10039000000",
+    "name": "Viola & Masquerain",
+    "type": "Bug",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Viola_0284_EX.png"
+  },
+  {
+    "id": "10039400000",
+    "name": "Holiday 2023 Viola & Vivillon",
+    "type": "Bug",
+    "role": "Field",
+    "exRole": "Tech",
+    "img": "icons/Viola_0666_EX.png"
+  },
+  {
+    "id": "10056000000",
+    "name": "Nanu & Persian",
+    "type": "Dark",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Nanu_0053_EX.png"
+  },
+  {
+    "id": "10054000000",
+    "name": "Koga & Crobat",
+    "type": "Poison",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Koga_0169_EX.png"
+  },
+  {
+    "id": "10007000000",
+    "name": "Acerola & Palossand",
+    "type": "Ghost",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Acerola_0770_EX.png"
+  },
+  {
+    "id": "10007400000",
+    "name": "Fall 2020 Acerola & Mimikyu",
+    "type": "Ghost",
+    "role": "Tech",
+    "exRole": "Sprint",
+    "img": "icons/Acerola_0778_EX.png"
+  },
+  {
+    "id": "10007000001",
+    "name": "Acerola & Banette",
+    "type": "Ghost",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Acerola_0354_EX.png"
+  },
+  {
+    "id": "10007100000",
+    "name": "Sygna Suit Acerola & Tapu Bulu",
+    "type": "Grass",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Acerola_0787_EX.png"
+  },
+  {
+    "id": "10007410000",
+    "name": "Summer 2024 Acerola & Jellicent",
+    "type": "Ghost",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Acerola_0593_EX.png"
+  },
+  {
+    "id": "10014010000",
+    "name": "Cheren & Stoutland",
+    "type": "Normal",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Cheren_0508_EX.png"
+  },
+  {
+    "id": "10014900000",
+    "name": "Champion Cheren & Tornadus",
+    "type": "Flying",
+    "role": "Tech",
+    "exRole": "Strike (Special)",
+    "img": "icons/Cheren_0641_EX.png"
+  },
+  {
+    "id": "10014010001",
+    "name": "Cheren & Purrloin",
+    "type": "Dark",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Cheren_0509_EX.png"
+  },
+  {
+    "id": "10014010002",
+    "name": "Cheren & Liepard",
+    "type": "Dark",
+    "role": "Sprint",
+    "exRole": "",
+    "img": "icons/Cheren_0510_EX.png"
+  },
+  {
+    "id": "10021000000",
+    "name": "Blue & Pidgeot",
+    "type": "Flying",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Blue_0018_EX.png"
+  },
+  {
+    "id": "10021010000",
+    "name": "Sygna Suit Blue & Blastoise",
+    "type": "Water",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Blue_0009_EX.png"
+  },
+  {
+    "id": "10021800000",
+    "name": "Classic Blue & Aerodactyl",
+    "type": "Rock",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Blue_0142_EX.png"
+  },
+  {
+    "id": "10021900000",
+    "name": "Blue & Arcanine",
+    "type": "Fire",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Blue_0059_EX.png"
+  },
+  {
+    "id": "10021000001",
+    "name": "Blue & Exeggutor",
+    "type": "Grass",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Blue_0103_EX.png"
+  },
+  {
+    "id": "10021900001",
+    "name": "Champion Blue & Zapdos",
+    "type": "Electric",
+    "role": "Support",
+    "exRole": "Strike (Special)",
+    "img": "icons/Blue_0145_EX.png"
+  },
+  {
+    "id": "10021800001",
+    "name": "Classic Blue & Charizard",
+    "type": "Fire",
+    "role": "Field",
+    "exRole": "Strike (Special)",
+    "img": "icons/Blue_0006_EX.png"
+  },
+  {
+    "id": "10021000002",
+    "name": "Blue & Alakazam",
+    "type": "Psychic",
+    "role": "Sprint",
+    "exRole": "",
+    "img": "icons/Blue_0065_EX.png"
+  },
+  {
+    "id": "10021910000",
+    "name": "Arc Suit Blue & Pidgeot",
+    "type": "Flying",
+    "role": "Multi",
+    "exRole": "Strike (Special)",
+    "img": "icons/Blue_0018_2_EX.png"
+  },
+  {
+    "id": "10021400000",
+    "name": "Anniversary 2026 Blue & Dragonite",
+    "type": "Flying",
+    "role": "Strike (Physical)",
+    "exRole": "Field",
+    "img": "icons/Blue_0149_EX.png"
+  },
+  {
+    "id": "10002000000",
+    "name": "Lyra & Meganium",
+    "type": "Grass",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Lyra_0154_EX.png"
+  },
+  {
+    "id": "10002400000",
+    "name": "Summer 2020 Lyra & Jigglypuff",
+    "type": "Fairy",
+    "role": "Strike (Special)",
+    "exRole": "Sprint",
+    "img": "icons/Lyra_0039_EX.png"
+  },
+  {
+    "id": "10002100000",
+    "name": "Sygna Suit Lyra & Celebi",
+    "type": "Grass",
+    "role": "Tech",
+    "exRole": "Field",
+    "img": "icons/Lyra_0251_EX.png"
+  },
+  {
+    "id": "10002000001",
+    "name": "Lyra & Vaporeon",
+    "type": "Water",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Lyra_0134_EX.png"
+  },
+  {
+    "id": "10002410000",
+    "name": "Special Costume Lyra & Phanpy",
+    "type": "Ground",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Lyra_0231_EX.png"
+  },
+  {
+    "id": "10002900000",
+    "name": "Champion Lyra & Entei",
+    "type": "Fire",
+    "role": "Strike (Physical)",
+    "exRole": "Sprint",
+    "img": "icons/Lyra_0244_EX.png"
+  },
+  {
+    "id": "10002410001",
+    "name": "Special Costume Lyra & Marill",
+    "type": "Water",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Lyra_0183_EX.png"
+  },
+  {
+    "id": "10020000000",
+    "name": "Hilbert & Samurott",
+    "type": "Water",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Hilbert_0503_EX.png"
+  },
+  {
+    "id": "10020400000",
+    "name": "Fall 2020 Hilbert & Mightyena",
+    "type": "Dark",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Hilbert_0262_EX.png"
+  },
+  {
+    "id": "10020100000",
+    "name": "Sygna Suit Hilbert & Genesect",
+    "type": "Bug",
+    "role": "Tech",
+    "exRole": "Strike (Special)",
+    "img": "icons/Hilbert_0649_EX.png"
+  },
+  {
+    "id": "10020000008",
+    "name": "Hilbert & Glaceon",
+    "type": "Ice",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Hilbert_0471_EX.png"
+  },
+  {
+    "id": "10020000001",
+    "name": "Hilbert & Thundurus",
+    "type": "Electric",
+    "role": "Field",
+    "exRole": "Support",
+    "img": "icons/Hilbert_0642_EX.png"
+  },
+  {
+    "id": "10020900000",
+    "name": "Champion Hilbert & Kyurem",
+    "type": "Ice",
+    "role": "Field",
+    "exRole": "Strike (Special)",
+    "img": "icons/Hilbert_0646_EX.png"
+  },
+  {
+    "id": "10004000000",
+    "name": "Hilda & Emboar",
+    "type": "Fire",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Hilda_0500_EX.png"
+  },
+  {
+    "id": "10004400000",
+    "name": "Special Costume Hilda & Diancie",
+    "type": "Rock",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Hilda_0719_EX.png"
+  },
+  {
+    "id": "10004410000",
+    "name": "Summer 2022 Hilda & Grapploct",
+    "type": "Fighting",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Hilda_0853_EX.png"
+  },
+  {
+    "id": "10004100000",
+    "name": "Sygna Suit Hilda & Victini",
+    "type": "Fire",
+    "role": "Strike (Physical)",
+    "exRole": "Support",
+    "img": "icons/Hilda_0494_EX.png"
+  },
+  {
+    "id": "10004000008",
+    "name": "Hilda & Leafeon",
+    "type": "Grass",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Hilda_0470_EX.png"
+  },
+  {
+    "id": "10004000001",
+    "name": "Hilda & Tornadus",
+    "type": "Flying",
+    "role": "Field",
+    "exRole": "Support",
+    "img": "icons/Hilda_0641_EX.png"
+  },
+  {
+    "id": "10004900000",
+    "name": "Champion Hilda & Iron Leaves",
+    "type": "Psychic",
+    "role": "Strike (Physical)",
+    "exRole": "Sprint",
+    "img": "icons/Hilda_1010_EX.png"
+  },
+  {
+    "id": "10004000004",
+    "name": "Hilda & Mienfoo",
+    "type": "Fighting",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Hilda_0619_EX.png"
+  },
+  {
+    "id": "10106000000",
+    "name": "Elesa & Zebstrika",
+    "type": "Electric",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Elesa_0523_EX.png"
+  },
+  {
+    "id": "10106100000",
+    "name": "Sygna Suit Elesa & Rotom",
+    "type": "Electric",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Elesa_0479_EX.png"
+  },
+  {
+    "id": "10106800000",
+    "name": "Classic Elesa & Emolga",
+    "type": "Electric",
+    "role": "Tech",
+    "exRole": "Sprint",
+    "img": "icons/Elesa_0587_EX.png"
+  },
+  {
+    "id": "10106000001",
+    "name": "Elesa & Joltik",
+    "type": "Electric",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Elesa_0595_EX.png"
+  },
+  {
+    "id": "10106400000",
+    "name": "Palentine's 2023 Elesa & Togetic",
+    "type": "Flying",
+    "role": "Strike (Physical)",
+    "exRole": "Support",
+    "img": "icons/Elesa_0176_EX.png"
+  },
+  {
+    "id": "10106110000",
+    "name": "Sygna Suit (Alt.) Elesa & Thundurus",
+    "type": "Electric",
+    "role": "Field",
+    "exRole": "Strike (Special)",
+    "img": "icons/Elesa_0642_EX.png"
+  },
+  {
+    "id": "10095000000",
+    "name": "Caitlin & Reuniclus",
+    "type": "Psychic",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Caitlin_0579_EX.png"
+  },
+  {
+    "id": "10095400000",
+    "name": "Fall 2021 Caitlin & Sableye",
+    "type": "Dark",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Caitlin_0302_EX.png"
+  },
+  {
+    "id": "10003000000",
+    "name": "Calem & Meowstic",
+    "type": "Psychic",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Calem_0678_EX.png"
+  },
+  {
+    "id": "10003900000",
+    "name": "Champion Calem & Greninja",
+    "type": "Dark",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Calem_0658_EX.png"
+  },
+  {
+    "id": "10003000001",
+    "name": "Calem & Fennekin",
+    "type": "Fire",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Calem_0653_EX.png"
+  },
+  {
+    "id": "10003000008",
+    "name": "Calem & Sylveon",
+    "type": "Fairy",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Calem_0700_EX.png"
+  },
+  {
+    "id": "10003100000",
+    "name": "Sygna Suit Calem & Delphox",
+    "type": "Psychic",
+    "role": "Strike (Special)",
+    "exRole": "Tech",
+    "img": "icons/Calem_0655_EX.png"
+  },
+  {
+    "id": "10153000000",
+    "name": "Glacia & Glalie",
+    "type": "Ice",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Glacia_0362_EX.png"
+  },
+  {
+    "id": "10048000000",
+    "name": "Grimsley & Liepard",
+    "type": "Dark",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Grimsley_0510_EX.png"
+  },
+  {
+    "id": "10048100000",
+    "name": "Sygna Suit Grimsley & Sharpedo",
+    "type": "Water",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Grimsley_0319_EX.png"
+  },
+  {
+    "id": "10048800000",
+    "name": "Kimono Grimsley & Bisharp",
+    "type": "Steel",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Grimsley_0625_EX.png"
+  },
+  {
+    "id": "10048800001",
+    "name": "Kimono Grimsley & Absol",
+    "type": "Dark",
+    "role": "Sprint",
+    "exRole": "Field",
+    "img": "icons/Grimsley_0359_EX.png"
+  },
+  {
+    "id": "10048000001",
+    "name": "Grimsley & Honchkrow",
+    "type": "Flying",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Grimsley_0430_EX.png"
+  },
+  {
+    "id": "10140000000",
+    "name": "Giovanni & Mewtwo",
+    "type": "Psychic",
+    "role": "Strike (Special)",
+    "exRole": "Field",
+    "img": "icons/Giovanni_0150_EX.png"
+  },
+  {
+    "id": "10140100000",
+    "name": "Sygna Suit Giovanni & Nidoking",
+    "type": "Ground",
+    "role": "Strike (Physical)",
+    "exRole": "Support",
+    "img": "icons/Giovanni_0034_EX.png"
+  },
+  {
+    "id": "10140800000",
+    "name": "Classic Giovanni & Persian",
+    "type": "Normal",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Giovanni_0053_EX.png"
+  },
+  {
+    "id": "10140000001",
+    "name": "Giovanni & Rhydon",
+    "type": "Ground",
+    "role": "Field",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Giovanni_0112_EX.png"
+  },
+  {
+    "id": "10140000002",
+    "name": "Giovanni & Nidorino",
+    "type": "Poison",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Giovanni_0033_EX.png"
+  },
+  {
+    "id": "10140110000",
+    "name": "Sygna Suit (Alt.) Giovanni & Guzzlord",
+    "type": "Dark",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Giovanni_0799_EX.png"
+  },
+  {
+    "id": "10112000000",
+    "name": "Ethan & Typhlosion",
+    "type": "Fire",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Ethan_0157_EX.png"
+  },
+  {
+    "id": "10112100000",
+    "name": "Sygna Suit Ethan & Lugia",
+    "type": "Flying",
+    "role": "Strike (Special)",
+    "exRole": "Field",
+    "img": "icons/Ethan_0249_EX.png"
+  },
+  {
+    "id": "10112000001",
+    "name": "Ethan & Ho-Oh",
+    "type": "Fire",
+    "role": "Sprint",
+    "exRole": "Field",
+    "img": "icons/Ethan_0250_EX.png"
+  },
+  {
+    "id": "10112900000",
+    "name": "Arc Suit Ethan & Lugia",
+    "type": "Flying",
+    "role": "Multi",
+    "exRole": "Field",
+    "img": "icons/Ethan_0249_2_EX.png"
+  },
+  {
+    "id": "10112910000",
+    "name": "Champion Ethan & Raikou",
+    "type": "Electric",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Ethan_0243_EX.png"
+  },
+  {
+    "id": "10112000002",
+    "name": "Ethan & Gyarados",
+    "type": "Water",
+    "role": "Field",
+    "exRole": "Sprint",
+    "img": "icons/Ethan_0130_EX.png"
+  },
+  {
+    "id": "10017000000",
+    "name": "Leaf & Eevee",
+    "type": "Normal",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Leaf_0133_EX.png"
+  },
+  {
+    "id": "10017100000",
+    "name": "Sygna Suit Leaf & Venusaur",
+    "type": "Grass",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Leaf_0003_EX.png"
+  },
+  {
+    "id": "10017900000",
+    "name": "Champion Leaf & Moltres",
+    "type": "Fire",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Leaf_0146_EX.png"
+  },
+  {
+    "id": "10017000001",
+    "name": "Leaf & Clefable",
+    "type": "Fairy",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Leaf_0036_EX.png"
+  },
+  {
+    "id": "10017000002",
+    "name": "Leaf & Blastoise",
+    "type": "Water",
+    "role": "Field",
+    "exRole": "Strike (Special)",
+    "img": "icons/Leaf_0009_EX.png"
+  },
+  {
+    "id": "10017000003",
+    "name": "Leaf & Beedrill",
+    "type": "Bug",
+    "role": "Field",
+    "exRole": "Sprint",
+    "img": "icons/Leaf_0015_EX.png"
+  },
+  {
+    "id": "10111000000",
+    "name": "Lance & Dragonite",
+    "type": "Dragon",
+    "role": "Strike (Physical)",
+    "exRole": "Support",
+    "img": "icons/Lance_0149_EX.png"
+  },
+  {
+    "id": "10111400000",
+    "name": "New Year's 2021 Lance & Gyarados",
+    "type": "Flying",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Lance_0130_EX.png"
+  },
+  {
+    "id": "10111000001",
+    "name": "Lance & Dragonair",
+    "type": "Dragon",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Lance_0148_EX.png"
+  },
+  {
+    "id": "10111000002",
+    "name": "Lance & Kingdra",
+    "type": "Dragon",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Lance_0230_EX.png"
+  },
+  {
+    "id": "10111900000",
+    "name": "Arc Suit Lance & Dragonite",
+    "type": "Dragon",
+    "role": "Multi",
+    "exRole": "Tech",
+    "img": "icons/Lance_0149_2_EX.png"
+  },
+  {
+    "id": "10111000003",
+    "name": "Lance & Charizard",
+    "type": "Flying",
+    "role": "Strike (Physical)",
+    "exRole": "Field",
+    "img": "icons/Lance_0006_EX.png"
+  },
+  {
+    "id": "10111000004",
+    "name": "Lance & Aerodactyl",
+    "type": "Rock",
+    "role": "Sprint",
+    "exRole": "Field",
+    "img": "icons/Lance_0142_EX.png"
+  },
+  {
+    "id": "10091000000",
+    "name": "Cynthia & Garchomp",
+    "type": "Ground",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Cynthia_0445_EX.png"
+  },
+  {
+    "id": "10091010000",
+    "name": "Sygna Suit Cynthia & Kommo-o",
+    "type": "Dragon",
+    "role": "Strike (Special)",
+    "exRole": "Sprint",
+    "img": "icons/Cynthia_0784_EX.png"
+  },
+  {
+    "id": "10091200000",
+    "name": "Sygna Suit (Renegade) Cynthia & Giratina",
+    "type": "Ghost",
+    "role": "Tech",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Cynthia_0487_EX.png"
+  },
+  {
+    "id": "10091000001",
+    "name": "Cynthia & Gastrodon",
+    "type": "Ground",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Cynthia_0423_EX.png"
+  },
+  {
+    "id": "10091100000",
+    "name": "Sygna Suit (Aura) Cynthia & Lucario",
+    "type": "Fighting",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Cynthia_0448_EX.png"
+  },
+  {
+    "id": "10091900000",
+    "name": "Arc Suit Cynthia & Garchomp",
+    "type": "Ground",
+    "role": "Multi",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Cynthia_0445_2_EX.png"
+  },
+  {
+    "id": "10091000002",
+    "name": "Cynthia & Spiritomb",
+    "type": "Ghost",
+    "role": "Sprint",
+    "exRole": "Support",
+    "img": "icons/Cynthia_0442_EX.png"
+  },
+  {
+    "id": "10091400000",
+    "name": "Summer 2025 Cynthia & Milotic",
+    "type": "Water",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Cynthia_0350_EX.png"
+  },
+  {
+    "id": "10091000003",
+    "name": "Cynthia & Glaceon",
+    "type": "Ice",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Cynthia_0471_EX.png"
+  },
+  {
+    "id": "10001000000",
+    "name": "Kukui & Lycanroc",
+    "type": "Rock",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Kukui_0745_EX.png"
+  },
+  {
+    "id": "10129000000",
+    "name": "Zinnia & Rayquaza",
+    "type": "Dragon",
+    "role": "Strike (Special)",
+    "exRole": "Support",
+    "img": "icons/Zinnia_0384_EX.png"
+  },
+  {
+    "id": "10129000001",
+    "name": "Zinnia & Salamence",
+    "type": "Dragon",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Zinnia_0373_EX.png"
+  },
+  {
+    "id": "10129400000",
+    "name": "Special Costume Zinnia & Thievul",
+    "type": "Dark",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Zinnia_0828_EX.png"
+  },
+  {
+    "id": "10090000000",
+    "name": "Steven & Metagross",
+    "type": "Steel",
+    "role": "Strike (Physical)",
+    "exRole": "Support",
+    "img": "icons/Steven_0376_EX.png"
+  },
+  {
+    "id": "10090400000",
+    "name": "Summer 2020 Steven & Sandslash",
+    "type": "Ice",
+    "role": "Strike (Physical)",
+    "exRole": "Sprint",
+    "img": "icons/Steven_0028_EX.png"
+  },
+  {
+    "id": "10090500000",
+    "name": "Anniversary 2021 Steven & Rayquaza",
+    "type": "Flying",
+    "role": "Strike (Physical)",
+    "exRole": "Field",
+    "img": "icons/Steven_0384_EX.png"
+  },
+  {
+    "id": "10090100000",
+    "name": "Sygna Suit Steven & Deoxys",
+    "type": "Psychic",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Steven_0386_EX.png"
+  },
+  {
+    "id": "10090410000",
+    "name": "Special Costume Steven & Stoutland",
+    "type": "Normal",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Steven_0508_EX.png"
+  },
+  {
+    "id": "10090000001",
+    "name": "Steven & Cradily",
+    "type": "Rock",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Steven_0346_EX.png"
+  },
+  {
+    "id": "10090900000",
+    "name": "Arc Suit Steven & Metagross",
+    "type": "Steel",
+    "role": "Multi",
+    "exRole": "Support",
+    "img": "icons/Steven_0376_2_EX.png"
+  },
+  {
+    "id": "10090000002",
+    "name": "Steven & Skarmory",
+    "type": "Steel",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Steven_0227_EX.png"
+  },
+  {
+    "id": "10137000000",
+    "name": "Professor Oak & Mew",
+    "type": "Psychic",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Professor Oak_0151_EX.png"
+  },
+  {
+    "id": "10137000001",
+    "name": "Professor Oak & Nidorino",
+    "type": "Poison",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Professor Oak_0033_EX.png"
+  },
+  {
+    "id": "10157000000",
+    "name": "Valerie & Sylveon",
+    "type": "Fairy",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Valerie_0700_EX.png"
+  },
+  {
+    "id": "10157000001",
+    "name": "Valerie & Mawile",
+    "type": "Fairy",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Valerie_0303_EX.png"
+  },
+  {
+    "id": "10000000000",
+    "name": "Sygna Suit Red & Charizard",
+    "type": "Fire",
+    "role": "Strike (Special)",
+    "exRole": "Tech",
+    "img": "icons/Red_0006_EX.png"
+  },
+  {
+    "id": "10000800000",
+    "name": "Red & Snorlax",
+    "type": "Normal",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Red_0143_EX.png"
+  },
+  {
+    "id": "10000100000",
+    "name": "Sygna Suit (Thunderbolt) Red & Pikachu",
+    "type": "Electric",
+    "role": "Tech",
+    "exRole": "Field",
+    "img": "icons/Red_0025_EX.png"
+  },
+  {
+    "id": "10000900000",
+    "name": "Champion Red & Articuno",
+    "type": "Ice",
+    "role": "Strike (Special)",
+    "exRole": "Tech",
+    "img": "icons/Red_0144_EX.png"
+  },
+  {
+    "id": "10000800001",
+    "name": "Red & Venusaur",
+    "type": "Grass",
+    "role": "Field",
+    "exRole": "Strike (Special)",
+    "img": "icons/Red_0003_EX.png"
+  },
+  {
+    "id": "10000400000",
+    "name": "Anniversary 2025 Red & Charizard",
+    "type": "Dragon",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Red_0006_2_EX.png"
+  },
+  {
+    "id": "10365000000",
+    "name": "1996 Red & Pikachu",
+    "type": "Electric",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Red_0025_2_EX.png"
+  },
+  {
+    "id": "10114000000",
+    "name": "Sabrina & Alakazam",
+    "type": "Psychic",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Sabrina_0065_EX.png"
+  },
+  {
+    "id": "10114400000",
+    "name": "New Year's 2022 Sabrina & Chingling",
+    "type": "Psychic",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Sabrina_0433_EX.png"
+  },
+  {
+    "id": "10114900000",
+    "name": "Arc Suit Sabrina & Alakazam",
+    "type": "Psychic",
+    "role": "Multi",
+    "exRole": "Field",
+    "img": "icons/Sabrina_0065_2_EX.png"
+  },
+  {
+    "id": "10151000000",
+    "name": "Fantina & Mismagius",
+    "type": "Ghost",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Fantina_0429_EX.png"
+  },
+  {
+    "id": "10151000001",
+    "name": "Fantina & Dusknoir",
+    "type": "Ghost",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Fantina_0477_EX.png"
+  },
+  {
+    "id": "10121000000",
+    "name": "Plumeria & Salazzle",
+    "type": "Poison",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Plumeria_0758_EX.png"
+  },
+  {
+    "id": "10121000001",
+    "name": "Plumeria & Gengar",
+    "type": "Poison",
+    "role": "Sprint",
+    "exRole": "Tech",
+    "img": "icons/Plumeria_0094_EX.png"
+  },
+  {
+    "id": "10125000000",
+    "name": "Guzma & Golisopod",
+    "type": "Bug",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Guzma_0768_EX.png"
+  },
+  {
+    "id": "10125400000",
+    "name": "Special Costume Guzma & Buzzwole",
+    "type": "Fighting",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Guzma_0794_EX.png"
+  },
+  {
+    "id": "10125000001",
+    "name": "Guzma & Ariados",
+    "type": "Bug",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Guzma_0168_EX.png"
+  },
+  {
+    "id": "10131000000",
+    "name": "Clemont & Heliolisk",
+    "type": "Electric",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Clemont_0695_EX.png"
+  },
+  {
+    "id": "10131000001",
+    "name": "Clemont & Magneton",
+    "type": "Electric",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Clemont_0082_EX.png"
+  },
+  {
+    "id": "10127000000",
+    "name": "Wallace & Milotic",
+    "type": "Water",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Wallace_0350_EX.png"
+  },
+  {
+    "id": "10127400000",
+    "name": "New Year's 2024 Wallace & Blacephalon",
+    "type": "Fire",
+    "role": "Field",
+    "exRole": "Strike (Special)",
+    "img": "icons/Wallace_0806_EX.png"
+  },
+  {
+    "id": "10133000000",
+    "name": "Silver & Ho-Oh",
+    "type": "Fire",
+    "role": "Strike (Physical)",
+    "exRole": "Sprint",
+    "img": "icons/Silver_0250_EX.png"
+  },
+  {
+    "id": "10133000001",
+    "name": "Silver & Feraligatr",
+    "type": "Water",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Silver_0160_EX.png"
+  },
+  {
+    "id": "10133100000",
+    "name": "Sygna Suit Silver & Sneasel",
+    "type": "Ice",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Silver_0215_EX.png"
+  },
+  {
+    "id": "10133900000",
+    "name": "Champion Silver & Tyranitar",
+    "type": "Rock",
+    "role": "Strike (Physical)",
+    "exRole": "Sprint",
+    "img": "icons/Silver_0248_EX.png"
+  },
+  {
+    "id": "10133000002",
+    "name": "Silver & Crobat",
+    "type": "Flying",
+    "role": "Field",
+    "exRole": "",
+    "img": "icons/Silver_0169_EX.png"
+  },
+  {
+    "id": "10133910000",
+    "name": "Arc Suit Silver & Ho-Oh",
+    "type": "Fire",
+    "role": "Multi",
+    "exRole": "Support",
+    "img": "icons/Silver_0250_2_EX.png"
+  },
+  {
+    "id": "10128000000",
+    "name": "Wally & Gallade",
+    "type": "Fighting",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Wally_0475_EX.png"
+  },
+  {
+    "id": "10128100000",
+    "name": "Sygna Suit Wally & Gardevoir",
+    "type": "Fairy",
+    "role": "Tech",
+    "exRole": "Sprint",
+    "img": "icons/Wally_0282_EX.png"
+  },
+  {
+    "id": "10128000001",
+    "name": "Wally & Delcatty",
+    "type": "Normal",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Wally_0301_EX.png"
+  },
+  {
+    "id": "10128000002",
+    "name": "Wally & Altaria",
+    "type": "Dragon",
+    "role": "Sprint",
+    "exRole": "",
+    "img": "icons/Wally_0334_EX.png"
+  },
+  {
+    "id": "10113000000",
+    "name": "Jasmine & Steelix",
+    "type": "Steel",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Jasmine_0208_EX.png"
+  },
+  {
+    "id": "10113400000",
+    "name": "Special Costume Jasmine & Celesteela",
+    "type": "Steel",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Jasmine_0797_EX.png"
+  },
+  {
+    "id": "10113410000",
+    "name": "Holiday 2022 Jasmine & Ampharos",
+    "type": "Electric",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Jasmine_0181_EX.png"
+  },
+  {
+    "id": "10113000001",
+    "name": "Jasmine & Magnemite",
+    "type": "Steel",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Jasmine_0081_EX.png"
+  },
+  {
+    "id": "10113420000",
+    "name": "Academy Jasmine & Forretress",
+    "type": "Bug",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Jasmine_0205_EX.png"
+  },
+  {
+    "id": "10116000000",
+    "name": "Dawn & Torterra",
+    "type": "Grass",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Dawn_0389_EX.png"
+  },
+  {
+    "id": "10116400000",
+    "name": "Palentine's 2021 Dawn & Alcremie",
+    "type": "Fairy",
+    "role": "Tech",
+    "exRole": "Sprint",
+    "img": "icons/Dawn_0869_EX.png"
+  },
+  {
+    "id": "10116100000",
+    "name": "Sygna Suit Dawn & Cresselia",
+    "type": "Psychic",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Dawn_0488_EX.png"
+  },
+  {
+    "id": "10116410000",
+    "name": "New Year's 2023 Dawn & Oricorio",
+    "type": "Ghost",
+    "role": "Tech",
+    "exRole": "Strike (Special)",
+    "img": "icons/Dawn_0741_EX.png"
+  },
+  {
+    "id": "10116000001",
+    "name": "Dawn & Wormadam",
+    "type": "Bug",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Dawn_0413_EX.png"
+  },
+  {
+    "id": "10116000002",
+    "name": "Dawn & Empoleon",
+    "type": "Steel",
+    "role": "Field",
+    "exRole": "Sprint",
+    "img": "icons/Dawn_0395_EX.png"
+  },
+  {
+    "id": "10116900000",
+    "name": "Champion Dawn & Palkia",
+    "type": "Dragon",
+    "role": "Strike (Special)",
+    "exRole": "Field",
+    "img": "icons/Dawn_0484_EX.png"
+  },
+  {
+    "id": "10170000000",
+    "name": "Burgh & Leavanny",
+    "type": "Bug",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Burgh_0542_EX.png"
+  },
+  {
+    "id": "10170400000",
+    "name": "Spring 2021 Burgh & Togepi",
+    "type": "Fairy",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Burgh_0175_EX.png"
+  },
+  {
+    "id": "10130000000",
+    "name": "Serena & Delphox",
+    "type": "Fire",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Serena_0655_EX.png"
+  },
+  {
+    "id": "10130400000",
+    "name": "Palentine's 2021 Serena & Whimsicott",
+    "type": "Fairy",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Serena_0547_EX.png"
+  },
+  {
+    "id": "10130100000",
+    "name": "Sygna Suit Serena & Zygarde",
+    "type": "Dragon",
+    "role": "Strike (Special)",
+    "exRole": "Support",
+    "img": "icons/Serena_0718_EX.png"
+  },
+  {
+    "id": "10130900000",
+    "name": "Champion Serena & Greninja",
+    "type": "Water",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Serena_0658_EX.png"
+  },
+  {
+    "id": "10130000001",
+    "name": "Serena & Fletchling",
+    "type": "Flying",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Serena_0661_EX.png"
+  },
+  {
+    "id": "10130410000",
+    "name": "Anniversary 2026 Serena & Greninja",
+    "type": "Dark",
+    "role": "Strike (Physical)",
+    "exRole": "Field",
+    "img": "icons/Serena_0658_2_EX.png"
+  },
+  {
+    "id": "10240000000",
+    "name": "Jessie & Arbok",
+    "type": "Poison",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Jessie_0024_5.png"
+  },
+  {
+    "id": "10198000000",
+    "name": "Lucy & Seviper",
+    "type": "Poison",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Lucy_0336_EX.png"
+  },
+  {
+    "id": "10148000000",
+    "name": "Morty & Drifblim",
+    "type": "Ghost",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Morty_0426_EX.png"
+  },
+  {
+    "id": "10148000001",
+    "name": "Morty & Mismagius",
+    "type": "Ghost",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Morty_0429_EX.png"
+  },
+  {
+    "id": "10148400000",
+    "name": "Fall 2021 Morty & Banette",
+    "type": "Ghost",
+    "role": "Tech",
+    "exRole": "Sprint",
+    "img": "icons/Morty_0354_EX.png"
+  },
+  {
+    "id": "10148100000",
+    "name": "Sygna Suit Morty & Ho-Oh",
+    "type": "Fire",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Morty_0250_EX.png"
+  },
+  {
+    "id": "10148000002",
+    "name": "Morty & Gastly",
+    "type": "Ghost",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Morty_0092_EX.png"
+  },
+  {
+    "id": "10148410000",
+    "name": "Academy Morty & Typhlosion",
+    "type": "Ghost",
+    "role": "Tech",
+    "exRole": "Field",
+    "img": "icons/Morty_0157_EX.png"
+  },
+  {
+    "id": "10194000000",
+    "name": "Cyrus & Palkia",
+    "type": "Dragon",
+    "role": "Strike (Special)",
+    "exRole": "Support",
+    "img": "icons/Cyrus_0484_EX.png"
+  },
+  {
+    "id": "10194100000",
+    "name": "Sygna Suit Cyrus & Darkrai",
+    "type": "Dark",
+    "role": "Tech",
+    "exRole": "Field",
+    "img": "icons/Cyrus_0491_EX.png"
+  },
+  {
+    "id": "10194000001",
+    "name": "Cyrus & Weavile",
+    "type": "Ice",
+    "role": "Field",
+    "exRole": "Support",
+    "img": "icons/Cyrus_0461_EX.png"
+  },
+  {
+    "id": "10120000000",
+    "name": "Lusamine & Pheromosa",
+    "type": "Bug",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Lusamine_0795_EX.png"
+  },
+  {
+    "id": "10120100000",
+    "name": "Sygna Suit Lusamine & Necrozma",
+    "type": "Psychic",
+    "role": "Strike (Special)",
+    "exRole": "Support",
+    "img": "icons/Lusamine_0800_EX.png"
+  },
+  {
+    "id": "10120000001",
+    "name": "Lusamine & Lilligant",
+    "type": "Grass",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Lusamine_0549_EX.png"
+  },
+  {
+    "id": "10120000002",
+    "name": "Lusamine & Milotic",
+    "type": "Water",
+    "role": "Sprint",
+    "exRole": "",
+    "img": "icons/Lusamine_0350_EX.png"
+  },
+  {
+    "id": "10120110000",
+    "name": "Sygna Suit (Alt.) Lusamine & Nihilego",
+    "type": "Rock",
+    "role": "Strike (Special)",
+    "exRole": "Field",
+    "img": "icons/Lusamine_0793_EX.png"
+  },
+  {
+    "id": "10119000000",
+    "name": "Gladion & Silvally",
+    "type": "Normal",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Gladion_0773_EX.png"
+  },
+  {
+    "id": "10119000001",
+    "name": "Gladion & Golbat",
+    "type": "Poison",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Gladion_0042_EX.png"
+  },
+  {
+    "id": "10119100000",
+    "name": "Sygna Suit Gladion & Magearna",
+    "type": "Fairy",
+    "role": "Strike (Special)",
+    "exRole": "Sprint",
+    "img": "icons/Gladion_0801_EX.png"
+  },
+  {
+    "id": "10119000002",
+    "name": "Gladion & Weavile",
+    "type": "Ice",
+    "role": "Field",
+    "exRole": "",
+    "img": "icons/Gladion_0461_EX.png"
+  },
+  {
+    "id": "10119400000",
+    "name": "Academy Gladion & Porygon-Z",
+    "type": "Normal",
+    "role": "Strike (Special)",
+    "exRole": "Tech",
+    "img": "icons/Gladion_0474_EX.png"
+  },
+  {
+    "id": "10119900000",
+    "name": "Arc Suit Gladion & Silvally",
+    "type": "Normal",
+    "role": "Multi",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Gladion_0773_2_EX.png"
+  },
+  {
+    "id": "10118000000",
+    "name": "Lillie & Clefairy",
+    "type": "Fairy",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Lillie_0035_EX.png"
+  },
+  {
+    "id": "10118400000",
+    "name": "New Year's 2021 Lillie & Ribombee",
+    "type": "Bug",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Lillie_0743_EX.png"
+  },
+  {
+    "id": "10118500000",
+    "name": "Anniversary 2021 Lillie & Lunala",
+    "type": "Ghost",
+    "role": "Strike (Special)",
+    "exRole": "Tech",
+    "img": "icons/Lillie_0792_EX.png"
+  },
+  {
+    "id": "10118410000",
+    "name": "Special Costume Lillie & Polteageist",
+    "type": "Ghost",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Lillie_0855_EX.png"
+  },
+  {
+    "id": "10118000001",
+    "name": "Lillie & Comfey",
+    "type": "Fairy",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Lillie_0764_EX.png"
+  },
+  {
+    "id": "10118510000",
+    "name": "Anniversary 2024 Lillie & Solgaleo",
+    "type": "Steel",
+    "role": "Sprint",
+    "exRole": "Field",
+    "img": "icons/Lillie_0791_EX.png"
+  },
+  {
+    "id": "10118420000",
+    "name": "Holiday 2024 Lillie & Primarina",
+    "type": "Fairy",
+    "role": "Sprint",
+    "exRole": "Support",
+    "img": "icons/Lillie_0730_EX.png"
+  },
+  {
+    "id": "10241000000",
+    "name": "James & Weezing",
+    "type": "Poison",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/James_0110_5.png"
+  },
+  {
+    "id": "10115000000",
+    "name": "Volkner & Luxray",
+    "type": "Electric",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Volkner_0405_EX.png"
+  },
+  {
+    "id": "10115400000",
+    "name": "New Year's 2022 Volkner & Electivire",
+    "type": "Electric",
+    "role": "Strike (Special)",
+    "exRole": "Tech",
+    "img": "icons/Volkner_0466_EX.png"
+  },
+  {
+    "id": "10115000001",
+    "name": "Volkner & Raichu",
+    "type": "Electric",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Volkner_0026_EX.png"
+  },
+  {
+    "id": "10183000000",
+    "name": "Molayne & Dugtrio",
+    "type": "Steel",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Molayne_0051_EX.png"
+  },
+  {
+    "id": "10215000000",
+    "name": "Lisia & Altaria",
+    "type": "Dragon",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Lisia_0334_EX.png"
+  },
+  {
+    "id": "10215400000",
+    "name": "New Year's 2023 Lisia & Rapidash",
+    "type": "Fairy",
+    "role": "Strike (Physical)",
+    "exRole": "Field",
+    "img": "icons/Lisia_0078_EX.png"
+  },
+  {
+    "id": "10132000000",
+    "name": "Alder & Volcarona",
+    "type": "Bug",
+    "role": "Strike (Special)",
+    "exRole": "Field",
+    "img": "icons/Alder_0637_EX.png"
+  },
+  {
+    "id": "10132900000",
+    "name": "Arc Suit Alder & Volcarona",
+    "type": "Bug",
+    "role": "Multi",
+    "exRole": "Sprint",
+    "img": "icons/Alder_0637_2_EX.png"
+  },
+  {
+    "id": "10100000000",
+    "name": "Nate & Braviary",
+    "type": "Flying",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Nate_0628_EX.png"
+  },
+  {
+    "id": "10100900000",
+    "name": "Champion Nate & Haxorus",
+    "type": "Dragon",
+    "role": "Strike (Physical)",
+    "exRole": "Field",
+    "img": "icons/Nate_0612_EX.png"
+  },
+  {
+    "id": "10102000000",
+    "name": "Bianca & Musharna",
+    "type": "Psychic",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Bianca_0518_EX.png"
+  },
+  {
+    "id": "10102900000",
+    "name": "Champion Bianca & Virizion",
+    "type": "Fighting",
+    "role": "Strike (Physical)",
+    "exRole": "Support",
+    "img": "icons/Bianca_0640_EX.png"
+  },
+  {
+    "id": "10102000001",
+    "name": "Bianca & Chandelure",
+    "type": "Fire",
+    "role": "Sprint",
+    "exRole": "",
+    "img": "icons/Bianca_0609_EX.png"
+  },
+  {
+    "id": "10243000000",
+    "name": "Gloria & Zacian",
+    "type": "Steel",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Gloria_0888_EX.png"
+  },
+  {
+    "id": "10243400000",
+    "name": "Summer 2021 Gloria & Inteleon",
+    "type": "Water",
+    "role": "Strike (Special)",
+    "exRole": "Sprint",
+    "img": "icons/Gloria_0818_EX.png"
+  },
+  {
+    "id": "10243800000",
+    "name": "Dojo Uniform Gloria & Urshifu",
+    "type": "Water",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Gloria_0892_EX.png"
+  },
+  {
+    "id": "10243000001",
+    "name": "Gloria & Thwackey",
+    "type": "Grass",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Gloria_0811_EX.png"
+  },
+  {
+    "id": "10243810000",
+    "name": "Alt. 2 Gloria & Cinderace",
+    "type": "Fire",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Gloria_0815_EX.png"
+  },
+  {
+    "id": "10243410000",
+    "name": "Anniversary 2025 Gloria & Cinderace",
+    "type": "Rock",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Gloria_0815_2_EX.png"
+  },
+  {
+    "id": "10089000000",
+    "name": "N & Zekrom",
+    "type": "Electric",
+    "role": "Strike (Physical)",
+    "exRole": "Field",
+    "img": "icons/N_0644_EX.png"
+  },
+  {
+    "id": "10089400000",
+    "name": "Anniversary 2021 N & Reshiram",
+    "type": "Fire",
+    "role": "Tech",
+    "exRole": "Strike (Special)",
+    "img": "icons/N_0643_EX.png"
+  },
+  {
+    "id": "10089410000",
+    "name": "Summer 2022 N & Zoroark",
+    "type": "Dark",
+    "role": "Strike (Special)",
+    "exRole": "Tech",
+    "img": "icons/N_0571_EX.png"
+  },
+  {
+    "id": "10089000001",
+    "name": "N & Sigilyph",
+    "type": "Psychic",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/N_0561_EX.png"
+  },
+  {
+    "id": "10089100000",
+    "name": "Sygna Suit N & Kyurem",
+    "type": "Ice",
+    "role": "Tech",
+    "exRole": "Strike (Physical)",
+    "img": "icons/N_0646_EX.png"
+  },
+  {
+    "id": "10089900000",
+    "name": "Arc Suit N & Zoroark",
+    "type": "Dark",
+    "role": "Multi",
+    "exRole": "Tech",
+    "img": "icons/N_0571_2_EX.png"
+  },
+  {
+    "id": "10089000002",
+    "name": "N & Archeops",
+    "type": "Rock",
+    "role": "Sprint",
+    "exRole": "",
+    "img": "icons/N_0567_EX.png"
+  },
+  {
+    "id": "10089000003",
+    "name": "N & Landorus",
+    "type": "Ground",
+    "role": "Field",
+    "exRole": "Support",
+    "img": "icons/N_0645_EX.png"
+  },
+  {
+    "id": "10126000000",
+    "name": "May & Swampert",
+    "type": "Water",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/May_0260_EX.png"
+  },
+  {
+    "id": "10126400000",
+    "name": "Spring 2021 May & Lopunny",
+    "type": "Normal",
+    "role": "Strike (Physical)",
+    "exRole": "Support",
+    "img": "icons/May_0428_EX.png"
+  },
+  {
+    "id": "10126500000",
+    "name": "Anniversary 2022 May & Latias",
+    "type": "Psychic",
+    "role": "Tech",
+    "exRole": "Field",
+    "img": "icons/May_0380_EX.png"
+  },
+  {
+    "id": "10126100000",
+    "name": "Sygna Suit May & Blaziken",
+    "type": "Fire",
+    "role": "Tech",
+    "exRole": "Sprint",
+    "img": "icons/May_0257_EX.png"
+  },
+  {
+    "id": "10126000001",
+    "name": "May & Wailmer",
+    "type": "Water",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/May_0320_EX.png"
+  },
+  {
+    "id": "10126900000",
+    "name": "Champion May & Kyogre",
+    "type": "Water",
+    "role": "Field",
+    "exRole": "Strike (Special)",
+    "img": "icons/May_0382_EX.png"
+  },
+  {
+    "id": "10124000000",
+    "name": "Mallow & Tsareena",
+    "type": "Grass",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Mallow_0763_EX.png"
+  },
+  {
+    "id": "10124400000",
+    "name": "Palentine's 2023 Mallow & Appletun",
+    "type": "Dragon",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Mallow_0842_EX.png"
+  },
+  {
+    "id": "10124000001",
+    "name": "Mallow & Shiinotic",
+    "type": "Grass",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Mallow_0756_EX.png"
+  },
+  {
+    "id": "10196000000",
+    "name": "Lysandre & Yveltal",
+    "type": "Flying",
+    "role": "Strike (Special)",
+    "exRole": "Sprint",
+    "img": "icons/Lysandre_0717_EX.png"
+  },
+  {
+    "id": "10196100000",
+    "name": "Sygna Suit Lysandre & Volcanion",
+    "type": "Water",
+    "role": "Strike (Special)",
+    "exRole": "Tech",
+    "img": "icons/Lysandre_0721_EX.png"
+  },
+  {
+    "id": "10196110000",
+    "name": "Sygna Suit (Alt.) Lysandre & Chi-Yu",
+    "type": "Fire",
+    "role": "Field",
+    "exRole": "Sprint",
+    "img": "icons/Lysandre_1004_EX.png"
+  },
+  {
+    "id": "10136000000",
+    "name": "Professor Sycamore & Xerneas",
+    "type": "Fairy",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Professor Sycamore_0716_EX.png"
+  },
+  {
+    "id": "10136000001",
+    "name": "Professor Sycamore & Bulbasaur",
+    "type": "Grass",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Professor Sycamore_0001_EX.png"
+  },
+  {
+    "id": "10136400000",
+    "name": "Holiday 2023 Professor Sycamore & Gogoat",
+    "type": "Grass",
+    "role": "Support",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Professor Sycamore_0673_EX.png"
+  },
+  {
+    "id": "10136000003",
+    "name": "Professor Sycamore & Charmander",
+    "type": "Fire",
+    "role": "Field",
+    "exRole": "Support",
+    "img": "icons/Professor Sycamore_0004_EX.png"
+  },
+  {
+    "id": "10256000000",
+    "name": "Piers & Obstagoon",
+    "type": "Dark",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Piers_0862_EX.png"
+  },
+  {
+    "id": "10256100000",
+    "name": "Sygna Suit Piers & Toxtricity",
+    "type": "Electric",
+    "role": "Strike (Special)",
+    "exRole": "Support",
+    "img": "icons/Piers_0849_EX.png"
+  },
+  {
+    "id": "10256000001",
+    "name": "Piers & Skuntank",
+    "type": "Dark",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Piers_0435_EX.png"
+  },
+  {
+    "id": "10247000000",
+    "name": "Leon & Charizard",
+    "type": "Fire",
+    "role": "Strike (Special)",
+    "exRole": "Support",
+    "img": "icons/Leon_0006_EX.png"
+  },
+  {
+    "id": "10247100000",
+    "name": "Sygna Suit Leon & Eternatus",
+    "type": "Dragon",
+    "role": "Strike (Special)",
+    "exRole": "Support",
+    "img": "icons/Leon_0890_EX.png"
+  },
+  {
+    "id": "10247400000",
+    "name": "Holiday 2021 Leon & Calyrex",
+    "type": "Ice",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Leon_0898_EX.png"
+  },
+  {
+    "id": "10247800000",
+    "name": "Alt. Leon & Dragapult",
+    "type": "Dragon",
+    "role": "Tech",
+    "exRole": "Sprint",
+    "img": "icons/Leon_0887_EX.png"
+  },
+  {
+    "id": "10247900000",
+    "name": "Arc Suit Leon & Charizard",
+    "type": "Fire",
+    "role": "Multi",
+    "exRole": "Tech",
+    "img": "icons/Leon_0006_2_EX.png"
+  },
+  {
+    "id": "10247000001",
+    "name": "Leon & Seismitoad",
+    "type": "Ground",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Leon_0537_EX.png"
+  },
+  {
+    "id": "10245000000",
+    "name": "Marnie & Morpeko",
+    "type": "Electric",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Marnie_0877_EX.png"
+  },
+  {
+    "id": "10245400000",
+    "name": "Summer 2021 Marnie & Grimmsnarl",
+    "type": "Fairy",
+    "role": "Tech",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Marnie_0861_EX.png"
+  },
+  {
+    "id": "10245410000",
+    "name": "Palentine's 2022 Marnie & Mawile",
+    "type": "Steel",
+    "role": "Tech",
+    "exRole": "Field",
+    "img": "icons/Marnie_0303_EX.png"
+  },
+  {
+    "id": "10245000001",
+    "name": "Marnie & Toxicroak",
+    "type": "Poison",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Marnie_0454_EX.png"
+  },
+  {
+    "id": "10245900000",
+    "name": "Champion Marnie & Moltres",
+    "type": "Dark",
+    "role": "Strike (Special)",
+    "exRole": "Support",
+    "img": "icons/Marnie_0146_EX.png"
+  },
+  {
+    "id": "10245000002",
+    "name": "Marnie & Scrafty",
+    "type": "Dark",
+    "role": "Field",
+    "exRole": "",
+    "img": "icons/Marnie_0560_EX.png"
+  },
+  {
+    "id": "10245000003",
+    "name": "Marnie & Cinderace",
+    "type": "Fire",
+    "role": "Field",
+    "exRole": "Support",
+    "img": "icons/Marnie_0815_EX.png"
+  },
+  {
+    "id": "10245000004",
+    "name": "Marnie & Liepard",
+    "type": "Dark",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Marnie_0510_EX.png"
+  },
+  {
+    "id": "10245420000",
+    "name": "Academy Marnie & Cyclizar",
+    "type": "Dragon",
+    "role": "Sprint",
+    "exRole": "Tech",
+    "img": "icons/Marnie_0967_EX.png"
+  },
+  {
+    "id": "10245800000",
+    "name": "Alt. Marnie & Grimmsnarl",
+    "type": "Dark",
+    "role": "Field",
+    "exRole": "Support",
+    "img": "icons/Marnie_0861_2_EX.png"
+  },
+  {
+    "id": "10158000000",
+    "name": "Diantha & Gardevoir",
+    "type": "Fairy",
+    "role": "Strike (Special)",
+    "exRole": "Tech",
+    "img": "icons/Diantha_0282_EX.png"
+  },
+  {
+    "id": "10158400000",
+    "name": "Special Costume Diantha & Keldeo",
+    "type": "Fighting",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Diantha_0647_EX.png"
+  },
+  {
+    "id": "10158100000",
+    "name": "Sygna Suit Diantha & Diancie",
+    "type": "Rock",
+    "role": "Tech",
+    "exRole": "Field",
+    "img": "icons/Diantha_0719_EX.png"
+  },
+  {
+    "id": "10158000001",
+    "name": "Diantha & Tyrantrum",
+    "type": "Rock",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Diantha_0697_EX.png"
+  },
+  {
+    "id": "10158900000",
+    "name": "Arc Suit Diantha & Gardevoir",
+    "type": "Fairy",
+    "role": "Multi",
+    "exRole": "Strike (Special)",
+    "img": "icons/Diantha_0282_2_EX.png"
+  },
+  {
+    "id": "10123000000",
+    "name": "Selene & Decidueye",
+    "type": "Grass",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Selene_0724_EX.png"
+  },
+  {
+    "id": "10123000001",
+    "name": "Selene & Umbreon",
+    "type": "Dark",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Selene_0197_EX.png"
+  },
+  {
+    "id": "10123400000",
+    "name": "Special Costume Selene & Scizor",
+    "type": "Steel",
+    "role": "Field",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Selene_0212_EX.png"
+  },
+  {
+    "id": "10123800000",
+    "name": "Alt. Selene & Nihilego",
+    "type": "Rock",
+    "role": "Strike (Special)",
+    "exRole": "Tech",
+    "img": "icons/Selene_0793_EX.png"
+  },
+  {
+    "id": "10123900000",
+    "name": "Champion Selene & Necrozma",
+    "type": "Ghost",
+    "role": "Sprint",
+    "exRole": "Field",
+    "img": "icons/Selene_0800_EX.png"
+  },
+  {
+    "id": "10123000002",
+    "name": "Selene & Primarina",
+    "type": "Fairy",
+    "role": "Field",
+    "exRole": "Tech",
+    "img": "icons/Selene_0730_EX.png"
+  },
+  {
+    "id": "10123000003",
+    "name": "Selene & Lycanroc",
+    "type": "Rock",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Selene_0745_EX.png"
+  },
+  {
+    "id": "10122000000",
+    "name": "Elio & Primarina",
+    "type": "Water",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Elio_0730_EX.png"
+  },
+  {
+    "id": "10122000001",
+    "name": "Elio & Espeon",
+    "type": "Psychic",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Elio_0196_EX.png"
+  },
+  {
+    "id": "10122800000",
+    "name": "Alt. Elio & Stakataka",
+    "type": "Rock",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Elio_0805_EX.png"
+  },
+  {
+    "id": "10122900000",
+    "name": "Champion Elio & Necrozma",
+    "type": "Steel",
+    "role": "Strike (Physical)",
+    "exRole": "Sprint",
+    "img": "icons/Elio_0800_EX.png"
+  },
+  {
+    "id": "10122000002",
+    "name": "Elio & Decidueye",
+    "type": "Ghost",
+    "role": "Field",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Elio_0724_EX.png"
+  },
+  {
+    "id": "10257000000",
+    "name": "Raihan & Duraludon",
+    "type": "Steel",
+    "role": "Strike (Special)",
+    "exRole": "Tech",
+    "img": "icons/Raihan_0884_EX.png"
+  },
+  {
+    "id": "10257400000",
+    "name": "Anniversary 2022 Raihan & Flygon",
+    "type": "Dragon",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Raihan_0330_EX.png"
+  },
+  {
+    "id": "10257000001",
+    "name": "Raihan & Gigalith",
+    "type": "Rock",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Raihan_0526_EX.png"
+  },
+  {
+    "id": "10257410000",
+    "name": "New Year's 2025 Raihan & Sandaconda",
+    "type": "Ground",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Raihan_0844_EX.png"
+  },
+  {
+    "id": "10195000000",
+    "name": "Ghetsis & Kyurem",
+    "type": "Ice",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Ghetsis_0646_EX.png"
+  },
+  {
+    "id": "10195100000",
+    "name": "Sygna Suit Ghetsis & Chien-Pao",
+    "type": "Ice",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Ghetsis_1002_EX.png"
+  },
+  {
+    "id": "10249000000",
+    "name": "Nessa & Drednaw",
+    "type": "Water",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Nessa_0834_EX.png"
+  },
+  {
+    "id": "10249400000",
+    "name": "Holiday 2021 Nessa & Eiscue",
+    "type": "Ice",
+    "role": "Tech",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Nessa_0875_EX.png"
+  },
+  {
+    "id": "10249000001",
+    "name": "Nessa & Barraskewda",
+    "type": "Water",
+    "role": "Field",
+    "exRole": "",
+    "img": "icons/Nessa_0847_EX.png"
+  },
+  {
+    "id": "10250000000",
+    "name": "Bea & Sirfetch'd",
+    "type": "Fighting",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Bea_0865_EX.png"
+  },
+  {
+    "id": "10250400000",
+    "name": "Palentine's 2022 Bea & Vanilluxe",
+    "type": "Ice",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Bea_0584_EX.png"
+  },
+  {
+    "id": "10250000001",
+    "name": "Bea & Hitmontop",
+    "type": "Fighting",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Bea_0237_EX.png"
+  },
+  {
+    "id": "10250800000",
+    "name": "Alt. Bea & Machamp",
+    "type": "Fighting",
+    "role": "Sprint",
+    "exRole": "Field",
+    "img": "icons/Bea_0068_EX.png"
+  },
+  {
+    "id": "10192000000",
+    "name": "Maxie & Groudon",
+    "type": "Ground",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Maxie_0383_EX.png"
+  },
+  {
+    "id": "10192400000",
+    "name": "Fall 2026 Maxie & Ting-Lu",
+    "type": "Ground",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Maxie_1003_EX.png"
+  },
+  {
+    "id": "10193000000",
+    "name": "Archie & Kyogre",
+    "type": "Water",
+    "role": "Strike (Special)",
+    "exRole": "Tech",
+    "img": "icons/Archie_0382_EX.png"
+  },
+  {
+    "id": "10193400000",
+    "name": "Fall 2026 Archie & Wo-Chien",
+    "type": "Grass",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Archie_1001_EX.png"
+  },
+  {
+    "id": "10160000000",
+    "name": "Lana & Araquanid",
+    "type": "Water",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Lana_0752_EX.png"
+  },
+  {
+    "id": "10160100000",
+    "name": "Sygna Suit Lana & Tapu Lele",
+    "type": "Psychic",
+    "role": "Strike (Physical)",
+    "exRole": "Sprint",
+    "img": "icons/Lana_0786_EX.png"
+  },
+  {
+    "id": "10160000001",
+    "name": "Lana & Lanturn",
+    "type": "Water",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Lana_0171_EX.png"
+  },
+  {
+    "id": "10160000002",
+    "name": "Lana & Cloyster",
+    "type": "Water",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Lana_0091_EX.png"
+  },
+  {
+    "id": "10160400000",
+    "name": "New Year’s 2026 Lana & Dondozo",
+    "type": "Dragon",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Lana_0977_EX.png"
+  },
+  {
+    "id": "10149000000",
+    "name": "Kiawe & Marowak",
+    "type": "Fire",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Kiawe_0105_EX.png"
+  },
+  {
+    "id": "10149000001",
+    "name": "Kiawe & Arcanine",
+    "type": "Fire",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Kiawe_0059_EX.png"
+  },
+  {
+    "id": "10161000000",
+    "name": "Hala & Crabominable",
+    "type": "Ice",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Hala_0740_EX.png"
+  },
+  {
+    "id": "10117000000",
+    "name": "The Masked Royal & Incineroar",
+    "type": "Dark",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/The Masked Royal_0727_EX.png"
+  },
+  {
+    "id": "10108000000",
+    "name": "Ingo & Excadrill",
+    "type": "Ground",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Ingo_0530_EX.png"
+  },
+  {
+    "id": "10108400000",
+    "name": "Special Costume Ingo & Accelgor",
+    "type": "Bug",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Ingo_0617_EX.png"
+  },
+  {
+    "id": "10108100000",
+    "name": "Sygna Suit Ingo & Chandelure",
+    "type": "Ghost",
+    "role": "Sprint",
+    "exRole": "Tech",
+    "img": "icons/Ingo_0609_EX.png"
+  },
+  {
+    "id": "10108000001",
+    "name": "Ingo & Boldore",
+    "type": "Rock",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Ingo_0525_EX.png"
+  },
+  {
+    "id": "10109000000",
+    "name": "Emmet & Archeops",
+    "type": "Rock",
+    "role": "Strike (Physical)",
+    "exRole": "Support",
+    "img": "icons/Emmet_0567_EX.png"
+  },
+  {
+    "id": "10109400000",
+    "name": "Special Costume Emmet & Escavalier",
+    "type": "Bug",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Emmet_0589_EX.png"
+  },
+  {
+    "id": "10109100000",
+    "name": "Sygna Suit Emmet & Eelektross",
+    "type": "Electric",
+    "role": "Field",
+    "exRole": "Tech",
+    "img": "icons/Emmet_0604_EX.png"
+  },
+  {
+    "id": "10109000001",
+    "name": "Emmet & Gurdurr",
+    "type": "Fighting",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Emmet_0533_EX.png"
+  },
+  {
+    "id": "10205000000",
+    "name": "Evelyn & Entei",
+    "type": "Fire",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Evelyn_0244_EX.png"
+  },
+  {
+    "id": "10066010000",
+    "name": "Lear & Hoopa",
+    "type": "Psychic",
+    "role": "Tech",
+    "exRole": "Strike (Special)",
+    "img": "icons/Lear_0720_EX.png"
+  },
+  {
+    "id": "10066100000",
+    "name": "Sygna Suit Lear & Gholdengo",
+    "type": "Steel",
+    "role": "Sprint",
+    "exRole": "Strike (Special)",
+    "img": "icons/Lear_1000_EX.png"
+  },
+  {
+    "id": "10066010001",
+    "name": "Lear & Krookodile",
+    "type": "Dark",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Lear_0553_EX.png"
+  },
+  {
+    "id": "10067010000",
+    "name": "Rachel & Umbreon",
+    "type": "Dark",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Rachel_0197_EX.png"
+  },
+  {
+    "id": "10067010001",
+    "name": "Rachel & Gimmighoul",
+    "type": "Ghost",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Rachel_0999_EX.png"
+  },
+  {
+    "id": "10068010000",
+    "name": "Sawyer & Honchkrow",
+    "type": "Dark",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Sawyer_0430_EX.png"
+  },
+  {
+    "id": "10068010001",
+    "name": "Sawyer & Gimmighoul",
+    "type": "Ghost",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Sawyer_0999_EX.png"
+  },
+  {
+    "id": "10150000000",
+    "name": "Falkner & Swellow",
+    "type": "Flying",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Falkner_0277_EX.png"
+  },
+  {
+    "id": "10150000001",
+    "name": "Falkner & Pidgeot",
+    "type": "Flying",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Falkner_0018_EX.png"
+  },
+  {
+    "id": "10150000002",
+    "name": "Falkner & Noctowl",
+    "type": "Flying",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Falkner_0164_EX.png"
+  },
+  {
+    "id": "10135000000",
+    "name": "Sidney & Absol",
+    "type": "Dark",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Sidney_0359_EX.png"
+  },
+  {
+    "id": "10244000000",
+    "name": "Hop & Zamazenta",
+    "type": "Steel",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Hop_0889_EX.png"
+  },
+  {
+    "id": "10244900000",
+    "name": "Champion Hop & Zapdos",
+    "type": "Fighting",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Hop_0145_EX.png"
+  },
+  {
+    "id": "10244000001",
+    "name": "Hop & Rillaboom",
+    "type": "Grass",
+    "role": "Field",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Hop_0812_EX.png"
+  },
+  {
+    "id": "10244000002",
+    "name": "Hop & Pincurchin",
+    "type": "Electric",
+    "role": "Field",
+    "exRole": "",
+    "img": "icons/Hop_0871_EX.png"
+  },
+  {
+    "id": "10244000003",
+    "name": "Hop & Zacian",
+    "type": "Steel",
+    "role": "Sprint",
+    "exRole": "Tech",
+    "img": "icons/Hop_0888_EX.png"
+  },
+  {
+    "id": "10251000000",
+    "name": "Allister & Gengar",
+    "type": "Ghost",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Allister_0094_EX.png"
+  },
+  {
+    "id": "10251400000",
+    "name": "Fall 2022 Allister & Gourgeist",
+    "type": "Ghost",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Allister_0711_EX.png"
+  },
+  {
+    "id": "10159000000",
+    "name": "Darach & Staraptor",
+    "type": "Flying",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Darach_0398_EX.png"
+  },
+  {
+    "id": "10259000000",
+    "name": "Sonia & Yamper",
+    "type": "Electric",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Sonia_0835_EX.png"
+  },
+  {
+    "id": "10259400000",
+    "name": "Special Costume Sonia & Tsareena",
+    "type": "Grass",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Sonia_0763_EX.png"
+  },
+  {
+    "id": "10259410000",
+    "name": "Academy Sonia & Corviknight",
+    "type": "Steel",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Sonia_0823_EX.png"
+  },
+  {
+    "id": "10162000000",
+    "name": "Lucas & Dialga",
+    "type": "Dragon",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Lucas_0483_EX.png"
+  },
+  {
+    "id": "10162000001",
+    "name": "Lucas & Flareon",
+    "type": "Fire",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Lucas_0136_EX.png"
+  },
+  {
+    "id": "10162000002",
+    "name": "Lucas & Torterra",
+    "type": "Ground",
+    "role": "Field",
+    "exRole": "Sprint",
+    "img": "icons/Lucas_0389_EX.png"
+  },
+  {
+    "id": "10162900000",
+    "name": "Champion Lucas & Dialga",
+    "type": "Dragon",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Lucas_0483_2_EX.png"
+  },
+  {
+    "id": "10152000000",
+    "name": "Aaron & Vespiquen",
+    "type": "Bug",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Aaron_0416_EX.png"
+  },
+  {
+    "id": "10152000001",
+    "name": "Aaron & Dustox",
+    "type": "Bug",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Aaron_0269_EX.png"
+  },
+  {
+    "id": "10154000000",
+    "name": "Bertha & Hippowdon",
+    "type": "Ground",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Bertha_0450_EX.png"
+  },
+  {
+    "id": "10176000000",
+    "name": "Lucian & Girafarig",
+    "type": "Psychic",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Lucian_0203_EX.png"
+  },
+  {
+    "id": "10246000000",
+    "name": "Bede & Hatterene",
+    "type": "Fairy",
+    "role": "Tech",
+    "exRole": "Field",
+    "img": "icons/Bede_0858_EX.png"
+  },
+  {
+    "id": "10246900000",
+    "name": "Champion Bede & Articuno",
+    "type": "Psychic",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Bede_0144_EX.png"
+  },
+  {
+    "id": "10246000001",
+    "name": "Bede & Inteleon",
+    "type": "Water",
+    "role": "Field",
+    "exRole": "Tech",
+    "img": "icons/Bede_0818_EX.png"
+  },
+  {
+    "id": "10246100000",
+    "name": "Sygna Suit Bede & Iron Valiant",
+    "type": "Fighting",
+    "role": "Sprint",
+    "exRole": "Strike (Special)",
+    "img": "icons/Bede_1006_EX.png"
+  },
+  {
+    "id": "10246000002",
+    "name": "Bede & Mawile",
+    "type": "Fairy",
+    "role": "Field",
+    "exRole": "",
+    "img": "icons/Bede_0303_EX.png"
+  },
+  {
+    "id": "10246800000",
+    "name": "Alt. Bede & Rapidash",
+    "type": "Fairy",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Bede_0078_EX.png"
+  },
+  {
+    "id": "10246000003",
+    "name": "Bede & Hattrem",
+    "type": "Psychic",
+    "role": "Field",
+    "exRole": "",
+    "img": "icons/Bede_0857_EX.png"
+  },
+  {
+    "id": "10217000000",
+    "name": "Looker & Croagunk",
+    "type": "Poison",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Looker_0453_EX.png"
+  },
+  {
+    "id": "10222000000",
+    "name": "Courtney & Camerupt",
+    "type": "Ground",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Courtney_0323_EX.png"
+  },
+  {
+    "id": "10264000000",
+    "name": "Ash & Pikachu",
+    "type": "Electric",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Ash_0025_EX.png"
+  },
+  {
+    "id": "10204000000",
+    "name": "Nita & Landorus",
+    "type": "Ground",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Nita_0645_EX.png"
+  },
+  {
+    "id": "10651780000",
+    "name": "Sightseer Naomi & Sandslash",
+    "type": "Ground",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Naomi_0028_5.png"
+  },
+  {
+    "id": "10254000000",
+    "name": "Gordie & Coalossal",
+    "type": "Rock",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Gordie_0839_EX.png"
+  },
+  {
+    "id": "10254000001",
+    "name": "Gordie & Barbaracle",
+    "type": "Rock",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Gordie_0689_EX.png"
+  },
+  {
+    "id": "10255000000",
+    "name": "Melony & Lapras",
+    "type": "Ice",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Melony_0131_EX.png"
+  },
+  {
+    "id": "10255000001",
+    "name": "Melony & Frosmoth",
+    "type": "Ice",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Melony_0873_EX.png"
+  },
+  {
+    "id": "10242000000",
+    "name": "Victor & Rillaboom",
+    "type": "Grass",
+    "role": "Strike (Physical)",
+    "exRole": "Sprint",
+    "img": "icons/Victor_0812_EX.png"
+  },
+  {
+    "id": "10242000001",
+    "name": "Victor & Spectrier",
+    "type": "Ghost",
+    "role": "Field",
+    "exRole": "",
+    "img": "icons/Victor_0897_EX.png"
+  },
+  {
+    "id": "10242400000",
+    "name": "Palentine's 2024 Victor & Greedent",
+    "type": "Normal",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Victor_0820_EX.png"
+  },
+  {
+    "id": "10242410000",
+    "name": "Academy Victor & Urshifu",
+    "type": "Dark",
+    "role": "Strike (Physical)",
+    "exRole": "Support",
+    "img": "icons/Victor_0892_EX.png"
+  },
+  {
+    "id": "10242410001",
+    "name": "Academy Victor & Urshifu",
+    "type": "Water",
+    "role": "Strike (Physical)",
+    "exRole": "Support",
+    "img": "icons/Victor_0892_2_EX.png"
+  },
+  {
+    "id": "10652680000",
+    "name": "Hex Maniac Helena & Haunter",
+    "type": "Ghost",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Helena_0093_5.png"
+  },
+  {
+    "id": "10147000000",
+    "name": "Hugh & Bouffalant",
+    "type": "Normal",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Hugh_0626_EX.png"
+  },
+  {
+    "id": "10147000001",
+    "name": "Hugh & Unfezant",
+    "type": "Flying",
+    "role": "Sprint",
+    "exRole": "",
+    "img": "icons/Hugh_0521_EX.png"
+  },
+  {
+    "id": "10147400000",
+    "name": "Academy Hugh & Pignite",
+    "type": "Fire",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Hugh_0499_EX.png"
+  },
+  {
+    "id": "10191000000",
+    "name": "Colress & Klinklang",
+    "type": "Steel",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Colress_0601_EX.png"
+  },
+  {
+    "id": "10653680000",
+    "name": "Furisode Girl Kali & Azumarill",
+    "type": "Fairy",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Kali_0184_5.png"
+  },
+  {
+    "id": "10139000000",
+    "name": "Shauna & Chesnaught",
+    "type": "Grass",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Shauna_0652_EX.png"
+  },
+  {
+    "id": "10139400000",
+    "name": "Special Costume Shauna & Klefki",
+    "type": "Steel",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Shauna_0707_EX.png"
+  },
+  {
+    "id": "10139000001",
+    "name": "Shauna & Delcatty",
+    "type": "Normal",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Shauna_0301_EX.png"
+  },
+  {
+    "id": "10139000002",
+    "name": "Shauna & Sylveon",
+    "type": "Fairy",
+    "role": "Sprint",
+    "exRole": "",
+    "img": "icons/Shauna_0700_EX.png"
+  },
+  {
+    "id": "10178000000",
+    "name": "Anabel & Snorlax",
+    "type": "Normal",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Anabel_0143_EX.png"
+  },
+  {
+    "id": "10220000000",
+    "name": "Emma & Crobat",
+    "type": "Poison",
+    "role": "Strike (Physical)",
+    "exRole": "Support",
+    "img": "icons/Emma_0169_EX.png"
+  },
+  {
+    "id": "10282000000",
+    "name": "Ball Guy & Amoonguss",
+    "type": "Poison",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Ball Guy_0591_EX.png"
+  },
+  {
+    "id": "10282100000",
+    "name": "Sygna Suit Ball Guy & Electrode",
+    "type": "Grass",
+    "role": "Field",
+    "exRole": "Sprint",
+    "img": "icons/Ball Guy_0101_EX.png"
+  },
+  {
+    "id": "10282000001",
+    "name": "Ball Guy & Voltorb",
+    "type": "Electric",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Ball Guy_0100_EX.png"
+  },
+  {
+    "id": "10284000000",
+    "name": "Adaman & Leafeon",
+    "type": "Grass",
+    "role": "Tech",
+    "exRole": "Sprint",
+    "img": "icons/Adaman_0470_EX.png"
+  },
+  {
+    "id": "10284000001",
+    "name": "Adaman & Vaporeon",
+    "type": "Water",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Adaman_0134_EX.png"
+  },
+  {
+    "id": "10284400000",
+    "name": "Special Costume Adaman & Ursaluna",
+    "type": "Ground",
+    "role": "Strike (Physical)",
+    "exRole": "Support",
+    "img": "icons/Adaman_0901_EX.png"
+  },
+  {
+    "id": "10284410000",
+    "name": "Palentine's 2026 Adaman & Sylveon",
+    "type": "Fairy",
+    "role": "Strike (Physical)",
+    "exRole": "Field",
+    "img": "icons/Adaman_0700_EX.png"
+  },
+  {
+    "id": "10285000000",
+    "name": "Irida & Glaceon",
+    "type": "Ice",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Irida_0471_EX.png"
+  },
+  {
+    "id": "10285000001",
+    "name": "Irida & Flareon",
+    "type": "Fire",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Irida_0136_EX.png"
+  },
+  {
+    "id": "10285400000",
+    "name": "Special Costume Irida & Zoroark",
+    "type": "Ghost",
+    "role": "Strike (Special)",
+    "exRole": "Tech",
+    "img": "icons/Irida_0571_EX.png"
+  },
+  {
+    "id": "10285410000",
+    "name": "Anniversary 2025 Irida & Typhlosion",
+    "type": "Poison",
+    "role": "Field",
+    "exRole": "Strike (Special)",
+    "img": "icons/Irida_0157_EX.png"
+  },
+  {
+    "id": "10216000000",
+    "name": "Eusine & Suicune",
+    "type": "Water",
+    "role": "Strike (Special)",
+    "exRole": "Tech",
+    "img": "icons/Eusine_0245_EX.png"
+  },
+  {
+    "id": "10262000000",
+    "name": "Rose & Copperajah",
+    "type": "Steel",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Rose_0879_EX.png"
+  },
+  {
+    "id": "10262000001",
+    "name": "Rose & Perrserker",
+    "type": "Steel",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Rose_0863_EX.png"
+  },
+  {
+    "id": "10263000000",
+    "name": "Oleana & Garbodor",
+    "type": "Poison",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Oleana_0569_EX.png"
+  },
+  {
+    "id": "10175000000",
+    "name": "Olympia & Sigilyph",
+    "type": "Psychic",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Olympia_0561_EX.png"
+  },
+  {
+    "id": "10155000000",
+    "name": "Drasna & Dragalge",
+    "type": "Dragon",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Drasna_0691_EX.png"
+  },
+  {
+    "id": "10289000000",
+    "name": "Nemona & Pawmot",
+    "type": "Electric",
+    "role": "Sprint",
+    "exRole": "Field",
+    "img": "icons/Nemona_0923_EX.png"
+  },
+  {
+    "id": "10289000001",
+    "name": "Nemona & Lycanroc",
+    "type": "Rock",
+    "role": "Field",
+    "exRole": "",
+    "img": "icons/Nemona_0745_EX.png"
+  },
+  {
+    "id": "10289100000",
+    "name": "Sygna Suit Nemona & Scream Tail",
+    "type": "Fairy",
+    "role": "Strike (Physical)",
+    "exRole": "Sprint",
+    "img": "icons/Nemona_0985_EX.png"
+  },
+  {
+    "id": "10289000002",
+    "name": "Nemona & Quaxly",
+    "type": "Water",
+    "role": "Strike (Special)",
+    "exRole": "Tech",
+    "img": "icons/Nemona_0912_EX.png"
+  },
+  {
+    "id": "10206000000",
+    "name": "Dana & Regice",
+    "type": "Ice",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Dana_0378_EX.png"
+  },
+  {
+    "id": "10064010000",
+    "name": "Paulo & Lycanroc",
+    "type": "Rock",
+    "role": "Sprint",
+    "exRole": "Support",
+    "img": "icons/Paulo_0745_EX.png"
+  },
+  {
+    "id": "10105010000",
+    "name": "Tina & Flareon",
+    "type": "Fire",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Tina_0136_EX.png"
+  },
+  {
+    "id": "10141000000",
+    "name": "Archer & Houndoom",
+    "type": "Dark",
+    "role": "Sprint",
+    "exRole": "Tech",
+    "img": "icons/Archer_0229_EX.png"
+  },
+  {
+    "id": "10142000000",
+    "name": "Ariana & Arbok",
+    "type": "Poison",
+    "role": "Tech",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Ariana_0024_EX.png"
+  },
+  {
+    "id": "10143000000",
+    "name": "Petrel & Weezing",
+    "type": "Poison",
+    "role": "Strike (Special)",
+    "exRole": "Support",
+    "img": "icons/Petrel_0110_EX.png"
+  },
+  {
+    "id": "10144000000",
+    "name": "Proton & Golbat",
+    "type": "Flying",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Proton_0042_EX.png"
+  },
+  {
+    "id": "10134000000",
+    "name": "Palmer & Regigigas",
+    "type": "Normal",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Palmer_0486_EX.png"
+  },
+  {
+    "id": "10203000000",
+    "name": "Argenta & Skarmory",
+    "type": "Steel",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Argenta_0227_EX.png"
+  },
+  {
+    "id": "10291000000",
+    "name": "Akari & Samurott",
+    "type": "Dark",
+    "role": "Field",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Akari_0503_EX.png"
+  },
+  {
+    "id": "10291000001",
+    "name": "Akari & Mime Jr.",
+    "type": "Psychic",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Akari_0439_EX.png"
+  },
+  {
+    "id": "10291400000",
+    "name": "Summer 2026 Akari & Manaphy",
+    "type": "Water",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Akari_0490_EX.png"
+  },
+  {
+    "id": "10290000000",
+    "name": "Rei & Decidueye",
+    "type": "Fighting",
+    "role": "Sprint",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Rei_0724_EX.png"
+  },
+  {
+    "id": "10290400000",
+    "name": "Academy Rei & Braviary",
+    "type": "Psychic",
+    "role": "Sprint",
+    "exRole": "Field",
+    "img": "icons/Rei_0628_EX.png"
+  },
+  {
+    "id": "10169000000",
+    "name": "Lenora & Watchog",
+    "type": "Normal",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Lenora_0505_EX.png"
+  },
+  {
+    "id": "10190000000",
+    "name": "Ryuki & Turtonator",
+    "type": "Dragon",
+    "role": "Tech",
+    "exRole": "Strike (Special)",
+    "img": "icons/Ryuki_0776_EX.png"
+  },
+  {
+    "id": "10293000000",
+    "name": "Penny & Sylveon",
+    "type": "Fairy",
+    "role": "Support",
+    "exRole": "Strike (Special)",
+    "img": "icons/Penny_0700_EX.png"
+  },
+  {
+    "id": "10293000001",
+    "name": "Penny & Eevee",
+    "type": "Normal",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Penny_0133_EX.png"
+  },
+  {
+    "id": "10293400000",
+    "name": "Holiday 2026 Penny & Iron Bundle",
+    "type": "Water",
+    "role": "Sprint",
+    "exRole": "Tech",
+    "img": "icons/Penny_0991_EX.png"
+  },
+  {
+    "id": "10269000000",
+    "name": "Elaine & Eevee",
+    "type": "Normal",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Elaine_0133_EX.png"
+  },
+  {
+    "id": "10656000000",
+    "name": "Poké Kid Eve & Eevee",
+    "type": "Normal",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Eve_0133_5.png"
+  },
+  {
+    "id": "10658000000",
+    "name": "Furisode Girl Katherine & Slurpuff",
+    "type": "Fairy",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Katherine_0685_5.png"
+  },
+  {
+    "id": "10296000000",
+    "name": "Iono & Bellibolt",
+    "type": "Electric",
+    "role": "Support",
+    "exRole": "Strike (Special)",
+    "img": "icons/Iono_0939_EX.png"
+  },
+  {
+    "id": "10296000001",
+    "name": "Iono & Wattrel",
+    "type": "Electric",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Iono_0940_EX.png"
+  },
+  {
+    "id": "10296400000",
+    "name": "Fall 2024 Iono & Flutter Mane",
+    "type": "Ghost",
+    "role": "Strike (Special)",
+    "exRole": "Support",
+    "img": "icons/Iono_0987_EX.png"
+  },
+  {
+    "id": "10296000002",
+    "name": "Iono & Kilowattrel",
+    "type": "Electric",
+    "role": "Strike (Special)",
+    "exRole": "",
+    "img": "icons/Iono_0941_EX.png"
+  },
+  {
+    "id": "10296100000",
+    "name": "Sygna Suit Iono & Raging Bolt",
+    "type": "Electric",
+    "role": "Field",
+    "exRole": "Sprint",
+    "img": "icons/Iono_1021_EX.png"
+  },
+  {
+    "id": "10294000000",
+    "name": "Grusha & Cetitan",
+    "type": "Ice",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Grusha_0975_EX.png"
+  },
+  {
+    "id": "10294000001",
+    "name": "Grusha & Beartic",
+    "type": "Ice",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Grusha_0614_EX.png"
+  },
+  {
+    "id": "10279000000",
+    "name": "Chase & Pikachu",
+    "type": "Electric",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Chase_0025_EX.png"
+  },
+  {
+    "id": "10279000001",
+    "name": "Chase & Eevee",
+    "type": "Normal",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Chase_0133_EX.png"
+  },
+  {
+    "id": "10657000000",
+    "name": "Poké Kid Petey & Pikachu",
+    "type": "Electric",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Petey_0025_5.png"
+  },
+  {
+    "id": "10156000000",
+    "name": "Riley & Lucario",
+    "type": "Fighting",
+    "role": "Sprint",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Riley_0448_EX.png"
+  },
+  {
+    "id": "10295000000",
+    "name": "Geeta & Glimmora",
+    "type": "Poison",
+    "role": "Field",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Geeta_0970_EX.png"
+  },
+  {
+    "id": "10295900000",
+    "name": "Arc Suit Geeta & Glimmora",
+    "type": "Poison",
+    "role": "Multi",
+    "exRole": "Support",
+    "img": "icons/Geeta_0970_2_EX.png"
+  },
+  {
+    "id": "10180000000",
+    "name": "Tierno & Crawdaunt",
+    "type": "Dark",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Tierno_0342_EX.png"
+  },
+  {
+    "id": "10180000001",
+    "name": "Tierno & Talonflame",
+    "type": "Fire",
+    "role": "Field",
+    "exRole": "",
+    "img": "icons/Tierno_0663_EX.png"
+  },
+  {
+    "id": "10202000000",
+    "name": "Dahlia & Ludicolo",
+    "type": "Water",
+    "role": "Tech",
+    "exRole": "Strike (Special)",
+    "img": "icons/Dahlia_0272_EX.png"
+  },
+  {
+    "id": "10297000000",
+    "name": "Volo & Togepi",
+    "type": "Fairy",
+    "role": "Field",
+    "exRole": "Tech",
+    "img": "icons/Volo_0175_EX.png"
+  },
+  {
+    "id": "10297000001",
+    "name": "Volo & Gible",
+    "type": "Ground",
+    "role": "Strike (Physical)",
+    "exRole": "",
+    "img": "icons/Volo_0443_EX.png"
+  },
+  {
+    "id": "10359000000",
+    "name": "Alt. Volo & Giratina",
+    "type": "Ghost",
+    "role": "Field",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Volo_0487_EX.png"
+  },
+  {
+    "id": "10298000000",
+    "name": "Jacq & Farigiraf",
+    "type": "Psychic",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Jacq_0981_EX.png"
+  },
+  {
+    "id": "10298000001",
+    "name": "Jacq & Mudsdale",
+    "type": "Ground",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Jacq_0750_EX.png"
+  },
+  {
+    "id": "10302000000",
+    "name": "Rika & Clodsire",
+    "type": "Ground",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Rika_0980_EX.png"
+  },
+  {
+    "id": "10302000001",
+    "name": "Rika & Whiscash",
+    "type": "Ground",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Rika_0340_EX.png"
+  },
+  {
+    "id": "10302400000",
+    "name": "Palentine's 2026 Rika & Quagsire",
+    "type": "Ground",
+    "role": "Strike (Special)",
+    "exRole": "Field",
+    "img": "icons/Rika_0195_EX.png"
+  },
+  {
+    "id": "10302000002",
+    "name": "Rika & Great Tusk",
+    "type": "Ground",
+    "role": "Field",
+    "exRole": "Support",
+    "img": "icons/Rika_0984_EX.png"
+  },
+  {
+    "id": "10301000000",
+    "name": "Brycen-Man & Zoroark",
+    "type": "Dark",
+    "role": "Tech",
+    "exRole": "Strike (Special)",
+    "img": "icons/Brycen-Man_0571_EX.png"
+  },
+  {
+    "id": "10300000000",
+    "name": "Bellelba & Swoobat",
+    "type": "Psychic",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Bellelba_0528_EX.png"
+  },
+  {
+    "id": "10303000000",
+    "name": "Poppy & Tinkaton",
+    "type": "Steel",
+    "role": "Strike (Physical)",
+    "exRole": "Sprint",
+    "img": "icons/Poppy_0959_EX.png"
+  },
+  {
+    "id": "10303400000",
+    "name": "New Year's 2025 Poppy & Steelix",
+    "type": "Steel",
+    "role": "Field",
+    "exRole": "Support",
+    "img": "icons/Poppy_0208_EX.png"
+  },
+  {
+    "id": "10303000001",
+    "name": "Poppy & Iron Treads",
+    "type": "Steel",
+    "role": "Field",
+    "exRole": "Support",
+    "img": "icons/Poppy_0990_EX.png"
+  },
+  {
+    "id": "10304000000",
+    "name": "Larry & Dudunsparce",
+    "type": "Normal",
+    "role": "Sprint",
+    "exRole": "Tech",
+    "img": "icons/Larry_0982_EX.png"
+  },
+  {
+    "id": "10304000001",
+    "name": "Larry & Oinkologne",
+    "type": "Normal",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Larry_0916_EX.png"
+  },
+  {
+    "id": "10304400000",
+    "name": "Special Costume Larry & Flamigo",
+    "type": "Flying",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Larry_0973_EX.png"
+  },
+  {
+    "id": "10304410000",
+    "name": "Special Costume 2 Larry & Komala",
+    "type": "Normal",
+    "role": "Field",
+    "exRole": "Support",
+    "img": "icons/Larry_0775_EX.png"
+  },
+  {
+    "id": "10252000000",
+    "name": "Kabu & Centiskorch",
+    "type": "Fire",
+    "role": "Support",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Kabu_0851_EX.png"
+  },
+  {
+    "id": "10252000001",
+    "name": "Kabu & Torkoal",
+    "type": "Fire",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Kabu_0324_EX.png"
+  },
+  {
+    "id": "10252000002",
+    "name": "Kabu & Ninetales",
+    "type": "Fire",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Kabu_0038_EX.png"
+  },
+  {
+    "id": "10252400000",
+    "name": "Academy Kabu & Camerupt",
+    "type": "Ground",
+    "role": "Strike (Physical)",
+    "exRole": "Field",
+    "img": "icons/Kabu_0323_EX.png"
+  },
+  {
+    "id": "10272000000",
+    "name": "Klara & Slowbro",
+    "type": "Poison",
+    "role": "Tech",
+    "exRole": "Strike (Special)",
+    "img": "icons/Klara_0080_EX.png"
+  },
+  {
+    "id": "10273000000",
+    "name": "Avery & Slowking",
+    "type": "Psychic",
+    "role": "Field",
+    "exRole": "Tech",
+    "img": "icons/Avery_0199_EX.png"
+  },
+  {
+    "id": "10199000000",
+    "name": "Greta & Breloom",
+    "type": "Grass",
+    "role": "Sprint",
+    "exRole": "Field",
+    "img": "icons/Greta_0286_EX.png"
+  },
+  {
+    "id": "10317000000",
+    "name": "Arven & Mabosstiff",
+    "type": "Dark",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Arven_0943_EX.png"
+  },
+  {
+    "id": "10317000001",
+    "name": "Arven & Nacli",
+    "type": "Rock",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Arven_0932_EX.png"
+  },
+  {
+    "id": "10317400000",
+    "name": "Holiday 2025 Arven & Scovillain",
+    "type": "Fire",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Arven_0952_EX.png"
+  },
+  {
+    "id": "10317000002",
+    "name": "Arven & Skwovet",
+    "type": "Normal",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Arven_0819_EX.png"
+  },
+  {
+    "id": "10207000000",
+    "name": "Morgan & Virizion",
+    "type": "Grass",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Morgan_0640_EX.png"
+  },
+  {
+    "id": "10177000000",
+    "name": "Malva & Talonflame",
+    "type": "Fire",
+    "role": "Sprint",
+    "exRole": "Tech",
+    "img": "icons/Malva_0663_EX.png"
+  },
+  {
+    "id": "10171000000",
+    "name": "Chuck & Poliwrath",
+    "type": "Fighting",
+    "role": "Strike (Physical)",
+    "exRole": "Sprint",
+    "img": "icons/Chuck_0062_EX.png"
+  },
+  {
+    "id": "10181000000",
+    "name": "Trevor & Florges",
+    "type": "Fairy",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Trevor_0671_EX.png"
+  },
+  {
+    "id": "10327000000",
+    "name": "Giacomo & Kingambit",
+    "type": "Dark",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Giacomo_0983_EX.png"
+  },
+  {
+    "id": "10318000000",
+    "name": "Clavell & Quaquaval",
+    "type": "Water",
+    "role": "Sprint",
+    "exRole": "Field",
+    "img": "icons/Clavell_0914_EX.png"
+  },
+  {
+    "id": "10318800000",
+    "name": "Alt. Clavell & Sprigatito",
+    "type": "Grass",
+    "role": "Sprint",
+    "exRole": "Tech",
+    "img": "icons/Clavell_0906_EX.png"
+  },
+  {
+    "id": "10330000000",
+    "name": "Eri & Annihilape",
+    "type": "Fighting",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Eri_0979_EX.png"
+  },
+  {
+    "id": "10187000000",
+    "name": "Sina & Glaceon",
+    "type": "Ice",
+    "role": "Sprint",
+    "exRole": "Strike (Special)",
+    "img": "icons/Sina_0471_EX.png"
+  },
+  {
+    "id": "10188000000",
+    "name": "Dexio & Espeon",
+    "type": "Psychic",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Dexio_0196_EX.png"
+  },
+  {
+    "id": "10248000000",
+    "name": "Milo & Eldegoss",
+    "type": "Grass",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Milo_0830_EX.png"
+  },
+  {
+    "id": "10351000000",
+    "name": "Furisode Girl Blossom & Kirlia",
+    "type": "Fairy",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Blossom_0281_5.png"
+  },
+  {
+    "id": "10320000000",
+    "name": "Mela & Armarouge",
+    "type": "Fire",
+    "role": "Sprint",
+    "exRole": "Strike (Special)",
+    "img": "icons/Mela_0936_EX.png"
+  },
+  {
+    "id": "10328000000",
+    "name": "Atticus & Revavroom",
+    "type": "Poison",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Atticus_0966_EX.png"
+  },
+  {
+    "id": "10287000000",
+    "name": "Juliana & Koraidon",
+    "type": "Fighting",
+    "role": "Strike (Physical)",
+    "exRole": "Tech",
+    "img": "icons/Juliana_1007_EX.png"
+  },
+  {
+    "id": "10287000001",
+    "name": "Juliana & Sprigatito",
+    "type": "Grass",
+    "role": "Support",
+    "exRole": "Strike (Special)",
+    "img": "icons/Juliana_0906_EX.png"
+  },
+  {
+    "id": "10287400000",
+    "name": "Anniversary 2026 Juliana & Terapagos",
+    "type": "Normal",
+    "role": "Strike (Special)",
+    "exRole": "Support",
+    "img": "icons/Juliana_1024_EX.png"
+  },
+  {
+    "id": "10287000002",
+    "name": "Juliana & Chimecho",
+    "type": "Psychic",
+    "role": "Tech",
+    "exRole": "Sprint",
+    "img": "icons/Juliana_0358_EX.png"
+  },
+  {
+    "id": "10286000000",
+    "name": "Florian & Miraidon",
+    "type": "Electric",
+    "role": "Strike (Special)",
+    "exRole": "Tech",
+    "img": "icons/Florian_1008_EX.png"
+  },
+  {
+    "id": "10286000001",
+    "name": "Florian & Lechonk",
+    "type": "Normal",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Florian_0915_EX.png"
+  },
+  {
+    "id": "10286000002",
+    "name": "Florian & Fuecoco",
+    "type": "Fire",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Florian_0909_EX.png"
+  },
+  {
+    "id": "10286400000",
+    "name": "Anniversary 2026 Florian & Ogerpon",
+    "type": "Grass",
+    "role": "Strike (Physical)",
+    "exRole": "Support",
+    "img": "icons/Florian_1017_EX.png"
+  },
+  {
+    "id": "10286800000",
+    "name": "Alt. Florian & Yanmega",
+    "type": "Bug",
+    "role": "Strike (Physical)",
+    "exRole": "Sprint",
+    "img": "icons/Florian_0469_EX.png"
+  },
+  {
+    "id": "10329000000",
+    "name": "Ortega & Dachsbun",
+    "type": "Fairy",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Ortega_0927_EX.png"
+  },
+  {
+    "id": "10352000000",
+    "name": "Lacey & Granbull",
+    "type": "Fairy",
+    "role": "Field",
+    "exRole": "Sprint",
+    "img": "icons/Lacey_0210_EX.png"
+  },
+  {
+    "id": "10352000001",
+    "name": "Lacey & Alcremie",
+    "type": "Fairy",
+    "role": "Sprint",
+    "exRole": "",
+    "img": "icons/Lacey_0869_EX.png"
+  },
+  {
+    "id": "10352400000",
+    "name": "Fall 2025 Lacey & Whimsicott",
+    "type": "Dark",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Lacey_0547_EX.png"
+  },
+  {
+    "id": "10182000000",
+    "name": "Ilima & Gumshoos",
+    "type": "Normal",
+    "role": "Field",
+    "exRole": "Sprint",
+    "img": "icons/Ilima_0735_EX.png"
+  },
+  {
+    "id": "10364000000",
+    "name": "Hiker Teddy & Rellor",
+    "type": "Bug",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Teddy_0953_5.png"
+  },
+  {
+    "id": "10212000000",
+    "name": "Benga & Volcarona",
+    "type": "Bug",
+    "role": "Field",
+    "exRole": "Sprint",
+    "img": "icons/Benga_0637_EX.png"
+  },
+  {
+    "id": "10358000000",
+    "name": "Clive & Amoonguss",
+    "type": "Poison",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Clive_0591_EX.png"
+  },
+  {
+    "id": "10138000000",
+    "name": "Samson Oak & Exeggutor",
+    "type": "Dragon",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Samson Oak_0103_EX.png"
+  },
+  {
+    "id": "10356000000",
+    "name": "Carmine & Sinistcha",
+    "type": "Grass",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Carmine_1013_EX.png"
+  },
+  {
+    "id": "10356000001",
+    "name": "Carmine & Swadloon",
+    "type": "Bug",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Carmine_0541_EX.png"
+  },
+  {
+    "id": "10356100000",
+    "name": "Sygna Suit Carmine & Pecharunt",
+    "type": "Poison",
+    "role": "Strike (Special)",
+    "exRole": "Sprint",
+    "img": "icons/Carmine_1025_EX.png"
+  },
+  {
+    "id": "10356800000",
+    "name": "Alt. Carmine & Mightyena",
+    "type": "Dark",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Carmine_0262_EX.png"
+  },
+  {
+    "id": "10357000000",
+    "name": "Kieran & Hydrapple",
+    "type": "Fighting",
+    "role": "Field",
+    "exRole": "Tech",
+    "img": "icons/Kieran_1019_EX.png"
+  },
+  {
+    "id": "10357100000",
+    "name": "Sygna Suit Kieran & Furret",
+    "type": "Ice",
+    "role": "Strike (Special)",
+    "exRole": "Sprint",
+    "img": "icons/Kieran_0162_EX.png"
+  },
+  {
+    "id": "10312000000",
+    "name": "Arezu & Lilligant",
+    "type": "Grass",
+    "role": "Sprint",
+    "exRole": "Strike (Special)",
+    "img": "icons/Arezu_0549_EX.png"
+  },
+  {
+    "id": "10312400000",
+    "name": "Summer 2026 Arezu & Basculegion",
+    "type": "Ghost",
+    "role": "Tech",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Arezu_0902_EX.png"
+  },
+  {
+    "id": "10311000000",
+    "name": "Mai & Munchlax",
+    "type": "Normal",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Mai_0446_EX.png"
+  },
+  {
+    "id": "10338000000",
+    "name": "Perrin & Growlithe",
+    "type": "Rock",
+    "role": "Field",
+    "exRole": "Sprint",
+    "img": "icons/Perrin_0058_EX.png"
+  },
+  {
+    "id": "10338400000",
+    "name": "Academy Perrin & Noctowl",
+    "type": "Flying",
+    "role": "Sprint",
+    "exRole": "Support",
+    "img": "icons/Perrin_0164_EX.png"
+  },
+  {
+    "id": "10107000000",
+    "name": "Cilan & Simisage",
+    "type": "Grass",
+    "role": "Support",
+    "exRole": "Tech",
+    "img": "icons/Cilan_0512_EX.png"
+  },
+  {
+    "id": "10145000000",
+    "name": "Chili & Simisear",
+    "type": "Fire",
+    "role": "Strike (Physical)",
+    "exRole": "Sprint",
+    "img": "icons/Chili_0514_EX.png"
+  },
+  {
+    "id": "10146000000",
+    "name": "Cress & Simipour",
+    "type": "Water",
+    "role": "Sprint",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Cress_0516_EX.png"
+  },
+  {
+    "id": "10336000000",
+    "name": "Miriam & Toxapex",
+    "type": "Poison",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Miriam_0748_EX.png"
+  },
+  {
+    "id": "10336000001",
+    "name": "Miriam & Pincurchin",
+    "type": "Electric",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Miriam_0871_EX.png"
+  },
+  {
+    "id": "10363000000",
+    "name": "Furisode Girl Linnea & Aromatisse",
+    "type": "Fairy",
+    "role": "Tech",
+    "exRole": "",
+    "img": "icons/Linnea_0683_5.png"
+  },
+  {
+    "id": "10337000000",
+    "name": "Brassius & Sudowoodo",
+    "type": "Grass",
+    "role": "Tech",
+    "exRole": "Sprint",
+    "img": "icons/Brassius_0185_EX.png"
+  },
+  {
+    "id": "10335000000",
+    "name": "Hassel & Baxcalibur",
+    "type": "Dragon",
+    "role": "Field",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Hassel_0998_EX.png"
+  },
+  {
+    "id": "10360000000",
+    "name": "Drayton & Archaludon",
+    "type": "Dragon",
+    "role": "Tech",
+    "exRole": "Strike (Special)",
+    "img": "icons/Drayton_1018_EX.png"
+  },
+  {
+    "id": "10348000000",
+    "name": "Raifort & Gengar",
+    "type": "Ghost",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Raifort_0094_EX.png"
+  },
+  {
+    "id": "10315000000",
+    "name": "Sabi & Rhyperior",
+    "type": "Ground",
+    "role": "Tech",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Sabi_0464_EX.png"
+  },
+  {
+    "id": "10366000000",
+    "name": "Harmony & Feraligatr",
+    "type": "Water",
+    "role": "Sprint",
+    "exRole": "Strike (Physical)",
+    "img": "icons/Harmony_0160_EX.png"
+  },
+  {
+    "id": "10367000000",
+    "name": "Urbain & Meganium",
+    "type": "Grass",
+    "role": "Strike (Special)",
+    "exRole": "Tech",
+    "img": "icons/Urbain_0154_EX.png"
+  },
+  {
+    "id": "10367000001",
+    "name": "Urbain & Avalugg",
+    "type": "Ice",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Urbain_0713_EX.png"
+  },
+  {
+    "id": "10201000000",
+    "name": "Brandon & Articuno",
+    "type": "Flying",
+    "role": "Support",
+    "exRole": "",
+    "img": "icons/Brandon_0144_EX.png"
+  },
+  {
+    "id": "10225000000",
+    "name": "Mars & Purugly",
+    "type": "Normal",
+    "role": "Sprint",
+    "exRole": "Tech",
+    "img": "icons/Mars_0432_EX.png"
+  },
+  {
+    "id": "10226000000",
+    "name": "Jupiter & Skuntank",
+    "type": "Poison",
+    "role": "Support",
+    "exRole": "Field",
+    "img": "icons/Jupiter_0435_EX.png"
+  },
+  {
+    "id": "10227000000",
+    "name": "Saturn & Toxicroak",
+    "type": "Fighting",
+    "role": "Tech",
+    "exRole": "Support",
+    "img": "icons/Saturn_0454_EX.png"
+  },
+  {
+    "id": "10221000000",
+    "name": "Tabitha & Camerupt",
+    "type": "Ground",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Tabitha_0323_EX.png"
+  },
+  {
+    "id": "10224000000",
+    "name": "Shelly & Sharpedo",
+    "type": "Water",
+    "role": "Sprint",
+    "exRole": "Tech",
+    "img": "icons/Shelly_0319_EX.png"
+  },
+  {
+    "id": "10223000000",
+    "name": "Matt & Sharpedo",
+    "type": "Water",
+    "role": "Support",
+    "exRole": "Sprint",
+    "img": "icons/Matt_0319_EX.png"
+  },
+  {
+    "id": "10346000000",
+    "name": "Dendra & Medicham",
+    "type": "Fighting",
+    "role": "Strike (Special)",
+    "exRole": "Field",
+    "img": "icons/Dendra_0308_EX.png"
+  },
+  {
+    "id": "10368000000",
+    "name": "Paxton & Emboar",
+    "type": "Fire",
+    "role": "Sprint",
+    "exRole": "Support",
+    "img": "icons/Paxton_0500_EX.png"
+  }
+]

@@ -1,0 +1,6704 @@
+{
+  "meta": {
+    "guildName": "FC Gueux",
+    "sourceFile": "FC Gueux _ Organisation de l’arène.xlsx",
+    "extractedAt": "2026-12-22T16:43:26.462Z"
+  },
+  "pokemonTypes": [
+    "Acier",
+    "Combat",
+    "Dragon",
+    "Eau",
+    "Électrik",
+    "Fée",
+    "Feu",
+    "Glace",
+    "Insecte",
+    "Normal",
+    "Plante",
+    "Poison",
+    "Psy",
+    "Roche",
+    "Sol",
+    "Spectre",
+    "Ténèbres",
+    "Vol"
+  ],
+  "duosCatalog": [
+    {
+      "index": 0,
+      "type": "Acier",
+      "alt": "image13.png",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/sages/Arven_0952_5.png"
+    },
+    {
+      "index": 1,
+      "type": "Acier",
+      "alt": "Sabi & Rhyperior",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Sabi_0464_5.png",
+      "role": "Tech",
+      "exRole": "Strike (Physical)"
+    },
+    {
+      "index": 2,
+      "type": "Acier",
+      "alt": "image34.png",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/eggs/Bettie_0071_A_1.png"
+    },
+    {
+      "index": 3,
+      "type": "Acier",
+      "alt": "image41.png",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/sages/20250401/Hop_0888_5.png"
+    },
+    {
+      "index": 4,
+      "type": "Acier",
+      "alt": "Champion Elio & Necrozma",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Elio_0800_EX.png",
+      "role": "Strike (Physical)",
+      "exRole": "Sprint"
+    },
+    {
+      "index": 5,
+      "type": "Acier",
+      "alt": "Poppy & Iron Treads",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Poppy_0990_5.png",
+      "role": "Field",
+      "exRole": "Support"
+    },
+    {
+      "index": 6,
+      "type": "Combat",
+      "alt": "Marley & Arcanine",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Marley_0059_EX.png",
+      "role": "Support",
+      "exRole": ""
+    },
+    {
+      "index": 7,
+      "type": "Combat",
+      "alt": "Juliana & Koraidon",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Juliana_1007_EX.png",
+      "role": "Strike (Physical)",
+      "exRole": "Tech"
+    },
+    {
+      "index": 8,
+      "type": "Combat",
+      "alt": "Sygna Suit Bede & Iron Valiant",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Bede_1006_EX.png",
+      "role": "Sprint",
+      "exRole": "Strike (Special)"
+    },
+    {
+      "index": 9,
+      "type": "Combat",
+      "alt": "Kieran & Hydrapple",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Kieran_1019_EX.png",
+      "role": "Field",
+      "exRole": "Tech"
+    },
+    {
+      "index": 10,
+      "type": "Combat",
+      "alt": "Arc Suit Korrina & Lucario",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Korrina_0448_2_5.png",
+      "role": "Multi",
+      "exRole": "Support"
+    },
+    {
+      "index": 11,
+      "type": "Combat",
+      "alt": "Alt. Bea & Machamp",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Bea_0068_5.png",
+      "role": "Sprint",
+      "exRole": "Field"
+    },
+    {
+      "index": 12,
+      "type": "Combat",
+      "alt": "Dendra & Medicham",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Dendra_0308_5.png",
+      "role": "Strike (Special)",
+      "exRole": "Field"
+    },
+    {
+      "index": 13,
+      "type": "Dragon",
+      "alt": "Arc Suit Lance & Dragonite",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Lance_0149_2_EX.png",
+      "role": "Multi",
+      "exRole": "Tech"
+    },
+    {
+      "index": 14,
+      "type": "Dragon",
+      "alt": "Anniversary 2025 Red & Charizard",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Red_0006_2_EX.png",
+      "role": "Strike (Physical)",
+      "exRole": "Tech"
+    },
+    {
+      "index": 15,
+      "type": "Dragon",
+      "alt": "Hassel & Baxcalibur",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Hassel_0998_EX.png",
+      "role": "Field",
+      "exRole": "Strike (Physical)"
+    },
+    {
+      "index": 16,
+      "type": "Dragon",
+      "alt": "Drayton & Archaludon",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Drayton_1018_5.png",
+      "role": "Tech",
+      "exRole": "Strike (Special)"
+    },
+    {
+      "index": 17,
+      "type": "Dragon",
+      "alt": "Champion Dawn & Palkia",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Dawn_0484_5.png",
+      "role": "Strike (Special)",
+      "exRole": "Field"
+    },
+    {
+      "index": 18,
+      "type": "Dragon",
+      "alt": "Champion Lucas & Dialga",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Lucas_0483_2_5.png",
+      "role": "Support",
+      "exRole": "Field"
+    },
+    {
+      "index": 19,
+      "type": "Eau",
+      "alt": "image46.png",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/sages/Misty_0121_2_EX.png"
+    },
+    {
+      "index": 20,
+      "type": "Eau",
+      "alt": "Champion May & Kyogre",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/May_0382_EX.png",
+      "role": "Field",
+      "exRole": "Strike (Special)"
+    },
+    {
+      "index": 21,
+      "type": "Eau",
+      "alt": "Arc Suit Misty & Starmie",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Misty_0121_2_EX.png",
+      "role": "Multi",
+      "exRole": "Strike (Special)"
+    },
+    {
+      "index": 22,
+      "type": "Eau",
+      "alt": "Harmony & Feraligatr",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Harmony_0160_EX.png",
+      "role": "Sprint",
+      "exRole": "Strike (Physical)"
+    },
+    {
+      "index": 23,
+      "type": "Eau",
+      "alt": "Ethan & Gyarados",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Ethan_0130_EX.png",
+      "role": "Field",
+      "exRole": "Sprint"
+    },
+    {
+      "index": 24,
+      "type": "Électrik",
+      "alt": "image40.png",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/sages/Clive_0591_EX.png"
+    },
+    {
+      "index": 25,
+      "type": "Électrik",
+      "alt": "Sygna Suit Iono & Raging Bolt",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Iono_1021_EX.png",
+      "role": "Field",
+      "exRole": "Sprint"
+    },
+    {
+      "index": 26,
+      "type": "Électrik",
+      "alt": "image68.png",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/sages/eggs/Bettie_0135_1.png"
+    },
+    {
+      "index": 27,
+      "type": "Électrik",
+      "alt": "1996 Red & Pikachu",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Red_0025_2_5.png",
+      "role": "Tech",
+      "exRole": "Support"
+    },
+    {
+      "index": 28,
+      "type": "Électrik",
+      "alt": "Champion Ethan & Raikou",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Ethan_0243_5.png",
+      "role": "Support",
+      "exRole": "Field"
+    },
+    {
+      "index": 29,
+      "type": "Électrik",
+      "alt": "Arc Suit Hau & Raichu",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Hau_0026_2_5.png",
+      "role": "Multi",
+      "exRole": "Strike (Physical)"
+    },
+    {
+      "index": 30,
+      "type": "Fée",
+      "alt": "Sygna Suit Nemona & Scream Tail",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Nemona_0985_EX.png",
+      "role": "Strike (Physical)",
+      "exRole": "Sprint"
+    },
+    {
+      "index": 31,
+      "type": "Fée",
+      "alt": "Holiday 2024 Lillie & Primarina",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Lillie_0730_EX.png",
+      "role": "Sprint",
+      "exRole": "Support"
+    },
+    {
+      "index": 32,
+      "type": "Fée",
+      "alt": "Lacey & Granbull",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Lacey_0210_EX.png",
+      "role": "Field",
+      "exRole": "Sprint"
+    },
+    {
+      "index": 33,
+      "type": "Fée",
+      "alt": "Palentine's 2026 Adaman & Sylveon",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Adaman_0700_EX.png",
+      "role": "Strike (Physical)",
+      "exRole": "Field"
+    },
+    {
+      "index": 34,
+      "type": "Fée",
+      "alt": "Arc Suit Diantha & Gardevoir",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Diantha_0282_2_EX.png",
+      "role": "Multi",
+      "exRole": "Strike (Special)"
+    },
+    {
+      "index": 35,
+      "type": "Feu",
+      "alt": "Sygna Suit Red & Charizard",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Red_0006_EX.png",
+      "role": "Strike (Special)",
+      "exRole": "Tech"
+    },
+    {
+      "index": 36,
+      "type": "Feu",
+      "alt": "image19.png",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/sages/20250401/Calem_0653_4.png"
+    },
+    {
+      "index": 37,
+      "type": "Feu",
+      "alt": "Champion Leaf & Moltres",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Leaf_0146_EX.png",
+      "role": "Tech",
+      "exRole": "Support"
+    },
+    {
+      "index": 38,
+      "type": "Feu",
+      "alt": "image49.png",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/eggs/Scottie_0059_B_1.png"
+    },
+    {
+      "index": 39,
+      "type": "Feu",
+      "alt": "Arc Suit Silver & Ho-Oh",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Silver_0250_2_EX.png",
+      "role": "Multi",
+      "exRole": "Support"
+    },
+    {
+      "index": 40,
+      "type": "Feu",
+      "alt": "Special Costume Flannery & Magcargo",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Flannery_0219_5.png",
+      "role": "Sprint",
+      "exRole": "Strike (Special)"
+    },
+    {
+      "index": 41,
+      "type": "Feu",
+      "alt": "Champion Lyra & Entei",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Lyra_0244_5.png",
+      "role": "Strike (Physical)",
+      "exRole": "Sprint"
+    },
+    {
+      "index": 42,
+      "type": "Feu",
+      "alt": "Sygna Suit (Alt.) Lysandre & Chi-Yu",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Lysandre_1004_5.png",
+      "role": "Field",
+      "exRole": "Sprint"
+    },
+    {
+      "index": 43,
+      "type": "Feu",
+      "alt": "Paxton & Emboar",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Paxton_0500_EX.png",
+      "role": "Sprint",
+      "exRole": "Support"
+    },
+    {
+      "index": 44,
+      "type": "Glace",
+      "alt": "Sygna Suit N & Kyurem",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/N_0646_EX.png",
+      "role": "Tech",
+      "exRole": "Strike (Physical)"
+    },
+    {
+      "index": 45,
+      "type": "Glace",
+      "alt": "Champion Red & Articuno",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Red_0144_EX.png",
+      "role": "Strike (Special)",
+      "exRole": "Tech"
+    },
+    {
+      "index": 46,
+      "type": "Glace",
+      "alt": "Champion Hilbert & Kyurem",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Hilbert_0646_EX.png",
+      "role": "Field",
+      "exRole": "Strike (Special)"
+    },
+    {
+      "index": 47,
+      "type": "Glace",
+      "alt": "Sygna Suit Kieran & Furret",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Kieran_0162_5.png",
+      "role": "Strike (Special)",
+      "exRole": "Sprint"
+    },
+    {
+      "index": 48,
+      "type": "Glace",
+      "alt": "Sygna Suit Ghetsis & Chien-Pao",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Ghetsis_1002_5.png",
+      "role": "Strike (Physical)",
+      "exRole": "Tech"
+    },
+    {
+      "index": 49,
+      "type": "Insecte",
+      "alt": "image56.png",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/sages/Scottie_0869-2_5.png"
+    },
+    {
+      "index": 50,
+      "type": "Insecte",
+      "alt": "Benga & Volcarona",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Benga_0637_EX.png",
+      "role": "Field",
+      "exRole": "Sprint"
+    },
+    {
+      "index": 51,
+      "type": "Insecte",
+      "alt": "Alt. Florian & Yanmega",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Florian_0469_5.png",
+      "role": "Strike (Physical)",
+      "exRole": "Sprint"
+    },
+    {
+      "index": 52,
+      "type": "Insecte",
+      "alt": "Leaf & Beedrill",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Leaf_0015_5.png",
+      "role": "Field",
+      "exRole": "Sprint"
+    },
+    {
+      "index": 53,
+      "type": "Normal",
+      "alt": "Anniversary 2026 Juliana & Terapagos",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Juliana_1024_EX.png",
+      "role": "Strike (Special)",
+      "exRole": "Support"
+    },
+    {
+      "index": 54,
+      "type": "Normal",
+      "alt": "Special Costume 2 Larry & Komala",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Larry_0775_5.png",
+      "role": "Field",
+      "exRole": "Support"
+    },
+    {
+      "index": 55,
+      "type": "Normal",
+      "alt": "Arc Suit Gladion & Silvally",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Gladion_0773_2_5.png",
+      "role": "Multi",
+      "exRole": "Strike (Physical)"
+    },
+    {
+      "index": 56,
+      "type": "Plante",
+      "alt": "image67.png",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/sages/20250401/Marley_0492_5.png"
+    },
+    {
+      "index": 57,
+      "type": "Plante",
+      "alt": "Arezu & Lilligant",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Arezu_0549_EX.png",
+      "role": "Sprint",
+      "exRole": "Strike (Special)"
+    },
+    {
+      "index": 58,
+      "type": "Plante",
+      "alt": "Sygna Suit Ball Guy & Electrode",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Ball Guy_0101_EX.png",
+      "role": "Field",
+      "exRole": "Sprint"
+    },
+    {
+      "index": 59,
+      "type": "Plante",
+      "alt": "Brassius & Sudowoodo",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Brassius_0185_EX.png",
+      "role": "Tech",
+      "exRole": "Sprint"
+    },
+    {
+      "index": 60,
+      "type": "Plante",
+      "alt": "Anniversary 2026 Florian & Ogerpon",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Florian_1017_EX.png",
+      "role": "Strike (Physical)",
+      "exRole": "Support"
+    },
+    {
+      "index": 61,
+      "type": "Plante",
+      "alt": "Urbain & Meganium",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Urbain_0154_5.png",
+      "role": "Strike (Special)",
+      "exRole": "Tech"
+    },
+    {
+      "index": 62,
+      "type": "Plante",
+      "alt": "Fall 2026 Archie & Wo-Chien",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Archie_1001_5.png",
+      "role": "Support",
+      "exRole": "Field"
+    },
+    {
+      "index": 63,
+      "type": "Poison",
+      "alt": "Sygna Suit Roxie & Toxtricity",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Roxie_0849_EX.png",
+      "role": "Tech",
+      "exRole": "Strike (Special)"
+    },
+    {
+      "index": 64,
+      "type": "Poison",
+      "alt": "image71.png",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/sages/Bettie_0869_5.png"
+    },
+    {
+      "index": 65,
+      "type": "Poison",
+      "alt": "image92.png",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/eggs/Scottie_0073_C_1.png"
+    },
+    {
+      "index": 66,
+      "type": "Poison",
+      "alt": "Alt. Elio & Stakataka",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Elio_0805_5.png",
+      "role": "Support",
+      "exRole": "Sprint"
+    },
+    {
+      "index": 67,
+      "type": "Poison",
+      "alt": "Arc Suit Geeta & Glimmora",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Geeta_0970_2_5.png",
+      "role": "Multi",
+      "exRole": "Support"
+    },
+    {
+      "index": 68,
+      "type": "Psy",
+      "alt": "Lear & Hoopa",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Lear_0720_EX.png",
+      "role": "Tech",
+      "exRole": "Strike (Special)"
+    },
+    {
+      "index": 69,
+      "type": "Psy",
+      "alt": "Sygna Suit Steven & Deoxys",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Steven_0386_EX.png",
+      "role": "Tech",
+      "exRole": "Support"
+    },
+    {
+      "index": 70,
+      "type": "Psy",
+      "alt": "Champion Hilda & Iron Leaves",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Hilda_1010_EX.png",
+      "role": "Strike (Physical)",
+      "exRole": "Sprint"
+    },
+    {
+      "index": 71,
+      "type": "Psy",
+      "alt": "Arc Suit Sabrina & Alakazam",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Sabrina_0065_2_5.png",
+      "role": "Multi",
+      "exRole": "Field"
+    },
+    {
+      "index": 72,
+      "type": "Psy",
+      "alt": "Sygna Suit Calem & Delphox",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Calem_0655_5.png",
+      "role": "Strike (Special)",
+      "exRole": "Tech"
+    },
+    {
+      "index": 73,
+      "type": "Roche",
+      "alt": "image82.png",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/sages/20250401/Tricia_0242_EX.png"
+    },
+    {
+      "index": 74,
+      "type": "Roche",
+      "alt": "Anniversary 2025 Gloria & Cinderace",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Gloria_0815_2_EX.png",
+      "role": "Support",
+      "exRole": "Sprint"
+    },
+    {
+      "index": 75,
+      "type": "Roche",
+      "alt": "Perrin & Growlithe",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Perrin_0058_EX.png",
+      "role": "Field",
+      "exRole": "Sprint"
+    },
+    {
+      "index": 76,
+      "type": "Roche",
+      "alt": "image87.png",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/eggs/Scottie_0912_B_1.png"
+    },
+    {
+      "index": 77,
+      "type": "Roche",
+      "alt": "Sygna Suit (Alt.) Lusamine & Nihilego",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Lusamine_0793_EX.png",
+      "role": "Strike (Special)",
+      "exRole": "Field"
+    },
+    {
+      "index": 78,
+      "type": "Sol",
+      "alt": "Sightseer Naomi & Sandslash",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Naomi_0028_4.png",
+      "role": "Strike (Special)",
+      "exRole": ""
+    },
+    {
+      "index": 79,
+      "type": "Sol",
+      "alt": "Champion Brendan & Groudon",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Brendan_0383_EX.png",
+      "role": "Field",
+      "exRole": "Strike (Physical)"
+    },
+    {
+      "index": 80,
+      "type": "Sol",
+      "alt": "N & Landorus",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/N_0645_EX.png",
+      "role": "Field",
+      "exRole": "Support"
+    },
+    {
+      "index": 81,
+      "type": "Sol",
+      "alt": "Palentine's 2026 Rika & Quagsire",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Rika_0195_EX.png",
+      "role": "Strike (Special)",
+      "exRole": "Field"
+    },
+    {
+      "index": 82,
+      "type": "Sol",
+      "alt": "Rika & Great Tusk",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Rika_0984_5.png",
+      "role": "Field",
+      "exRole": "Support"
+    },
+    {
+      "index": 83,
+      "type": "Sol",
+      "alt": "Sabi & Rhyperior",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Sabi_0464_5.png",
+      "role": "Tech",
+      "exRole": "Strike (Physical)"
+    },
+    {
+      "index": 84,
+      "type": "Spectre",
+      "alt": "Sygna Suit (Renegade) Cynthia & Giratina",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Cynthia_0487_EX.png",
+      "role": "Tech",
+      "exRole": "Strike (Physical)"
+    },
+    {
+      "index": 85,
+      "type": "Spectre",
+      "alt": "Cynthia & Spiritomb",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Cynthia_0442_EX.png",
+      "role": "Sprint",
+      "exRole": "Support"
+    },
+    {
+      "index": 86,
+      "type": "Spectre",
+      "alt": "Champion Selene & Necrozma",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Selene_0800_EX.png",
+      "role": "Sprint",
+      "exRole": "Field"
+    },
+    {
+      "index": 87,
+      "type": "Spectre",
+      "alt": "Fantina & Dusknoir",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Fantina_0477_EX.png",
+      "role": "Support",
+      "exRole": "Field"
+    },
+    {
+      "index": 88,
+      "type": "Spectre",
+      "alt": "Alt. Volo & Giratina",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Volo_0487_EX.png",
+      "role": "Field",
+      "exRole": "Strike (Physical)"
+    },
+    {
+      "index": 89,
+      "type": "Spectre",
+      "alt": "Raifort & Gengar",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Raifort_0094_EX.png",
+      "role": "Support",
+      "exRole": "Field"
+    },
+    {
+      "index": 90,
+      "type": "Spectre",
+      "alt": "Summer 2026 Arezu & Basculegion",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Arezu_0902_EX.png",
+      "role": "Tech",
+      "exRole": "Strike (Physical)"
+    },
+    {
+      "index": 91,
+      "type": "Ténèbres",
+      "alt": "Champion Marnie & Moltres",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Marnie_0146_EX.png",
+      "role": "Strike (Special)",
+      "exRole": "Support"
+    },
+    {
+      "index": 92,
+      "type": "Ténèbres",
+      "alt": "Arc Suit N & Zoroark",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/N_0571_2_EX.png",
+      "role": "Multi",
+      "exRole": "Tech"
+    },
+    {
+      "index": 93,
+      "type": "Ténèbres",
+      "alt": "Fall 2025 Lacey & Whimsicott",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Lacey_0547_EX.png",
+      "role": "Support",
+      "exRole": "Field"
+    },
+    {
+      "index": 94,
+      "type": "Ténèbres",
+      "alt": "Alt. Marnie & Grimmsnarl",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Marnie_0861_2_EX.png",
+      "role": "Field",
+      "exRole": "Support"
+    },
+    {
+      "index": 95,
+      "type": "Ténèbres",
+      "alt": "Alt. Carmine & Mightyena",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Carmine_0262_EX.png",
+      "role": "Support",
+      "exRole": "Field"
+    },
+    {
+      "index": 96,
+      "type": "Ténèbres",
+      "alt": "Anniversary 2026 Serena & Greninja",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Serena_0658_2_EX.png",
+      "role": "Strike (Physical)",
+      "exRole": "Field"
+    },
+    {
+      "index": 97,
+      "type": "Vol",
+      "alt": "Arc Suit Ethan & Lugia",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Ethan_0249_2_EX.png",
+      "role": "Multi",
+      "exRole": "Field"
+    },
+    {
+      "index": 98,
+      "type": "Vol",
+      "alt": "Hilda & Tornadus",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Hilda_0641_EX.png",
+      "role": "Field",
+      "exRole": "Support"
+    },
+    {
+      "index": 99,
+      "type": "Vol",
+      "alt": "Arc Suit Blue & Pidgeot",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Blue_0018_2_EX.png",
+      "role": "Multi",
+      "exRole": "Strike (Special)"
+    },
+    {
+      "index": 100,
+      "type": "Vol",
+      "alt": "Anniversary 2026 Blue & Dragonite",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Blue_0149_EX.png",
+      "role": "Strike (Physical)",
+      "exRole": "Field"
+    },
+    {
+      "index": 101,
+      "type": "Vol",
+      "alt": "Brendan & Salamence",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/icons/Brendan_0373_EX.png",
+      "role": "Field",
+      "exRole": "Support"
+    }
+  ],
+  "candyTypes": [
+    {
+      "index": 0,
+      "alt": "5★ Move Candy",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/images/candy_general.png"
+    },
+    {
+      "index": 1,
+      "alt": "5★ Strike Move Candy",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/images/candy_strike.png"
+    },
+    {
+      "index": 2,
+      "alt": "5★ Tech Move Candy",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/images/candy_tech.png"
+    },
+    {
+      "index": 3,
+      "alt": "5★ Support Move Candy",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/images/candy_support.png"
+    },
+    {
+      "index": 4,
+      "alt": "5★ Sprint Move Candy",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/images/candy_sprint.png"
+    },
+    {
+      "index": 5,
+      "alt": "5★ Field Move Candy",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/images/candy_field.png"
+    },
+    {
+      "index": 6,
+      "alt": "5★ Power-Up",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/images/5_power_up.png"
+    },
+    {
+      "index": 7,
+      "alt": "Strike Roll Cake",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/images/cake_strike.png"
+    },
+    {
+      "index": 8,
+      "alt": "Tech Roll Cake",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/images/cake_tech.png"
+    },
+    {
+      "index": 9,
+      "alt": "Support Roll Cake",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/images/cake_support.png"
+    },
+    {
+      "index": 10,
+      "alt": "Sprint Roll Cake",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/images/cake_sprint.png"
+    },
+    {
+      "index": 11,
+      "alt": "Field Roll Cake",
+      "sptImg": "https://pomasters.github.io/SyncPairsTracker/images/cake_field.png"
+    }
+  ],
+  "members": [
+    {
+      "id": "J01",
+      "pseudo": "Abdou78",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "Sol",
+          "Normal",
+          "Fée",
+          "Acier"
+        ],
+        "validation": "Validé"
+      },
+      "duos": {
+        "0": "∅",
+        "1": "3/5",
+        "2": "3/5",
+        "3": "∅",
+        "4": "5/5",
+        "5": "3/5",
+        "6": "2/5",
+        "7": "1/5",
+        "8": "5/5",
+        "9": "2/5",
+        "10": "3/5",
+        "11": "10/5",
+        "12": "1/5",
+        "13": "3/5",
+        "14": "3/5",
+        "15": "1/5",
+        "16": "1/5",
+        "17": "1/5",
+        "18": "5/5",
+        "19": "4/5",
+        "20": "3/5",
+        "21": "3/5",
+        "22": "1/5",
+        "23": "1/5",
+        "24": "5/5",
+        "25": "1/5",
+        "26": "∅",
+        "27": "5/5",
+        "28": "∅",
+        "29": "3/5",
+        "30": "3/5",
+        "31": "3/5",
+        "32": "5/5",
+        "33": "∅",
+        "34": "5/5",
+        "35": "7/5",
+        "36": "3/5",
+        "37": "5/5",
+        "38": "3/5",
+        "39": "5/5",
+        "40": "∅",
+        "41": "3/5",
+        "42": "1/5",
+        "43": "∅",
+        "44": "3/5",
+        "45": "4/5",
+        "46": "3/5",
+        "47": "3/5",
+        "48": "1/5",
+        "49": "3/5",
+        "50": "1/5",
+        "51": "∅",
+        "52": "1/5",
+        "53": "5/5",
+        "54": "1/5",
+        "55": "5/5",
+        "56": "1/5",
+        "57": "∅",
+        "58": "1/5",
+        "59": "∅",
+        "60": "1/5",
+        "61": "∅",
+        "62": "∅",
+        "63": "5/5",
+        "64": "3/5",
+        "65": "3/5",
+        "66": "1/5",
+        "67": "3/5",
+        "68": "2/5",
+        "69": "1/5",
+        "70": "3/5",
+        "71": "3/5",
+        "72": "∅",
+        "73": "4/5",
+        "74": "5/5",
+        "75": "1/5",
+        "76": "∅",
+        "77": "∅",
+        "78": "5/5",
+        "79": "1/5",
+        "80": "1/5",
+        "81": "1/5",
+        "82": "3/5",
+        "83": "10/5",
+        "84": "5/5",
+        "85": "1/5",
+        "86": "5/5",
+        "87": "3/5",
+        "88": "3/5",
+        "89": "1/5",
+        "90": "∅",
+        "91": "3/5",
+        "92": "2/5",
+        "93": "3/5",
+        "94": "3/5",
+        "95": "∅",
+        "96": "5/5",
+        "97": "3/5",
+        "98": "1/5",
+        "99": "3/5",
+        "100": "4/5",
+        "101": "∅"
+      },
+      "candies": [
+        1,
+        10,
+        6,
+        2,
+        1,
+        40,
+        29,
+        0,
+        6,
+        2,
+        1,
+        0
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": 32,
+        "Combat": 34,
+        "Dragon": 33,
+        "Eau": 31,
+        "Électrik": 40,
+        "Fée": 31,
+        "Feu": 38,
+        "Glace": 31,
+        "Insecte": 31,
+        "Normal": 40,
+        "Plante": 31,
+        "Poison": 37,
+        "Psy": 31,
+        "Roche": 31,
+        "Sol": 31,
+        "Spectre": 33,
+        "Ténèbres": 32,
+        "Vol": 31
+      }
+    },
+    {
+      "id": "J02",
+      "pseudo": "Brice",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "Combat",
+          "Psy",
+          "Poison",
+          ""
+        ],
+        "validation": "À compléter"
+      },
+      "duos": {
+        "0": "∅",
+        "1": "3/5",
+        "2": "3/5",
+        "3": "∅",
+        "4": "3/5",
+        "5": "1/5",
+        "6": "10/5",
+        "7": "∅",
+        "8": "10/5",
+        "9": "∅",
+        "10": "3/5",
+        "11": "∅",
+        "12": "3/5",
+        "13": "∅",
+        "14": "3/5",
+        "15": "∅",
+        "16": "5/5",
+        "17": "1/5",
+        "18": "3/5",
+        "19": "3/5",
+        "20": "3/5",
+        "21": "5/5",
+        "22": "3/5",
+        "23": "1/5",
+        "24": "4/5",
+        "25": "4/5",
+        "26": "∅",
+        "27": "3/5",
+        "28": "1/5",
+        "29": "1/5",
+        "30": "∅",
+        "31": "1/5",
+        "32": "1/5",
+        "33": "1/5",
+        "34": "∅",
+        "35": "8/5",
+        "36": "∅",
+        "37": "3/5",
+        "38": "∅",
+        "39": "∅",
+        "40": "∅",
+        "41": "1/5",
+        "42": "∅",
+        "43": "1/5",
+        "44": "3/5",
+        "45": "5/5",
+        "46": "5/5",
+        "47": "∅",
+        "48": "∅",
+        "49": "∅",
+        "50": "∅",
+        "51": "∅",
+        "52": "1/5",
+        "53": "2/5",
+        "54": "∅",
+        "55": "2/5",
+        "56": "∅",
+        "57": "∅",
+        "58": "∅",
+        "59": "∅",
+        "60": "∅",
+        "61": "1/5",
+        "62": "∅",
+        "63": "4/5",
+        "65": "4/5",
+        "66": "∅",
+        "67": "4/5",
+        "68": "4/5",
+        "69": "3/5",
+        "70": "3/5",
+        "71": "1/5",
+        "72": "1/5",
+        "73": "4/5",
+        "74": "3/5",
+        "75": "∅",
+        "76": "∅",
+        "77": "∅",
+        "78": "∅",
+        "79": "5/5",
+        "80": "∅",
+        "81": "∅",
+        "82": "1/5",
+        "83": "∅",
+        "84": "1/5",
+        "85": "3/5",
+        "86": "1/5",
+        "87": "5/5",
+        "88": "4/5",
+        "89": "∅",
+        "90": "∅",
+        "91": "∅",
+        "92": "∅",
+        "93": "∅",
+        "94": "1/5",
+        "95": "∅",
+        "96": "1/5",
+        "97": "∅",
+        "98": "∅",
+        "99": "∅",
+        "100": "3/5",
+        "101": "∅"
+      },
+      "candies": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": null,
+        "Combat": null,
+        "Dragon": null,
+        "Eau": null,
+        "Électrik": null,
+        "Fée": null,
+        "Feu": null,
+        "Glace": null,
+        "Insecte": null,
+        "Normal": null,
+        "Plante": null,
+        "Poison": null,
+        "Psy": null,
+        "Roche": null,
+        "Sol": null,
+        "Spectre": null,
+        "Ténèbres": null,
+        "Vol": null
+      }
+    },
+    {
+      "id": "J03",
+      "pseudo": "Bynutti",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "validation": "À compléter"
+      },
+      "duos": {
+        "0": "3/5",
+        "1": "4/5",
+        "2": "3/5",
+        "3": "3/5",
+        "4": "3/5",
+        "5": "1/5",
+        "6": "5/5",
+        "7": "3/5",
+        "8": "10/5",
+        "9": "3/5",
+        "10": "4/5",
+        "11": "∅",
+        "12": "∅",
+        "13": "4/5",
+        "14": "3/5",
+        "15": "2/5",
+        "16": "1/5",
+        "17": "1/5",
+        "18": "1/5",
+        "19": "3/5",
+        "20": "4/5",
+        "21": "3/5",
+        "22": "3/5",
+        "23": "1/5",
+        "24": "4/5",
+        "25": "3/5",
+        "26": "1/5",
+        "27": "5/5",
+        "28": "3/5",
+        "29": "∅",
+        "30": "3/5",
+        "31": "4/5",
+        "32": "10/5",
+        "33": "2/5",
+        "34": "3/5",
+        "35": "5/5",
+        "36": "3/5",
+        "37": "2/5",
+        "38": "3/5",
+        "39": "3/5",
+        "40": "2/5",
+        "41": "3/5",
+        "42": "∅",
+        "43": "∅",
+        "44": "10/5",
+        "45": "4/5",
+        "46": "2/5",
+        "47": "3/5",
+        "48": "∅",
+        "49": "3/5",
+        "50": "5/5",
+        "51": "2/5",
+        "52": "4/5",
+        "53": "3/5",
+        "54": "1/5",
+        "55": "∅",
+        "56": "2/5",
+        "57": "2/5",
+        "58": "3/5",
+        "59": "2/5",
+        "60": "3/5",
+        "61": "3/5",
+        "62": "∅",
+        "63": "4/5",
+        "64": "3/5",
+        "65": "3/5",
+        "66": "2/5",
+        "67": "3/5",
+        "68": "3/5",
+        "69": "10/5",
+        "70": "3/5",
+        "71": "3/5",
+        "72": "∅",
+        "73": "3/5",
+        "74": "3/5",
+        "75": "1/5",
+        "76": "3/5",
+        "77": "∅",
+        "78": "3/5",
+        "79": "4/5",
+        "80": "3/5",
+        "81": "3/5",
+        "82": "1/5",
+        "83": "2/5",
+        "84": "2/5",
+        "85": "3/5",
+        "86": "3/5",
+        "87": "4/5",
+        "88": "1/5",
+        "89": "2/5",
+        "90": "∅",
+        "91": "3/5",
+        "92": "3/5",
+        "93": "2/5",
+        "94": "2/5",
+        "95": "1/5",
+        "96": "3/5",
+        "97": "3/5",
+        "98": "1/5",
+        "99": "3/5",
+        "100": "3/5",
+        "101": "5/5"
+      },
+      "candies": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": null,
+        "Combat": null,
+        "Dragon": null,
+        "Eau": null,
+        "Électrik": null,
+        "Fée": null,
+        "Feu": null,
+        "Glace": null,
+        "Insecte": null,
+        "Normal": null,
+        "Plante": null,
+        "Poison": null,
+        "Psy": null,
+        "Roche": null,
+        "Sol": null,
+        "Spectre": null,
+        "Ténèbres": null,
+        "Vol": null
+      }
+    },
+    {
+      "id": "J04",
+      "pseudo": "Drew",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "validation": "À compléter"
+      },
+      "duos": {
+        "0": "2/5",
+        "1": "3/5",
+        "2": "3/5",
+        "3": "3/5",
+        "4": "4/5",
+        "5": "3/5",
+        "6": "10/5",
+        "7": "3/5",
+        "8": "10/5",
+        "9": "3/5",
+        "10": "3/5",
+        "11": "∅",
+        "12": "∅",
+        "13": "3/5",
+        "14": "3/5",
+        "15": "2/5",
+        "16": "3/5",
+        "17": "3/5",
+        "18": "3/5",
+        "19": "3/5",
+        "20": "5/5",
+        "21": "3/5",
+        "22": "10/5",
+        "23": "3/5",
+        "24": "4/5",
+        "25": "3/5",
+        "26": "1/5",
+        "27": "5/5",
+        "28": "2/5",
+        "29": "3/5",
+        "30": "5/5",
+        "31": "4/5",
+        "32": "10/5",
+        "33": "3/5",
+        "34": "5/5",
+        "35": "10/5",
+        "36": "3/5",
+        "37": "4/5",
+        "38": "5/5",
+        "39": "3/5",
+        "40": "1/5",
+        "41": "3/5",
+        "42": "2/5",
+        "43": "3/5",
+        "44": "10/5",
+        "45": "4/5",
+        "46": "3/5",
+        "47": "4/5",
+        "48": "3/5",
+        "49": "5/5",
+        "50": "10/5",
+        "51": "2/5",
+        "52": "∅",
+        "53": "3/5",
+        "54": "3/5",
+        "55": "2/5",
+        "56": "3/5",
+        "57": "2/5",
+        "58": "3/5",
+        "59": "1/5",
+        "60": "3/5",
+        "61": "3/5",
+        "62": "2/5",
+        "63": "3/5",
+        "64": "3/5",
+        "65": "3/5",
+        "66": "3/5",
+        "67": "3/5",
+        "68": "5/5",
+        "69": "10/5",
+        "70": "3/5",
+        "71": "3/5",
+        "72": "3/5",
+        "73": "5/5",
+        "74": "5/5",
+        "75": "3/5",
+        "76": "3/5",
+        "77": "∅",
+        "78": "5/5",
+        "79": "3/5",
+        "80": "3/5",
+        "81": "3/5",
+        "82": "3/5",
+        "83": "2/5",
+        "84": "5/5",
+        "85": "3/5",
+        "86": "3/5",
+        "87": "2/5",
+        "88": "3/5",
+        "89": "2/5",
+        "90": "3/5",
+        "91": "3/5",
+        "92": "3/5",
+        "93": "2/5",
+        "94": "3/5",
+        "95": "2/5",
+        "96": "3/5",
+        "97": "5/5",
+        "98": "3/5",
+        "99": "3/5",
+        "100": "3/5",
+        "101": "3/5"
+      },
+      "candies": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": null,
+        "Combat": null,
+        "Dragon": null,
+        "Eau": null,
+        "Électrik": null,
+        "Fée": null,
+        "Feu": null,
+        "Glace": null,
+        "Insecte": null,
+        "Normal": null,
+        "Plante": null,
+        "Poison": null,
+        "Psy": null,
+        "Roche": null,
+        "Sol": null,
+        "Spectre": null,
+        "Ténèbres": null,
+        "Vol": null
+      }
+    },
+    {
+      "id": "J05",
+      "pseudo": "Eiyuun",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "validation": "À compléter"
+      },
+      "duos": {
+        "0": "1/5",
+        "1": "3/5",
+        "2": "∅",
+        "3": "∅",
+        "4": "∅",
+        "5": "1/5",
+        "6": "1/5",
+        "7": "1/5",
+        "8": "1/5",
+        "9": "∅",
+        "10": "1/5",
+        "11": "∅",
+        "12": "∅",
+        "13": "1/5",
+        "14": "1/5",
+        "15": "∅",
+        "16": "∅",
+        "17": "∅",
+        "18": "∅",
+        "19": "1/5",
+        "20": "5/5",
+        "21": "5/5",
+        "22": "∅",
+        "23": "∅",
+        "24": "5/5",
+        "25": "1/5",
+        "26": "∅",
+        "27": "5/5",
+        "28": "∅",
+        "29": "∅",
+        "30": "1/5",
+        "31": "2/5",
+        "32": "2/5",
+        "33": "∅",
+        "34": "∅",
+        "35": "5/5",
+        "36": "∅",
+        "37": "5/5",
+        "38": "∅",
+        "39": "∅",
+        "40": "∅",
+        "41": "∅",
+        "42": "∅",
+        "43": "∅",
+        "44": "2/5",
+        "45": "5/5",
+        "46": "∅",
+        "47": "1/5",
+        "48": "∅",
+        "49": "∅",
+        "50": "1/5",
+        "51": "∅",
+        "52": "∅",
+        "53": "1/5",
+        "54": "1/5",
+        "55": "∅",
+        "56": "∅",
+        "57": "∅",
+        "58": "∅",
+        "59": "∅",
+        "60": "1/5",
+        "61": "∅",
+        "62": "∅",
+        "63": "1/5",
+        "64": "1/5",
+        "65": "3/5",
+        "66": "3/5",
+        "67": "5/5",
+        "68": "1/5",
+        "69": "∅",
+        "70": "∅",
+        "71": "2/5",
+        "72": "∅",
+        "73": "2/5",
+        "74": "5/5",
+        "75": "∅",
+        "76": "∅",
+        "77": "∅",
+        "78": "3/5",
+        "79": "∅",
+        "80": "∅",
+        "81": "1/5",
+        "82": "1/5",
+        "83": "∅",
+        "84": "∅",
+        "85": "2/5",
+        "86": "∅",
+        "87": "1/5",
+        "88": "3/5",
+        "89": "1/5",
+        "90": "∅",
+        "91": "1/5",
+        "92": "∅",
+        "93": "1/5",
+        "94": "∅",
+        "95": "∅",
+        "96": "∅",
+        "97": "∅",
+        "98": "∅",
+        "99": "1/5",
+        "100": "∅",
+        "101": "∅"
+      },
+      "candies": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": null,
+        "Combat": null,
+        "Dragon": null,
+        "Eau": null,
+        "Électrik": null,
+        "Fée": null,
+        "Feu": null,
+        "Glace": null,
+        "Insecte": null,
+        "Normal": null,
+        "Plante": null,
+        "Poison": null,
+        "Psy": null,
+        "Roche": null,
+        "Sol": null,
+        "Spectre": null,
+        "Ténèbres": null,
+        "Vol": null
+      }
+    },
+    {
+      "id": "J06",
+      "pseudo": "Epic",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "validation": "À compléter"
+      },
+      "duos": {
+        "0": "∅",
+        "1": "4/5",
+        "2": "5/5",
+        "3": "∅",
+        "4": "1/5",
+        "5": "1/5",
+        "6": "3/5",
+        "7": "2/5",
+        "8": "1/5",
+        "9": "3/5",
+        "10": "1/5",
+        "11": "∅",
+        "12": "∅",
+        "13": "5/5",
+        "14": "5/5",
+        "15": "∅",
+        "16": "∅",
+        "17": "3/5",
+        "18": "3/5",
+        "19": "4/5",
+        "20": "3/5",
+        "21": "∅",
+        "22": "∅",
+        "23": "∅",
+        "24": "5/5",
+        "25": "2/5",
+        "26": "∅",
+        "27": "5/5",
+        "28": "∅",
+        "29": "3/5",
+        "30": "∅",
+        "31": "∅",
+        "32": "1/5",
+        "33": "∅",
+        "34": "5/5",
+        "35": "3/5",
+        "36": "∅",
+        "37": "5/5",
+        "38": "1/5",
+        "39": "5/5",
+        "40": "∅",
+        "41": "3/5",
+        "42": "∅",
+        "43": "∅",
+        "44": "1/5",
+        "45": "2/5",
+        "46": "1/5",
+        "47": "∅",
+        "48": "∅",
+        "49": "2/5",
+        "50": "1/5",
+        "51": "∅",
+        "52": "∅",
+        "53": "1/5",
+        "54": "1/5",
+        "55": "2/5",
+        "56": "∅",
+        "57": "∅",
+        "58": "1/5",
+        "59": "1/5",
+        "60": "1/5",
+        "61": "∅",
+        "62": "∅",
+        "63": "1/5",
+        "64": "1/5",
+        "65": "3/5",
+        "66": "∅",
+        "67": "5/5",
+        "68": "∅",
+        "69": "1/5",
+        "70": "3/5",
+        "71": "3/5",
+        "72": "∅",
+        "73": "3/5",
+        "74": "3/5",
+        "75": "2/5",
+        "76": "∅",
+        "77": "∅",
+        "78": "2/5",
+        "79": "1/5",
+        "80": "1/5",
+        "81": "1/5",
+        "82": "∅",
+        "83": "∅",
+        "84": "∅",
+        "85": "∅",
+        "86": "2/5",
+        "87": "2/5",
+        "88": "1/5",
+        "89": "∅",
+        "90": "∅",
+        "91": "5/5",
+        "92": "2/5",
+        "93": "∅",
+        "94": "4/5",
+        "95": "∅",
+        "96": "∅",
+        "97": "∅",
+        "98": "∅",
+        "99": "∅",
+        "100": "1/5",
+        "101": "∅"
+      },
+      "candies": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": null,
+        "Combat": null,
+        "Dragon": null,
+        "Eau": null,
+        "Électrik": null,
+        "Fée": null,
+        "Feu": null,
+        "Glace": null,
+        "Insecte": null,
+        "Normal": null,
+        "Plante": null,
+        "Poison": null,
+        "Psy": null,
+        "Roche": null,
+        "Sol": null,
+        "Spectre": null,
+        "Ténèbres": null,
+        "Vol": null
+      }
+    },
+    {
+      "id": "J07",
+      "pseudo": "Kreios",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "Feu",
+          "",
+          "",
+          ""
+        ],
+        "validation": "À compléter"
+      },
+      "duos": {
+        "0": "∅",
+        "1": "3/5",
+        "2": "4/5",
+        "3": "1/5",
+        "4": "1/5",
+        "5": "∅",
+        "6": "10/5",
+        "7": "1/5",
+        "8": "7/5",
+        "9": "5/5",
+        "10": "3/5",
+        "11": "∅",
+        "12": "∅",
+        "13": "3/5",
+        "14": "3/5",
+        "15": "∅",
+        "16": "1/5",
+        "17": "1/5",
+        "18": "4/5",
+        "19": "3/5",
+        "20": "3/5",
+        "21": "3/5",
+        "22": "3/5",
+        "23": "2/5",
+        "24": "5/5",
+        "25": "∅",
+        "26": "1/5",
+        "27": "5/5",
+        "28": "∅",
+        "29": "3/5",
+        "30": "3/5",
+        "31": "1/5",
+        "32": "2/5",
+        "33": "∅",
+        "34": "3/5",
+        "35": "10/5",
+        "36": "3/5",
+        "37": "4/5",
+        "38": "3/5",
+        "39": "5/5",
+        "40": "∅",
+        "41": "5/5",
+        "42": "∅",
+        "43": "3/5",
+        "44": "10/5",
+        "45": "4/5",
+        "46": "1/5",
+        "47": "∅",
+        "48": "∅",
+        "49": "4/5",
+        "50": "3/5",
+        "51": "1/5",
+        "52": "3/5",
+        "53": "1/5",
+        "54": "∅",
+        "55": "3/5",
+        "56": "1/5",
+        "57": "∅",
+        "58": "1/5",
+        "59": "∅",
+        "60": "1/5",
+        "61": "1/5",
+        "62": "∅",
+        "63": "1/5",
+        "64": "3/5",
+        "65": "3/5",
+        "66": "1/5",
+        "67": "∅",
+        "68": "1/5",
+        "69": "5/5",
+        "70": "2/5",
+        "71": "∅",
+        "72": "∅",
+        "73": "2/5",
+        "74": "5/5",
+        "75": "1/5",
+        "76": "∅",
+        "77": "∅",
+        "78": "5/5",
+        "79": "4/5",
+        "80": "∅",
+        "81": "3/5",
+        "82": "3/5",
+        "83": "∅",
+        "84": "4/5",
+        "85": "∅",
+        "86": "4/5",
+        "87": "5/5",
+        "88": "2/5",
+        "89": "2/5",
+        "90": "∅",
+        "91": "4/5",
+        "92": "3/5",
+        "93": "3/5",
+        "94": "1/5",
+        "95": "∅",
+        "96": "2/5",
+        "97": "5/5",
+        "98": "∅",
+        "99": "∅",
+        "100": "4/5",
+        "101": "3/5"
+      },
+      "candies": [
+        null,
+        1,
+        null,
+        null,
+        null,
+        3,
+        12,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": 21,
+        "Combat": 32,
+        "Dragon": 31,
+        "Eau": 31,
+        "Électrik": 35,
+        "Fée": 20,
+        "Feu": 32,
+        "Glace": 23,
+        "Insecte": 22,
+        "Normal": 23,
+        "Plante": 29,
+        "Poison": 25,
+        "Psy": 19,
+        "Roche": 21,
+        "Sol": 27,
+        "Spectre": 29,
+        "Ténèbres": 32,
+        "Vol": 32
+      }
+    },
+    {
+      "id": "J08",
+      "pseudo": "Light",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "validation": "À compléter"
+      },
+      "duos": {
+        "0": "3/5",
+        "1": "∅",
+        "2": "∅",
+        "3": "∅",
+        "4": "∅",
+        "5": "∅",
+        "6": "∅",
+        "7": "∅",
+        "8": "1/5",
+        "9": "∅",
+        "10": "1/5",
+        "11": "∅",
+        "12": "∅",
+        "13": "∅",
+        "14": "1/5",
+        "15": "∅",
+        "16": "1/5",
+        "17": "1/5",
+        "18": "∅",
+        "19": "1/5",
+        "20": "1/5",
+        "21": "∅",
+        "22": "∅",
+        "23": "∅",
+        "24": "5/5",
+        "25": "1/5",
+        "26": "∅",
+        "27": "5/5",
+        "28": "1/5",
+        "29": "3/5",
+        "30": "∅",
+        "31": "1/5",
+        "32": "1/5",
+        "33": "∅",
+        "34": "∅",
+        "35": "3/5",
+        "36": "∅",
+        "37": "5/5",
+        "38": "∅",
+        "39": "∅",
+        "40": "∅",
+        "41": "1/5",
+        "42": "∅",
+        "43": "∅",
+        "44": "2/5",
+        "45": "5/5",
+        "46": "∅",
+        "47": "∅",
+        "48": "∅",
+        "49": "1/5",
+        "50": "∅",
+        "51": "1/5",
+        "52": "∅",
+        "53": "3/5",
+        "54": "∅",
+        "55": "3/5",
+        "56": "∅",
+        "57": "∅",
+        "58": "∅",
+        "59": "∅",
+        "60": "∅",
+        "61": "∅",
+        "62": "∅",
+        "63": "1/5",
+        "64": "∅",
+        "65": "3/5",
+        "66": "∅",
+        "67": "∅",
+        "68": "4/5",
+        "69": "1/5",
+        "70": "1/5",
+        "71": "∅",
+        "72": "∅",
+        "73": "3/5",
+        "74": "1/5",
+        "75": "∅",
+        "76": "∅",
+        "77": "∅",
+        "78": "3/5",
+        "79": "1/5",
+        "80": "∅",
+        "81": "1/5",
+        "82": "∅",
+        "83": "∅",
+        "84": "1/5",
+        "85": "∅",
+        "86": "3/5",
+        "87": "10/5",
+        "88": "4/5",
+        "89": "∅",
+        "90": "∅",
+        "91": "3/5",
+        "92": "3/5",
+        "93": "∅",
+        "94": "1/5",
+        "95": "∅",
+        "96": "3/5",
+        "97": "∅",
+        "98": "∅",
+        "99": "∅",
+        "100": "1/5",
+        "101": "∅"
+      },
+      "candies": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": 14,
+        "Combat": 29,
+        "Dragon": 20,
+        "Eau": 20,
+        "Électrik": 31,
+        "Fée": 14,
+        "Feu": 21,
+        "Glace": 20,
+        "Insecte": 20,
+        "Normal": 31,
+        "Plante": 10,
+        "Poison": 20,
+        "Psy": 21,
+        "Roche": 20,
+        "Sol": 17,
+        "Spectre": 31,
+        "Ténèbres": 32,
+        "Vol": 18
+      }
+    },
+    {
+      "id": "J09",
+      "pseudo": "MonsieurT",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "Disponible",
+          "Disponible",
+          "Disponible",
+          "Disponible",
+          "Disponible",
+          "Disponible",
+          "Disponible"
+        ],
+        "notes": "en TT les 3/4 du temps, indispo sur le dernier quart"
+      },
+      "specializations": {
+        "types": [
+          "Feu",
+          "",
+          "",
+          ""
+        ],
+        "validation": "À compléter"
+      },
+      "duos": {
+        "0": "1/5",
+        "1": "3/5",
+        "2": "4/5",
+        "3": "∅",
+        "4": "3/5",
+        "5": "1/5",
+        "6": "4/5",
+        "7": "∅",
+        "8": "3/5",
+        "9": "1/5",
+        "10": "1/5",
+        "11": "∅",
+        "12": "∅",
+        "13": "3/5",
+        "14": "3/5",
+        "15": "1/5",
+        "16": "2/5",
+        "17": "1/5",
+        "18": "3/5",
+        "19": "3/5",
+        "20": "∅",
+        "21": "∅",
+        "22": "3/5",
+        "23": "1/5",
+        "24": "4/5",
+        "25": "3/5",
+        "26": "1/5",
+        "27": "5/5",
+        "28": "∅",
+        "29": "3/5",
+        "30": "2/5",
+        "31": "2/5",
+        "32": "4/5",
+        "33": "3/5",
+        "34": "3/5",
+        "35": "10/5",
+        "36": "3/5",
+        "37": "5/5",
+        "38": "4/5",
+        "39": "5/5",
+        "40": "3/5",
+        "41": "5/5",
+        "42": "1/5",
+        "43": "10/5",
+        "44": "5/5",
+        "45": "4/5",
+        "46": "3/5",
+        "47": "3/5",
+        "48": "∅",
+        "49": "3/5",
+        "50": "3/5",
+        "51": "1/5",
+        "52": "∅",
+        "53": "3/5",
+        "54": "1/5",
+        "55": "3/5",
+        "56": "∅",
+        "57": "∅",
+        "58": "2/5",
+        "59": "1/5",
+        "60": "∅",
+        "61": "1/5",
+        "62": "∅",
+        "63": "3/5",
+        "64": "3/5",
+        "65": "3/5",
+        "66": "∅",
+        "67": "3/5",
+        "68": "5/5",
+        "69": "3/5",
+        "70": "3/5",
+        "71": "3/5",
+        "72": "1/5",
+        "73": "3/5",
+        "74": "5/5",
+        "75": "1/5",
+        "76": "3/5",
+        "77": "∅",
+        "78": "1/5",
+        "79": "4/5",
+        "80": "1/5",
+        "81": "1/5",
+        "82": "∅",
+        "83": "∅",
+        "84": "4/5",
+        "85": "∅",
+        "86": "3/5",
+        "87": "5/5",
+        "88": "3/5",
+        "89": "∅",
+        "90": "1/5",
+        "91": "5/5",
+        "92": "3/5",
+        "93": "∅",
+        "94": "10/5",
+        "95": "∅",
+        "96": "4/5",
+        "97": "3/5",
+        "98": "2/5",
+        "99": "3/5",
+        "100": "3/5",
+        "101": "∅"
+      },
+      "candies": [
+        1,
+        6,
+        3,
+        0,
+        0,
+        2,
+        12,
+        0,
+        2,
+        1,
+        2,
+        1
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": 28,
+        "Combat": 24,
+        "Dragon": 31,
+        "Eau": 24,
+        "Électrik": 32,
+        "Fée": 20,
+        "Feu": 34,
+        "Glace": 20,
+        "Insecte": 20,
+        "Normal": 22,
+        "Plante": 21,
+        "Poison": 31,
+        "Psy": 31,
+        "Roche": 21,
+        "Sol": 21,
+        "Spectre": 26,
+        "Ténèbres": 25,
+        "Vol": 25
+      }
+    },
+    {
+      "id": "J10",
+      "pseudo": "Motyolos",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "Partiel",
+          "Partiel",
+          "Disponible",
+          "Partiel",
+          "Partiel",
+          "Disponible",
+          "Disponible"
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "Dragon",
+          "Vol",
+          "Électrik",
+          "Spectre"
+        ],
+        "validation": "Validé"
+      },
+      "duos": {
+        "0": "1/5",
+        "1": "5/5",
+        "2": "4/5",
+        "3": "1/5",
+        "4": "3/5",
+        "5": "1/5",
+        "6": "2/5",
+        "7": "4/5",
+        "8": "5/5",
+        "9": "3/5",
+        "10": "2/5",
+        "11": "∅",
+        "12": "∅",
+        "13": "3/5",
+        "14": "5/5",
+        "15": "5/5",
+        "16": "10/5",
+        "17": "5/5",
+        "18": "5/5",
+        "19": "1/5",
+        "20": "3/5",
+        "21": "1/5",
+        "22": "10/5",
+        "23": "∅",
+        "24": "4/5",
+        "25": "3/5",
+        "26": "∅",
+        "27": "5/5",
+        "28": "1/5",
+        "29": "1/5",
+        "30": "3/5",
+        "31": "4/5",
+        "32": "5/5",
+        "33": "2/5",
+        "34": "5/5",
+        "35": "10/5",
+        "36": "4/5",
+        "37": "5/5",
+        "38": "5/5",
+        "39": "5/5",
+        "40": "∅",
+        "41": "1/5",
+        "42": "∅",
+        "43": "4/5",
+        "44": "10/5",
+        "45": "4/5",
+        "46": "3/5",
+        "47": "∅",
+        "48": "3/5",
+        "49": "5/5",
+        "50": "3/5",
+        "51": "∅",
+        "52": "1/5",
+        "53": "3/5",
+        "54": "1/5",
+        "55": "1/5",
+        "56": "3/5",
+        "57": "∅",
+        "58": "1/5",
+        "59": "10/5",
+        "60": "3/5",
+        "61": "∅",
+        "62": "∅",
+        "63": "1/5",
+        "64": "3/5",
+        "65": "5/5",
+        "66": "3/5",
+        "67": "4/5",
+        "68": "3/5",
+        "69": "3/5",
+        "70": "3/5",
+        "71": "3/5",
+        "72": "∅",
+        "73": "3/5",
+        "74": "5/5",
+        "75": "1/5",
+        "76": "3/5",
+        "77": "∅",
+        "78": "5/5",
+        "79": "4/5",
+        "80": "∅",
+        "81": "∅",
+        "82": "1/5",
+        "83": "∅",
+        "84": "5/5",
+        "85": "1/5",
+        "86": "5/5",
+        "87": "10/5",
+        "88": "5/5",
+        "89": "∅",
+        "90": "∅",
+        "91": "3/5",
+        "92": "5/5",
+        "93": "∅",
+        "94": "10/5",
+        "95": "∅",
+        "96": "5/5",
+        "97": "3/5",
+        "98": "∅",
+        "99": "3/5",
+        "100": "5/5",
+        "101": "3/5"
+      },
+      "candies": [
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        3,
+        1,
+        1,
+        0
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": 31,
+        "Combat": 31,
+        "Dragon": 40,
+        "Eau": 31,
+        "Électrik": 31,
+        "Fée": 31,
+        "Feu": 36,
+        "Glace": 29,
+        "Insecte": 31,
+        "Normal": 31,
+        "Plante": 32,
+        "Poison": 33,
+        "Psy": 31,
+        "Roche": 32,
+        "Sol": 21,
+        "Spectre": 33,
+        "Ténèbres": 32,
+        "Vol": 32
+      }
+    },
+    {
+      "id": "J11",
+      "pseudo": "Myzak",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "Insecte",
+          "Normal",
+          "Vol",
+          "Feu"
+        ],
+        "validation": "Validé"
+      },
+      "duos": {
+        "0": "∅",
+        "1": "1/5",
+        "2": "3/5",
+        "3": "2/5",
+        "4": "1/5",
+        "5": "3/5",
+        "6": "2/5",
+        "7": "1/5",
+        "8": "10/5",
+        "9": "1/5",
+        "10": "1/5",
+        "11": "3/5",
+        "12": "∅",
+        "13": "4/5",
+        "14": "5/5",
+        "15": "1/5",
+        "16": "∅",
+        "17": "1/5",
+        "18": "5/5",
+        "19": "1/5",
+        "20": "4/5",
+        "21": "∅",
+        "22": "∅",
+        "23": "1/5",
+        "24": "5/5",
+        "25": "1/5",
+        "26": "∅",
+        "27": "5/5",
+        "28": "∅",
+        "29": "∅",
+        "30": "∅",
+        "31": "1/5",
+        "32": "2/5",
+        "33": "4/5",
+        "34": "3/5",
+        "35": "10/5",
+        "36": "3/5",
+        "37": "5/5",
+        "38": "3/5",
+        "39": "3/5",
+        "40": "∅",
+        "41": "1/5",
+        "42": "∅",
+        "43": "3/5",
+        "44": "5/5",
+        "45": "5/5",
+        "46": "5/5",
+        "47": "∅",
+        "48": "∅",
+        "49": "5/5",
+        "50": "3/5",
+        "51": "10/5",
+        "52": "3/5",
+        "53": "3/5",
+        "54": "1/5",
+        "55": "3/5",
+        "56": "1/5",
+        "57": "∅",
+        "58": "3/5",
+        "59": "1/5",
+        "60": "∅",
+        "61": "1/5",
+        "62": "∅",
+        "63": "2/5",
+        "64": "3/5",
+        "65": "5/5",
+        "66": "∅",
+        "67": "5/5",
+        "68": "1/5",
+        "69": "4/5",
+        "70": "3/5",
+        "71": "1/5",
+        "72": "∅",
+        "73": "4/5",
+        "74": "5/5",
+        "75": "3/5",
+        "76": "∅",
+        "77": "∅",
+        "78": "5/5",
+        "79": "3/5",
+        "80": "∅",
+        "81": "1/5",
+        "82": "3/5",
+        "83": "∅",
+        "84": "3/5",
+        "85": "∅",
+        "86": "5/5",
+        "87": "4/5",
+        "88": "1/5",
+        "89": "∅",
+        "90": "∅",
+        "91": "5/5",
+        "92": "∅",
+        "93": "1/5",
+        "94": "1/5",
+        "95": "∅",
+        "96": "∅",
+        "97": "5/5",
+        "98": "∅",
+        "99": "∅",
+        "100": "5/5",
+        "101": "3/5"
+      },
+      "candies": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": true,
+          "Insecte": true,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": true
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": 31,
+        "Combat": 34,
+        "Dragon": 40,
+        "Eau": 31,
+        "Électrik": 40,
+        "Fée": 31,
+        "Feu": 39,
+        "Glace": 31,
+        "Insecte": 36,
+        "Normal": 37,
+        "Plante": 31,
+        "Poison": 40,
+        "Psy": 31,
+        "Roche": 31,
+        "Sol": 31,
+        "Spectre": 31,
+        "Ténèbres": 31,
+        "Vol": 40
+      }
+    },
+    {
+      "id": "J12",
+      "pseudo": "Rayzers",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "validation": "À compléter"
+      },
+      "duos": {
+        "0": "∅",
+        "1": "3/5",
+        "2": "3/5",
+        "3": "∅",
+        "4": "3/5",
+        "5": "1/5",
+        "6": "∅",
+        "7": "3/5",
+        "8": "6/5",
+        "9": "2/5",
+        "10": "1/5",
+        "11": "1/5",
+        "12": "∅",
+        "13": "3/5",
+        "14": "5/5",
+        "15": "1/5",
+        "16": "6/5",
+        "17": "5/5",
+        "18": "3/5",
+        "19": "2/5",
+        "20": "4/5",
+        "21": "∅",
+        "22": "10/5",
+        "23": "∅",
+        "24": "5/5",
+        "25": "2/5",
+        "26": "1/5",
+        "27": "5/5",
+        "28": "∅",
+        "29": "1/5",
+        "30": "2/5",
+        "31": "2/5",
+        "32": "1/5",
+        "33": "∅",
+        "34": "∅",
+        "35": "7/5",
+        "36": "∅",
+        "37": "5/5",
+        "38": "3/5",
+        "39": "3/5",
+        "40": "1/5",
+        "41": "1/5",
+        "42": "1/5",
+        "43": "∅",
+        "44": "10/5",
+        "45": "5/5",
+        "46": "5/5",
+        "47": "5/5",
+        "48": "1/5",
+        "49": "5/5",
+        "50": "5/5",
+        "51": "10/5",
+        "52": "1/5",
+        "53": "3/5",
+        "54": "1/5",
+        "55": "3/5",
+        "56": "∅",
+        "57": "1/5",
+        "58": "3/5",
+        "59": "3/5",
+        "60": "3/5",
+        "61": "1/5",
+        "62": "1/5",
+        "63": "∅",
+        "64": "3/5",
+        "65": "5/5",
+        "66": "∅",
+        "67": "1/5",
+        "68": "∅",
+        "69": "∅",
+        "70": "5/5",
+        "71": "3/5",
+        "72": "∅",
+        "73": "∅",
+        "74": "∅",
+        "75": "∅",
+        "76": "∅",
+        "77": "∅",
+        "78": "5/5",
+        "79": "4/5",
+        "80": "∅",
+        "81": "∅",
+        "82": "1/5",
+        "83": "∅",
+        "84": "5/5",
+        "85": "∅",
+        "86": "5/5",
+        "87": "2/5",
+        "88": "5/5",
+        "89": "∅",
+        "90": "∅",
+        "91": "5/5",
+        "92": "∅",
+        "93": "∅",
+        "94": "1/5",
+        "95": "∅",
+        "96": "3/5",
+        "97": "5/5",
+        "98": "∅",
+        "99": "3/5",
+        "100": "∅",
+        "101": "∅"
+      },
+      "candies": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": null,
+        "Combat": null,
+        "Dragon": null,
+        "Eau": null,
+        "Électrik": null,
+        "Fée": null,
+        "Feu": null,
+        "Glace": null,
+        "Insecte": null,
+        "Normal": null,
+        "Plante": null,
+        "Poison": null,
+        "Psy": null,
+        "Roche": null,
+        "Sol": null,
+        "Spectre": null,
+        "Ténèbres": null,
+        "Vol": null
+      }
+    },
+    {
+      "id": "J13",
+      "pseudo": "Shnn",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "validation": "À compléter"
+      },
+      "duos": {
+        "0": "3/5",
+        "1": "4/5",
+        "2": "3/5",
+        "3": "∅",
+        "4": "1/5",
+        "5": "∅",
+        "6": "3/5",
+        "7": "1/5",
+        "8": "1/5",
+        "9": "1/5",
+        "10": "1/5",
+        "11": "∅",
+        "12": "∅",
+        "13": "∅",
+        "14": "∅",
+        "15": "∅",
+        "16": "∅",
+        "17": "∅",
+        "18": "5/5",
+        "19": "∅",
+        "20": "1/5",
+        "21": "∅",
+        "22": "∅",
+        "23": "∅",
+        "24": "4/5",
+        "25": "4/5",
+        "26": "∅",
+        "27": "1/5",
+        "28": "∅",
+        "29": "1/5",
+        "30": "1/5",
+        "31": "∅",
+        "32": "3/5",
+        "33": "∅",
+        "34": "1/5",
+        "35": "6/5",
+        "36": "1/5",
+        "37": "3/5",
+        "38": "1/5",
+        "39": "∅",
+        "40": "∅",
+        "41": "∅",
+        "42": "∅",
+        "43": "∅",
+        "44": "1/5",
+        "45": "2/5",
+        "46": "1/5",
+        "47": "∅",
+        "48": "∅",
+        "49": "1/5",
+        "50": "1/5",
+        "51": "∅",
+        "52": "∅",
+        "53": "3/5",
+        "54": "∅",
+        "55": "1/5",
+        "56": "∅",
+        "57": "∅",
+        "58": "∅",
+        "59": "∅",
+        "60": "1/5",
+        "61": "∅",
+        "62": "∅",
+        "63": "3/5",
+        "64": "2/5",
+        "65": "1/5",
+        "66": "∅",
+        "67": "4/5",
+        "68": "5/5",
+        "69": "2/5",
+        "70": "5/5",
+        "71": "5/5",
+        "72": "5/5",
+        "73": "2/5",
+        "74": "5/5",
+        "75": "∅",
+        "76": "∅",
+        "77": "∅",
+        "78": "3/5",
+        "79": "1/5",
+        "80": "∅",
+        "81": "∅",
+        "82": "3/5",
+        "83": "10/5",
+        "84": "1/5",
+        "85": "∅",
+        "86": "1/5",
+        "87": "1/5",
+        "88": "1/5",
+        "89": "∅",
+        "90": "∅",
+        "91": "1/5",
+        "92": "1/5",
+        "93": "∅",
+        "94": "∅",
+        "95": "∅",
+        "96": "3/5",
+        "97": "∅",
+        "98": "∅",
+        "99": "∅",
+        "100": "1/5",
+        "101": "∅"
+      },
+      "candies": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": null,
+        "Combat": null,
+        "Dragon": null,
+        "Eau": null,
+        "Électrik": null,
+        "Fée": null,
+        "Feu": null,
+        "Glace": null,
+        "Insecte": null,
+        "Normal": null,
+        "Plante": null,
+        "Poison": null,
+        "Psy": null,
+        "Roche": null,
+        "Sol": null,
+        "Spectre": null,
+        "Ténèbres": null,
+        "Vol": null
+      }
+    },
+    {
+      "id": "J14",
+      "pseudo": "Skeud",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "Roche",
+          "Plante",
+          "",
+          ""
+        ],
+        "validation": "À compléter"
+      },
+      "duos": {
+        "0": "∅",
+        "1": "3/5",
+        "2": "∅",
+        "3": "∅",
+        "4": "1/5",
+        "5": "2/5",
+        "6": "3/5",
+        "7": "∅",
+        "8": "3/5",
+        "9": "∅",
+        "10": "1/5",
+        "11": "3/5",
+        "12": "∅",
+        "13": "1/5",
+        "14": "3/5",
+        "15": "∅",
+        "16": "∅",
+        "17": "3/5",
+        "18": "3/5",
+        "19": "2/5",
+        "20": "3/5",
+        "21": "∅",
+        "22": "3/5",
+        "23": "∅",
+        "24": "4/5",
+        "25": "1/5",
+        "26": "∅",
+        "27": "5/5",
+        "28": "∅",
+        "29": "3/5",
+        "30": "∅",
+        "31": "1/5",
+        "32": "1/5",
+        "33": "∅",
+        "34": "3/5",
+        "35": "5/5",
+        "36": "3/5",
+        "37": "5/5",
+        "38": "3/5",
+        "39": "1/5",
+        "40": "∅",
+        "41": "3/5",
+        "42": "∅",
+        "43": "10/5",
+        "44": "3/5",
+        "45": "4/5",
+        "46": "∅",
+        "47": "∅",
+        "48": "∅",
+        "49": "1/5",
+        "50": "2/5",
+        "51": "∅",
+        "52": "∅",
+        "53": "3/5",
+        "54": "∅",
+        "55": "1/5",
+        "56": "∅",
+        "57": "∅",
+        "58": "5/5",
+        "59": "∅",
+        "60": "3/5",
+        "61": "10/5",
+        "62": "∅",
+        "63": "3/5",
+        "64": "3/5",
+        "65": "3/5",
+        "66": "∅",
+        "67": "3/5",
+        "68": "∅",
+        "69": "3/5",
+        "70": "3/5",
+        "71": "3/5",
+        "72": "∅",
+        "73": "2/5",
+        "74": "3/5",
+        "75": "3/5",
+        "76": "5/5",
+        "77": "∅",
+        "78": "3/5",
+        "79": "∅",
+        "80": "∅",
+        "81": "∅",
+        "82": "1/5",
+        "83": "∅",
+        "84": "∅",
+        "85": "∅",
+        "86": "5/5",
+        "87": "10/5",
+        "88": "4/5",
+        "89": "∅",
+        "90": "∅",
+        "91": "4/5",
+        "92": "1/5",
+        "93": "∅",
+        "94": "∅",
+        "95": "∅",
+        "96": "1/5",
+        "97": "3/5",
+        "98": "∅",
+        "99": "∅",
+        "100": "1/5",
+        "101": "∅"
+      },
+      "candies": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": null,
+        "Combat": null,
+        "Dragon": null,
+        "Eau": null,
+        "Électrik": null,
+        "Fée": null,
+        "Feu": null,
+        "Glace": null,
+        "Insecte": null,
+        "Normal": null,
+        "Plante": null,
+        "Poison": null,
+        "Psy": null,
+        "Roche": null,
+        "Sol": null,
+        "Spectre": null,
+        "Ténèbres": null,
+        "Vol": null
+      }
+    },
+    {
+      "id": "J15",
+      "pseudo": "Stef Sirrah",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "Vol",
+          "Poison",
+          "Eau",
+          "Fée"
+        ],
+        "validation": "Validé"
+      },
+      "duos": {
+        "0": "∅",
+        "1": "4/5",
+        "2": "3/5",
+        "3": "∅",
+        "4": "3/5",
+        "5": "∅",
+        "6": "10/5",
+        "7": "∅",
+        "8": "5/5",
+        "9": "3/5",
+        "10": "1/5",
+        "11": "∅",
+        "12": "∅",
+        "13": "∅",
+        "14": "1/5",
+        "15": "1/5",
+        "16": "3/5",
+        "17": "1/5",
+        "18": "3/5",
+        "19": "1/5",
+        "20": "3/5",
+        "21": "∅",
+        "22": "4/5",
+        "23": "2/5",
+        "24": "4/5",
+        "25": "2/5",
+        "26": "∅",
+        "27": "4/5",
+        "28": "1/5",
+        "29": "∅",
+        "30": "1/5",
+        "31": "2/5",
+        "32": "5/5",
+        "33": "1/5",
+        "34": "5/5",
+        "35": "7/5",
+        "36": "∅",
+        "37": "4/5",
+        "38": "4/5",
+        "39": "3/5",
+        "40": "1/5",
+        "41": "1/5",
+        "42": "∅",
+        "43": "∅",
+        "44": "4/5",
+        "45": "4/5",
+        "46": "2/5",
+        "47": "∅",
+        "48": "1/5",
+        "49": "4/5",
+        "50": "1/5",
+        "51": "∅",
+        "52": "∅",
+        "53": "1/5",
+        "54": "∅",
+        "55": "1/5",
+        "56": "∅",
+        "57": "1/5",
+        "58": "∅",
+        "59": "4/5",
+        "60": "1/5",
+        "61": "1/5",
+        "62": "1/5",
+        "63": "10/5",
+        "64": "3/5",
+        "65": "3/5",
+        "66": "∅",
+        "67": "3/5",
+        "68": "2/5",
+        "69": "5/5",
+        "70": "4/5",
+        "71": "∅",
+        "72": "∅",
+        "73": "3/5",
+        "74": "5/5",
+        "75": "1/5",
+        "76": "∅",
+        "77": "∅",
+        "78": "5/5",
+        "79": "1/5",
+        "80": "∅",
+        "81": "3/5",
+        "82": "∅",
+        "83": "∅",
+        "84": "5/5",
+        "85": "∅",
+        "86": "3/5",
+        "87": "2/5",
+        "88": "1/5",
+        "89": "∅",
+        "90": "1/5",
+        "91": "5/5",
+        "92": "5/5",
+        "93": "∅",
+        "94": "∅",
+        "95": "∅",
+        "96": "3/5",
+        "97": "4/5",
+        "98": "1/5",
+        "99": "5/5",
+        "100": "4/5",
+        "101": "1/5"
+      },
+      "candies": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        6,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": null,
+        "Combat": null,
+        "Dragon": null,
+        "Eau": null,
+        "Électrik": null,
+        "Fée": null,
+        "Feu": null,
+        "Glace": null,
+        "Insecte": null,
+        "Normal": null,
+        "Plante": null,
+        "Poison": null,
+        "Psy": null,
+        "Roche": null,
+        "Sol": null,
+        "Spectre": null,
+        "Ténèbres": null,
+        "Vol": null
+      }
+    },
+    {
+      "id": "J16",
+      "pseudo": "Straizo",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "Ténèbres",
+          "Combat",
+          "Roche",
+          "Vol"
+        ],
+        "validation": "Validé"
+      },
+      "duos": {
+        "0": "3/5",
+        "1": "5/5",
+        "2": "5/5",
+        "3": "∅",
+        "4": "4/5",
+        "5": "4/5",
+        "6": "5/5",
+        "7": "5/5",
+        "8": "10/5",
+        "9": "5/5",
+        "10": "5/5",
+        "11": "10/5",
+        "12": "10/5",
+        "13": "4/5",
+        "14": "5/5",
+        "15": "5/5",
+        "16": "5/5",
+        "17": "5/5",
+        "18": "4/5",
+        "19": "2/5",
+        "20": "5/5",
+        "21": "∅",
+        "22": "10/5",
+        "23": "4/5",
+        "24": "5/5",
+        "25": "4/5",
+        "26": "3/5",
+        "27": "5/5",
+        "28": "4/5",
+        "29": "1/5",
+        "30": "5/5",
+        "31": "4/5",
+        "32": "10/5",
+        "33": "3/5",
+        "34": "5/5",
+        "35": "10/5",
+        "36": "5/5",
+        "37": "5/5",
+        "38": "1/5",
+        "39": "5/5",
+        "40": "5/5",
+        "41": "5/5",
+        "42": "4/5",
+        "43": "1/5",
+        "44": "10/5",
+        "45": "5/5",
+        "46": "5/5",
+        "47": "1/5",
+        "48": "10/5",
+        "49": "5/5",
+        "50": "5/5",
+        "51": "1/5",
+        "52": "4/5",
+        "53": "5/5",
+        "54": "3/5",
+        "55": "5/5",
+        "56": "3/5",
+        "57": "1/5",
+        "58": "5/5",
+        "59": "2/5",
+        "60": "5/5",
+        "61": "10/5",
+        "62": "3/5",
+        "63": "5/5",
+        "64": "5/5",
+        "65": "5/5",
+        "66": "2/5",
+        "67": "5/5",
+        "68": "10/5",
+        "69": "5/5",
+        "70": "5/5",
+        "71": "5/5",
+        "72": "4/5",
+        "73": "10/5",
+        "74": "5/5",
+        "75": "10/5",
+        "76": "5/5",
+        "77": "5/5",
+        "78": "5/5",
+        "79": "5/5",
+        "80": "4/5",
+        "81": "3/5",
+        "82": "4/5",
+        "83": "∅",
+        "84": "5/5",
+        "85": "1/5",
+        "86": "5/5",
+        "87": "1/5",
+        "88": "5/5",
+        "89": "2/5",
+        "90": "4/5",
+        "91": "5/5",
+        "92": "5/5",
+        "93": "5/5",
+        "94": "10/5",
+        "95": "3/5",
+        "96": "5/5",
+        "97": "5/5",
+        "98": "3/5",
+        "99": "5/5",
+        "100": "5/5",
+        "101": "4/5"
+      },
+      "candies": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": null,
+        "Combat": null,
+        "Dragon": null,
+        "Eau": null,
+        "Électrik": null,
+        "Fée": null,
+        "Feu": null,
+        "Glace": null,
+        "Insecte": null,
+        "Normal": null,
+        "Plante": null,
+        "Poison": null,
+        "Psy": null,
+        "Roche": null,
+        "Sol": null,
+        "Spectre": null,
+        "Ténèbres": null,
+        "Vol": null
+      }
+    },
+    {
+      "id": "J17",
+      "pseudo": "Sukamae",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:19:57"
+      },
+      "availability": {
+        "days": [
+          "Disponible",
+          "Disponible",
+          "Indisponible",
+          "Partiel",
+          "Disponible",
+          "Disponible",
+          "Disponible"
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "Ténèbres",
+          "Spectre",
+          "Poison",
+          "Eau"
+        ],
+        "validation": "Validé"
+      },
+      "duos": {
+        "0": "∅",
+        "1": "4/5",
+        "2": "3/5",
+        "3": "∅",
+        "4": "1/5",
+        "5": "3/5",
+        "6": "4/5",
+        "7": "∅",
+        "8": "3/5",
+        "9": "1/5",
+        "10": "1/5",
+        "11": "∅",
+        "12": "1/5",
+        "13": "∅",
+        "14": "1/5",
+        "15": "2/5",
+        "16": "3/5",
+        "17": "3/5",
+        "18": "1/5",
+        "19": "1/5",
+        "20": "4/5",
+        "21": "∅",
+        "22": "9/5",
+        "23": "2/5",
+        "24": "4/5",
+        "25": "3/5",
+        "26": "∅",
+        "27": "3/5",
+        "28": "1/5",
+        "29": "∅",
+        "30": "3/5",
+        "31": "2/5",
+        "32": "10/5",
+        "33": "1/5",
+        "34": "3/5",
+        "35": "4/5",
+        "36": "1/5",
+        "37": "5/5",
+        "38": "4/5",
+        "39": "∅",
+        "40": "2/5",
+        "41": "1/5",
+        "42": "3/5",
+        "43": "∅",
+        "44": "10/5",
+        "45": "4/5",
+        "46": "1/5",
+        "47": "∅",
+        "48": "1/5",
+        "49": "3/5",
+        "50": "3/5",
+        "51": "1/5",
+        "52": "∅",
+        "53": "5/5",
+        "54": "3/5",
+        "55": "1/5",
+        "56": "∅",
+        "57": "1/5",
+        "58": "1/5",
+        "59": "10/5",
+        "60": "1/5",
+        "61": "∅",
+        "62": "1/5",
+        "63": "2/5",
+        "64": "∅",
+        "65": "3/5",
+        "66": "5/5",
+        "67": "5/5",
+        "68": "1/5",
+        "69": "2/5",
+        "70": "3/5",
+        "71": "3/5",
+        "72": "1/5",
+        "73": "10/5",
+        "74": "5/5",
+        "75": "3/5",
+        "76": "∅",
+        "77": "∅",
+        "78": "∅",
+        "79": "4/5",
+        "80": "∅",
+        "81": "1/5",
+        "82": "1/5",
+        "83": "2/5",
+        "84": "1/5",
+        "85": "2/5",
+        "86": "4/5",
+        "87": "10/5",
+        "88": "5/5",
+        "89": "1/5",
+        "90": "∅",
+        "91": "5/5",
+        "92": "5/5",
+        "93": "2/5",
+        "94": "10/5",
+        "95": "∅",
+        "96": "3/5",
+        "97": "∅",
+        "98": "∅",
+        "99": "4/5",
+        "100": "1/5",
+        "101": "1/5"
+      },
+      "candies": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": true,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": true,
+          "Ténèbres": true,
+          "Vol": false
+        },
+        "completed": true,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": 31,
+        "Combat": 29,
+        "Dragon": 26,
+        "Eau": 28,
+        "Électrik": 31,
+        "Fée": 26,
+        "Feu": 31,
+        "Glace": 23,
+        "Insecte": 20,
+        "Normal": 31,
+        "Plante": 24,
+        "Poison": 31,
+        "Psy": 31,
+        "Roche": 29,
+        "Sol": 21,
+        "Spectre": 31,
+        "Ténèbres": 31,
+        "Vol": 28
+      }
+    },
+    {
+      "id": "J18",
+      "pseudo": "Ennvatil",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "Électrik",
+          "Roche",
+          "Vol",
+          "Spectre"
+        ],
+        "validation": "Validé"
+      },
+      "duos": {
+        "0": "3/5",
+        "1": "4/5",
+        "2": "4/5",
+        "3": "2/5",
+        "4": "4/5",
+        "5": "∅",
+        "6": "7/5",
+        "7": "3/5",
+        "8": "10/5",
+        "9": "3/5",
+        "10": "3/5",
+        "11": "∅",
+        "12": "∅",
+        "13": "5/5",
+        "14": "5/5",
+        "15": "1/5",
+        "16": "3/5",
+        "17": "3/5",
+        "18": "5/5",
+        "19": "3/5",
+        "20": "4/5",
+        "21": "5/5",
+        "22": "∅",
+        "23": "1/5",
+        "24": "5/5",
+        "25": "2/5",
+        "26": "1/5",
+        "27": "5/5",
+        "28": "3/5",
+        "29": "3/5",
+        "30": "4/5",
+        "31": "1/5",
+        "32": "10/5",
+        "33": "∅",
+        "34": "5/5",
+        "35": "10/5",
+        "36": "3/5",
+        "37": "5/5",
+        "38": "3/5",
+        "39": "5/5",
+        "40": "∅",
+        "41": "3/5",
+        "42": "∅",
+        "43": "4/5",
+        "44": "3/5",
+        "45": "4/5",
+        "46": "5/5",
+        "47": "∅",
+        "48": "3/5",
+        "49": "5/5",
+        "50": "10/5",
+        "51": "∅",
+        "52": "∅",
+        "53": "3/5",
+        "54": "2/5",
+        "55": "2/5",
+        "56": "∅",
+        "57": "3/5",
+        "58": "1/5",
+        "59": "4/5",
+        "60": "1/5",
+        "61": "∅",
+        "62": "∅",
+        "63": "4/5",
+        "64": "3/5",
+        "65": "3/5",
+        "66": "∅",
+        "67": "1/5",
+        "68": "4/5",
+        "69": "4/5",
+        "70": "3/5",
+        "71": "3/5",
+        "72": "1/5",
+        "73": "4/5",
+        "74": "5/5",
+        "75": "10/5",
+        "76": "5/5",
+        "77": "∅",
+        "78": "5/5",
+        "79": "4/5",
+        "80": "1/5",
+        "81": "∅",
+        "82": "∅",
+        "83": "∅",
+        "84": "3/5",
+        "85": "1/5",
+        "86": "5/5",
+        "87": "5/5",
+        "88": "5/5",
+        "89": "1/5",
+        "90": "∅",
+        "91": "3/5",
+        "92": "5/5",
+        "93": "1/5",
+        "94": "1/5",
+        "95": "1/5",
+        "96": "3/5",
+        "97": "5/5",
+        "98": "∅",
+        "99": "5/5",
+        "100": "1/5",
+        "101": "1/5"
+      },
+      "candies": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": null,
+        "Combat": null,
+        "Dragon": null,
+        "Eau": null,
+        "Électrik": null,
+        "Fée": null,
+        "Feu": null,
+        "Glace": null,
+        "Insecte": null,
+        "Normal": null,
+        "Plante": null,
+        "Poison": null,
+        "Psy": null,
+        "Roche": null,
+        "Sol": null,
+        "Spectre": null,
+        "Ténèbres": null,
+        "Vol": null
+      }
+    },
+    {
+      "id": "J19",
+      "pseudo": "Whystorm",
+      "tickets": {
+        "remaining": 12,
+        "lastUpdated": "10/12/2026 10:14:27"
+      },
+      "availability": {
+        "days": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "validation": "À compléter"
+      },
+      "duos": {
+        "0": "∅",
+        "1": "3/5",
+        "2": "3/5",
+        "3": "1/5",
+        "4": "3/5",
+        "5": "∅",
+        "6": "10/5",
+        "7": "∅",
+        "8": "3/5",
+        "9": "∅",
+        "10": "3/5",
+        "11": "∅",
+        "12": "∅",
+        "13": "3/5",
+        "14": "3/5",
+        "15": "3/5",
+        "16": "3/5",
+        "17": "3/5",
+        "18": "3/5",
+        "19": "3/5",
+        "20": "3/5",
+        "21": "∅",
+        "22": "3/5",
+        "23": "1/5",
+        "24": "4/5",
+        "25": "3/5",
+        "26": "∅",
+        "27": "5/5",
+        "28": "3/5",
+        "29": "∅",
+        "30": "3/5",
+        "31": "3/5",
+        "32": "3/5",
+        "33": "3/5",
+        "34": "3/5",
+        "35": "7/5",
+        "36": "1/5",
+        "37": "4/5",
+        "38": "3/5",
+        "39": "3/5",
+        "40": "1/5",
+        "41": "3/5",
+        "42": "∅",
+        "43": "∅",
+        "44": "3/5",
+        "45": "4/5",
+        "46": "3/5",
+        "47": "3/5",
+        "48": "∅",
+        "49": "3/5",
+        "50": "3/5",
+        "51": "∅",
+        "52": "∅",
+        "53": "3/5",
+        "54": "∅",
+        "55": "∅",
+        "56": "∅",
+        "57": "1/5",
+        "58": "3/5",
+        "59": "3/5",
+        "60": "3/5",
+        "61": "∅",
+        "62": "∅",
+        "63": "5/5",
+        "64": "3/5",
+        "65": "∅",
+        "66": "3/5",
+        "67": "∅",
+        "68": "1/5",
+        "69": "5/5",
+        "70": "3/5",
+        "71": "3/5",
+        "72": "4/5",
+        "73": "3/5",
+        "74": "5/5",
+        "75": "3/5",
+        "76": "∅",
+        "77": "∅",
+        "78": "3/5",
+        "79": "3/5",
+        "80": "∅",
+        "81": "3/5",
+        "82": "2/5",
+        "83": "∅",
+        "84": "1/5",
+        "85": "∅",
+        "86": "4/5",
+        "87": "3/5",
+        "88": "3/5",
+        "89": "∅",
+        "90": "∅",
+        "91": "4/5",
+        "92": "3/5",
+        "93": "2/5",
+        "94": "1/5",
+        "95": "∅",
+        "96": "3/5",
+        "97": "3/5",
+        "98": "∅",
+        "99": "3/5",
+        "100": "3/5",
+        "101": "∅"
+      },
+      "candies": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": null,
+        "Combat": null,
+        "Dragon": null,
+        "Eau": null,
+        "Électrik": null,
+        "Fée": null,
+        "Feu": null,
+        "Glace": null,
+        "Insecte": null,
+        "Normal": null,
+        "Plante": null,
+        "Poison": null,
+        "Psy": null,
+        "Roche": null,
+        "Sol": null,
+        "Spectre": null,
+        "Ténèbres": null,
+        "Vol": null
+      }
+    },
+    {
+      "id": "J20",
+      "pseudo": "?",
+      "tickets": {
+        "remaining": null,
+        "lastUpdated": ""
+      },
+      "availability": {
+        "days": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "notes": ""
+      },
+      "specializations": {
+        "types": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "validation": "À compléter"
+      },
+      "duos": {},
+      "candies": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "talents": {
+        "types": {
+          "Acier": false,
+          "Combat": false,
+          "Dragon": false,
+          "Eau": false,
+          "Électrik": false,
+          "Fée": false,
+          "Feu": false,
+          "Glace": false,
+          "Insecte": false,
+          "Normal": false,
+          "Plante": false,
+          "Poison": false,
+          "Psy": false,
+          "Roche": false,
+          "Sol": false,
+          "Spectre": false,
+          "Ténèbres": false,
+          "Vol": false
+        },
+        "completed": false,
+        "notes": ""
+      },
+      "towers": {
+        "Acier": null,
+        "Combat": null,
+        "Dragon": null,
+        "Eau": null,
+        "Électrik": null,
+        "Fée": null,
+        "Feu": null,
+        "Glace": null,
+        "Insecte": null,
+        "Normal": null,
+        "Plante": null,
+        "Poison": null,
+        "Psy": null,
+        "Roche": null,
+        "Sol": null,
+        "Spectre": null,
+        "Ténèbres": null,
+        "Vol": null
+      }
+    }
+  ],
+  "assignments": {
+    "Acier": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    },
+    "Combat": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    },
+    "Dragon": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    },
+    "Eau": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    },
+    "Électrik": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    },
+    "Fée": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    },
+    "Feu": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    },
+    "Glace": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    },
+    "Insecte": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    },
+    "Normal": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    },
+    "Plante": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    },
+    "Poison": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    },
+    "Psy": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    },
+    "Roche": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    },
+    "Sol": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    },
+    "Spectre": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    },
+    "Ténèbres": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    },
+    "Vol": {
+      "support": "",
+      "attacker1": "",
+      "attacker2": ""
+    }
+  },
+  "strategies": [
+    {
+      "id": "acier-physique",
+      "type": "Acier",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "acier-sp-cial",
+      "type": "Acier",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "acier-statut",
+      "type": "Acier",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "combat-physique",
+      "type": "Combat",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "combat-sp-cial",
+      "type": "Combat",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "combat-statut",
+      "type": "Combat",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "dragon-physique",
+      "type": "Dragon",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": "Dawn & Palkia",
+          "img": "https://pomasters.github.io/SyncPairsTracker/icons/Dawn_0484_5.png"
+        },
+        {
+          "text": "Anniversary 2025 Red & Charizard",
+          "img": "https://pomasters.github.io/SyncPairsTracker/icons/Red_0006_2_EX.png"
+        },
+        {
+          "text": "Lucas & Dialga",
+          "img": "https://pomasters.github.io/SyncPairsTracker/icons/Lucas_0483_2_5.png"
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "dragon-sp-cial",
+      "type": "Dragon",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": "Dawn & Palkia",
+          "img": "https://pomasters.github.io/SyncPairsTracker/icons/Dawn_0484_5.png"
+        },
+        {
+          "text": "Drayton & Archaludon",
+          "img": "https://pomasters.github.io/SyncPairsTracker/icons/Drayton_1018_5.png"
+        },
+        {
+          "text": "Lucas & Dialga",
+          "img": "https://pomasters.github.io/SyncPairsTracker/icons/Lucas_0483_2_5.png"
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "dragon-statut",
+      "type": "Dragon",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": "Dawn & Palkia",
+          "img": "https://pomasters.github.io/SyncPairsTracker/icons/Dawn_0484_5.png"
+        },
+        {
+          "text": "Drayton & Archaludon",
+          "img": "https://pomasters.github.io/SyncPairsTracker/icons/Drayton_1018_5.png"
+        },
+        {
+          "text": "Lucas & Dialga",
+          "img": "https://pomasters.github.io/SyncPairsTracker/icons/Lucas_0483_2_5.png"
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "eau-physique",
+      "type": "Eau",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "eau-sp-cial",
+      "type": "Eau",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "eau-statut",
+      "type": "Eau",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "-lectrik-physique",
+      "type": "Électrik",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "-lectrik-sp-cial",
+      "type": "Électrik",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "-lectrik-statut",
+      "type": "Électrik",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "f-e-physique",
+      "type": "Fée",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "f-e-sp-cial",
+      "type": "Fée",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "f-e-statut",
+      "type": "Fée",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "feu-physique",
+      "type": "Feu",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "feu-sp-cial",
+      "type": "Feu",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "feu-statut",
+      "type": "Feu",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "glace-physique",
+      "type": "Glace",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "glace-sp-cial",
+      "type": "Glace",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "glace-statut",
+      "type": "Glace",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "insecte-physique",
+      "type": "Insecte",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "insecte-sp-cial",
+      "type": "Insecte",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "insecte-statut",
+      "type": "Insecte",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "normal-physique",
+      "type": "Normal",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "normal-sp-cial",
+      "type": "Normal",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "normal-statut",
+      "type": "Normal",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "plante-physique",
+      "type": "Plante",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "plante-sp-cial",
+      "type": "Plante",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "plante-statut",
+      "type": "Plante",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "poison-physique",
+      "type": "Poison",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "poison-sp-cial",
+      "type": "Poison",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "poison-statut",
+      "type": "Poison",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "psy-physique",
+      "type": "Psy",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "psy-sp-cial",
+      "type": "Psy",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "psy-statut",
+      "type": "Psy",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "roche-physique",
+      "type": "Roche",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "roche-sp-cial",
+      "type": "Roche",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "roche-statut",
+      "type": "Roche",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "sol-physique",
+      "type": "Sol",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": "Lucas & Dialga",
+          "img": "https://pomasters.github.io/SyncPairsTracker/icons/Lucas_0483_2_EX.png"
+        },
+        {
+          "text": "Sabi & Rhyperior",
+          "img": "https://pomasters.github.io/SyncPairsTracker/icons/Sabi_0464_EX.png"
+        },
+        {
+          "text": "Rika & Clodsire",
+          "img": "https://pomasters.github.io/SyncPairsTracker/icons/Rika_0984_EX.png"
+        }
+      ],
+      "grids": [
+        {
+          "text": "",
+          "img": "grids/grid-1.png"
+        },
+        {
+          "text": "",
+          "img": "grids/grid-2.png"
+        },
+        {
+          "text": "",
+          "img": "grids/grid-3.png"
+        }
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=mmPc8sqyrDc",
+      "videoLabel": "第4回ジムバトル　地面　EXラウンド10 応援あり3枚",
+      "validated": true,
+      "instructions": ""
+    },
+    {
+      "id": "sol-sp-cial",
+      "type": "Sol",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "sol-statut",
+      "type": "Sol",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "spectre-physique",
+      "type": "Spectre",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "spectre-sp-cial",
+      "type": "Spectre",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "spectre-statut",
+      "type": "Spectre",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "t-n-bres-physique",
+      "type": "Ténèbres",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "t-n-bres-sp-cial",
+      "type": "Ténèbres",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "t-n-bres-statut",
+      "type": "Ténèbres",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "vol-physique",
+      "type": "Vol",
+      "restriction": "Physique",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "vol-sp-cial",
+      "type": "Vol",
+      "restriction": "Spécial",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    },
+    {
+      "id": "vol-statut",
+      "type": "Vol",
+      "restriction": "Statut",
+      "duos": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "grids": [
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        },
+        {
+          "text": ""
+        }
+      ],
+      "videoUrl": "",
+      "videoLabel": "",
+      "validated": false,
+      "instructions": ""
+    }
+  ],
+  "mercato": {
+    "candidates": [],
+    "needs": [
+      {
+        "label": "Plante",
+        "description": "Priorité de recrutement : couverture 52,1 % et investissement moyen 2,44/5 au dernier relevé."
+      },
+      {
+        "label": "Glace",
+        "description": "Priorité stratégique : rechercher des candidats disposant notamment de Fouinard et Baojian."
+      },
+      {
+        "label": "Eiyuun",
+        "description": "Arrêt du jeu envisagé ; départ non confirmé."
+      },
+      {
+        "label": "Place vacante",
+        "description": "Départ confirmé le 11/12/2026 ; poste à pourvoir."
+      },
+      {
+        "label": "Critères de sélection",
+        "description": "Implication et communication d’abord, puis disponibilité, expérience et qualité de box."
+      }
+    ],
+    "departureImpact": {
+      "title": "Mello | Départ confirmé le 11/12/2026",
+      "rows": [
+        {
+          "type": "Acier",
+          "lost3_5": 2,
+          "lost4_5": 1,
+          "lost5_5": 0,
+          "lost6_5_plus": 0,
+          "totalLost": 3,
+          "shareLost": "5.1%"
+        },
+        {
+          "type": "Combat",
+          "lost3_5": 1,
+          "lost4_5": 1,
+          "lost5_5": 0,
+          "lost6_5_plus": 0,
+          "totalLost": 2,
+          "shareLost": "3.6%"
+        },
+        {
+          "type": "Dragon",
+          "lost3_5": 2,
+          "lost4_5": 0,
+          "lost5_5": 0,
+          "lost6_5_plus": 0,
+          "totalLost": 2,
+          "shareLost": "3.1%"
+        },
+        {
+          "type": "Eau",
+          "lost3_5": 1,
+          "lost4_5": 0,
+          "lost5_5": 0,
+          "lost6_5_plus": 1,
+          "totalLost": 2,
+          "shareLost": "4.2%"
+        },
+        {
+          "type": "Électrik",
+          "lost3_5": 2,
+          "lost4_5": 1,
+          "lost5_5": 1,
+          "lost6_5_plus": 0,
+          "totalLost": 4,
+          "shareLost": "6.5%"
+        },
+        {
+          "type": "Fée",
+          "lost3_5": 1,
+          "lost4_5": 0,
+          "lost5_5": 0,
+          "lost6_5_plus": 0,
+          "totalLost": 1,
+          "shareLost": "2.2%"
+        },
+        {
+          "type": "Feu",
+          "lost3_5": 3,
+          "lost4_5": 2,
+          "lost5_5": 0,
+          "lost6_5_plus": 0,
+          "totalLost": 5,
+          "shareLost": "5.2%"
+        },
+        {
+          "type": "Glace",
+          "lost3_5": 1,
+          "lost4_5": 2,
+          "lost5_5": 0,
+          "lost6_5_plus": 0,
+          "totalLost": 3,
+          "shareLost": "5.6%"
+        },
+        {
+          "type": "Insecte",
+          "lost3_5": 1,
+          "lost4_5": 0,
+          "lost5_5": 0,
+          "lost6_5_plus": 0,
+          "totalLost": 1,
+          "shareLost": "3.2%"
+        },
+        {
+          "type": "Normal",
+          "lost3_5": 1,
+          "lost4_5": 0,
+          "lost5_5": 0,
+          "lost6_5_plus": 0,
+          "totalLost": 1,
+          "shareLost": "4.2%"
+        },
+        {
+          "type": "Plante",
+          "lost3_5": 2,
+          "lost4_5": 0,
+          "lost5_5": 0,
+          "lost6_5_plus": 0,
+          "totalLost": 2,
+          "shareLost": "6.5%"
+        },
+        {
+          "type": "Poison",
+          "lost3_5": 3,
+          "lost4_5": 0,
+          "lost5_5": 0,
+          "lost6_5_plus": 0,
+          "totalLost": 3,
+          "shareLost": "4.8%"
+        },
+        {
+          "type": "Psy",
+          "lost3_5": 3,
+          "lost4_5": 0,
+          "lost5_5": 0,
+          "lost6_5_plus": 0,
+          "totalLost": 3,
+          "shareLost": "5.4%"
+        },
+        {
+          "type": "Roche",
+          "lost3_5": 1,
+          "lost4_5": 0,
+          "lost5_5": 0,
+          "lost6_5_plus": 0,
+          "totalLost": 1,
+          "shareLost": "2.1%"
+        },
+        {
+          "type": "Sol",
+          "lost3_5": 0,
+          "lost4_5": 2,
+          "lost5_5": 1,
+          "lost6_5_plus": 0,
+          "totalLost": 3,
+          "shareLost": "6.4%"
+        },
+        {
+          "type": "Spectre",
+          "lost3_5": 2,
+          "lost4_5": 1,
+          "lost5_5": 0,
+          "lost6_5_plus": 0,
+          "totalLost": 3,
+          "shareLost": "5.3%"
+        },
+        {
+          "type": "Ténèbres",
+          "lost3_5": 3,
+          "lost4_5": 0,
+          "lost5_5": 0,
+          "lost6_5_plus": 0,
+          "totalLost": 3,
+          "shareLost": "5.6%"
+        },
+        {
+          "type": "Vol",
+          "lost3_5": 1,
+          "lost4_5": 0,
+          "lost5_5": 0,
+          "lost6_5_plus": 0,
+          "totalLost": 1,
+          "shareLost": "2.4%"
+        }
+      ],
+      "notes": [
+        "Types les plus touchés : En volume : Feu (5), Électrik (4). En proportion : Électrik et Plante (6,5 %), Sol (6,4 %).",
+        "Lecture : Niveaux exacts, sans double comptage. Le seul 6/5+ perdu est un duo Eau à 10/5. Part perdue = pertes 3/5+ / stock 3/5+ avant le départ (historique du document)."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "id": "res-1",
+      "category": "Ressource interne",
+      "name": "DuoDex - FC Gueux (créé par Abdou)",
+      "label": "Ouvrir le DuoDex",
+      "url": "https://docs.google.com/spreadsheets/d/12l3P1UfMR9eUYxLKR7kKbQ5B3hyRg8Ttyf2ToqndnUM/edit?gid=1945730866#gid=1945730866",
+      "description": "Notre base de référence collective pour les duos, les box et leurs doublons, classés par type. Crédit : Abdou.",
+      "language": "FR"
+    },
+    {
+      "id": "res-2",
+      "category": "Arène",
+      "name": "Brybry : GvG Data",
+      "label": "Ouvrir le site",
+      "url": "https://pokemon.brybry.ch/masters/gvg-data.html",
+      "description": "Ressource prioritaire pour les données des combats d’arène.",
+      "language": "FR"
+    },
+    {
+      "id": "res-3",
+      "category": "Vidéos",
+      "name": "Geeki",
+      "label": "Ouvrir la chaîne",
+      "url": "https://www.youtube.com/@Geeki_Masters",
+      "description": "Le goat",
+      "language": "FR"
+    },
+    {
+      "id": "res-4",
+      "category": "Arène",
+      "name": "Pokébip : stratégies avancées",
+      "label": "Ouvrir le site",
+      "url": "https://www.pokebip.com/page/gazette/edition-septembre-octobre-2026/masters-arene-v2",
+      "description": "Conseils de coordination, analyse des combats et ressources pour préparer les cycles.",
+      "language": "FR"
+    },
+    {
+      "id": "res-5",
+      "category": "Arène",
+      "name": "Pokébip : guide des combats d’arène",
+      "label": "Ouvrir le site",
+      "url": "https://www.pokebip.com/page/gazette/edition-mars-avril-2026/masters-arene",
+      "description": "Présentation du mode ; guide historique, à confronter aux règles actuelles.",
+      "language": "FR"
+    },
+    {
+      "id": "res-6",
+      "category": "Calcul & plateaux",
+      "name": "PoMaTools",
+      "label": "Ouvrir le site",
+      "url": "https://pomatools.github.io/",
+      "description": "Plateaux Duo-Gemme, simulation de dégâts et préparation des duos.",
+      "language": "Multilingue"
+    },
+    {
+      "id": "res-7",
+      "category": "Calcul & plateaux",
+      "name": "Pokemas Lab : calculateur",
+      "label": "Ouvrir le site",
+      "url": "https://scipocketex.com/en/damage-calculator.html",
+      "description": "Comparer les dégâts d'une capacité et tester les paramètres de combat.",
+      "language": "EN"
+    },
+    {
+      "id": "res-8",
+      "category": "Duos & collection",
+      "name": "PoMaTools communautaires : Sync Pairs Tracker",
+      "label": "Ouvrir le site",
+      "url": "https://pomasters.github.io/SyncPairsTracker/",
+      "description": "Suivi de collection et recherche de duos par critères.",
+      "language": "EN"
+    },
+    {
+      "id": "res-9",
+      "category": "Duos & collection",
+      "name": "Sync Pairs Tracker : icônes",
+      "label": "Ouvrir le site",
+      "url": "https://pomasters.github.io/SyncPairsTracker/icons/",
+      "description": "Bibliothèque d’icônes des duos, utile pour illustrer les setups et les tableaux.",
+      "language": "EN"
+    },
+    {
+      "id": "res-10",
+      "category": "Duos & collection",
+      "name": "Pokékalos : liste des duos",
+      "label": "Ouvrir le site",
+      "url": "https://www.pokekalos.fr/jeux/mobile/pokemonmasters/duos/index.html",
+      "description": "Répertoire francophone des duos de Pokémon Masters EX.",
+      "language": "FR"
+    },
+    {
+      "id": "res-11",
+      "category": "Duos & collection",
+      "name": "Serebii : liste des duos",
+      "label": "Ouvrir le site",
+      "url": "https://www.serebii.net/pokemonmasters/trainers.shtml",
+      "description": "Fiches des duos, rôles, statistiques et capacités.",
+      "language": "EN"
+    },
+    {
+      "id": "res-12",
+      "category": "Talents",
+      "name": "Pokébip : talents surprise",
+      "label": "Ouvrir le site",
+      "url": "https://www.pokebip.com/page/jeux-video/pokemon-masters/talents-surprise",
+      "description": "Référence francophone pour choisir les talents surprise.",
+      "language": "FR"
+    },
+    {
+      "id": "res-13",
+      "category": "Actualités",
+      "name": "Site officiel Pokémon Masters EX",
+      "label": "Ouvrir le site",
+      "url": "https://pokemonmasters-game.com/fr-FR/announcements",
+      "description": "Annonces officielles, règles, événements, mises à jour et dates.",
+      "language": "FR"
+    },
+    {
+      "id": "res-14",
+      "category": "Communauté",
+      "name": "r/PokemonMasters",
+      "label": "Ouvrir le site",
+      "url": "https://www.reddit.com/r/PokemonMasters/",
+      "description": "Échanges communautaires, retours de joueurs et discussions de stratégies.",
+      "language": "EN"
+    }
+  ]
+}
